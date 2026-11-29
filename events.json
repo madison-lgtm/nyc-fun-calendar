@@ -1,47 +1,47 @@
 {
   "meta": {
-    "checked": "Nov 28, 2026, 1:35 PM EST",
+    "checked": "Nov 28, 2026, 7:46 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
-        "iso": "2026-11-28",
+        "iso": "2026-11-29",
         "key": "Sat",
         "label": "Sat",
         "date": "Nov 28"
       },
       {
-        "iso": "2026-11-29",
+        "iso": "2026-11-30",
         "key": "Sun",
         "label": "Sun",
         "date": "Nov 29"
       },
       {
-        "iso": "2026-11-30",
+        "iso": "2026-12-01",
         "key": "Mon",
         "label": "Mon",
         "date": "Nov 30"
       },
       {
-        "iso": "2026-12-01",
+        "iso": "2026-12-02",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 1"
       },
       {
-        "iso": "2026-12-02",
+        "iso": "2026-12-03",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 2"
       },
       {
-        "iso": "2026-12-03",
+        "iso": "2026-12-04",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 3"
       },
       {
-        "iso": "2026-12-04",
+        "iso": "2026-12-05",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 4"
@@ -49,187 +49,187 @@
     ],
     "monthDays": [
       {
-        "iso": "2026-11-28",
+        "iso": "2026-11-29",
         "key": "Sat",
         "label": "Sat",
         "date": "Nov 28"
       },
       {
-        "iso": "2026-11-29",
+        "iso": "2026-11-30",
         "key": "Sun",
         "label": "Sun",
         "date": "Nov 29"
       },
       {
-        "iso": "2026-11-30",
+        "iso": "2026-12-01",
         "key": "Mon",
         "label": "Mon",
         "date": "Nov 30"
       },
       {
-        "iso": "2026-12-01",
+        "iso": "2026-12-02",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 1"
       },
       {
-        "iso": "2026-12-02",
+        "iso": "2026-12-03",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 2"
       },
       {
-        "iso": "2026-12-03",
+        "iso": "2026-12-04",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 3"
       },
       {
-        "iso": "2026-12-04",
+        "iso": "2026-12-05",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 4"
       },
       {
-        "iso": "2026-12-05",
+        "iso": "2026-12-06",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 5"
       },
       {
-        "iso": "2026-12-06",
+        "iso": "2026-12-07",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 6"
       },
       {
-        "iso": "2026-12-07",
+        "iso": "2026-12-08",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 7"
       },
       {
-        "iso": "2026-12-08",
+        "iso": "2026-12-09",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 8"
       },
       {
-        "iso": "2026-12-09",
+        "iso": "2026-12-10",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 9"
       },
       {
-        "iso": "2026-12-10",
+        "iso": "2026-12-11",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 10"
       },
       {
-        "iso": "2026-12-11",
+        "iso": "2026-12-12",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-13",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-15",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-19",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-20",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-21",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-22",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-23",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-24",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-25",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-26",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-27",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-28",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-29",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
@@ -654,6 +654,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With The AI Collective."
     },
+    "gary_2026_12_01_stamford_ai_meetup_ai_assistants": {
+      "title": "Stamford AI Meetup - AI Assistants",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2026-12-01",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Tue, 12/01 · 6:00pm",
+      "price": "$12",
+      "free": false,
+      "place": "Point Cafe, 2200 Atlantic St, Stamford",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/n5jpc8u/Stamford-AI-Meetup-AI-Assistants",
+      "map": "https://maps.google.com/?q=Point%20Cafe%2C%202200%20Atlantic%20St%2C%20Stamford",
+      "summary": "Gary's Guide: Featuring Muse, GrokBot, Dot, Duet."
+    },
     "gary_2026_12_01_counterfictional_futures_speculations_on_biological_": {
       "title": "Counterfictional Futures - Speculations On Biological Intelligence",
       "type": "startup",
@@ -671,8 +688,8 @@
       "map": "https://maps.google.com/?q=Index%20Chinatown%2C%20120%20Walker%20St%2C%203rd%20Fl",
       "summary": "Gary's Guide: With Tony Wang (Founder, Office of Applied Strategy), Helen Yin Chen (Artist), Remina Greenfield (Curator), Coco Tin (Designer), Serena Wang (Designer)."
     },
-    "gary_2026_12_01_looking_for_a_job_in_the_ai_era": {
-      "title": "Looking For A Job In The AI Era",
+    "gary_2026_12_01_looking_for_a_job_in_ai_era": {
+      "title": "Looking For A Job In AI Era",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Tue",
@@ -684,9 +701,9 @@
       "free": true,
       "place": "Venue, To Be Announced",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/g5kncc6/Looking-For-A-Job-In-The-AI-Era",
+      "link": "https://www.garysguide.com/events/g5kncc6/Looking-For-A-Job-In-AI-Era",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Keren Milman (COO, Mesh Payments),Sharon Goren (Head of Mktg, Visit.org), Hanna Tsyrlin (Talent Acquisition, Snappy), Liat Moran (HR Leader)."
+      "summary": "Gary's Guide: With Sharon Goren (Head of Mktg, Visit.org), Keren Milman (COO, Mesh Payments), Hanna Tsyrlin (Global Talent Acquisition, Snappy)."
     },
     "gary_2026_12_02_growth_stage_finance_ops_leaders_happy_hour": {
       "title": "Growth Stage Finance & Ops Leaders Happy Hour",
@@ -1198,23 +1215,6 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With AutonomyAI & Revyl."
     },
-    "gary_2026_12_03_ugly_talk_how_to_raise_your_first_round_in_2027": {
-      "title": "Ugly Talk - How To Raise Your First Round In 2027",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-03",
-      "time": "6:30 PM",
-      "sort": 18.5,
-      "when": "Thu, 12/03 · 6:30pm",
-      "price": "$10",
-      "free": false,
-      "place": "Resident Company Club, 115 W 18th St, 2nd Fl",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/fi9dred/Ugly-Talk-How-To-Raise-Your-First-Round-In-2027",
-      "map": "https://maps.google.com/?q=Resident%20Company%20Club%2C%20115%20W%2018th%20St%2C%202nd%20Fl",
-      "summary": "Gary's Guide: With Mitchell Bregman (Founder/CEO, Galaxy), Ishan Rakshit (Founder, Sortment)."
-    },
     "luma_2026_11_29_context_engineering_guild_of_new_york_city_november_": {
       "title": "Context Engineering Guild of New York City: November Edition",
       "type": "tech",
@@ -1418,23 +1418,6 @@
       "link": "https://engineering.nyu.edu/events/2026/12/02/instructional-tech-drop-sessions",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Workshop / Training"
-    },
-    "jc_culture_10005066_2026_11_28_toy_drive_donations_2026": {
-      "title": "Toy Drive Donations 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Sat",
-      "date": "2026-11-28",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Sat, 11/28 · 9am",
-      "price": "Free / varies",
-      "free": true,
-      "place": "CITY OF JC CITY HALL, 280 GROVE ST, JERSEY CITY",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/toy-drive-donations-2026/2026-11-28/",
-      "map": "https://maps.google.com/?q=CITY%20OF%20JC%20CITY%20HALL%2C%20280%20GROVE%20ST%2C%20JERSEY%20CITY",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: City Hall Events Community Holiday Events Kids Activities What's Coming Up?."
     },
     "jc_culture_10005067_2026_11_29_toy_drive_donations_2026": {
       "title": "Toy Drive Donations 2026",
@@ -2019,7 +2002,8 @@
       "gary_2026_12_01_pm_2_0_product_mgmt_in_age_of_ai",
       "gary_2026_12_01_deep_tech_founders_investors_summit",
       "gary_2026_12_01_winning_the_customer_in_age_of_ai",
-      "gary_2026_12_01_stamford_ai_meetup"
+      "gary_2026_12_01_stamford_ai_meetup",
+      "gary_2026_12_01_stamford_ai_meetup_ai_assistants"
     ],
     "cluster_2026_12_02_9_am": [
       "gary_2026_12_02_odsc_ai_for_work_summit",
@@ -2058,8 +2042,7 @@
     ],
     "cluster_2026_12_03_6_30_pm": [
       "gary_2026_12_03_encord_gtm_happy_hour",
-      "gary_2026_12_03_product_design_exec_leaders_dinner",
-      "gary_2026_12_03_ugly_talk_how_to_raise_your_first_round_in_2027"
+      "gary_2026_12_03_product_design_exec_leaders_dinner"
     ],
     "cluster_2026_12_02_11_pm": [
       "luma_2026_12_02_health_ai_happy_hour_health_frontier_nyc",
