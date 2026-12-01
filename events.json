@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Nov 30, 2026, 6:49 PM EST",
+    "checked": "Dec 1, 2026, 4:02 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-11-30",
-        "key": "Mon",
-        "label": "Mon",
-        "date": "Nov 30"
-      },
       {
         "iso": "2026-12-01",
         "key": "Tue",
@@ -45,15 +39,15 @@
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 6"
+      },
+      {
+        "iso": "2026-12-07",
+        "key": "Mon",
+        "label": "Mon",
+        "date": "Dec 7"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-11-30",
-        "key": "Mon",
-        "label": "Mon",
-        "date": "Nov 30"
-      },
       {
         "iso": "2026-12-01",
         "key": "Tue",
@@ -233,19 +227,25 @@
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
+      },
+      {
+        "iso": "2026-12-31",
+        "key": "Thu",
+        "label": "Thu",
+        "date": "Dec 31"
       }
     ],
-    "todayKey": "Mon",
+    "todayKey": "Tue",
     "times": [
       "12 AM",
       "7 AM",
       "8 AM",
       "9 AM",
       "10 AM",
+      "10:45 AM",
       "11 AM",
       "11:30 AM",
       "12 PM",
-      "1 PM",
       "2 PM",
       "2:30 PM",
       "3 PM",
@@ -1283,74 +1283,6 @@
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: Omnea, Omnea"
     },
-    "nyu_tandon_2026_11_30_using_programmable_signaling_to_tune_therapeutic_imm": {
-      "title": "Using programmable signaling to tune therapeutic immune cell state",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Mon",
-      "date": "2026-11-30",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Mon, 11/30 · 11:00 AM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/11/30/using-programmable-signaling-tune-therapeutic-immune-cell-state",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
-    },
-    "nyu_tandon_2026_11_30_learning_to_control_quantum_devices_with_natalia_are": {
-      "title": "Learning to Control Quantum Devices with Natalia Ares",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Mon",
-      "date": "2026-11-30",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Mon, 11/30 · 11:00 AM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/11/30/learning-control-quantum-devices-natalia-ares",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
-    },
-    "nyu_tandon_2026_11_30_designing_feedback_systems_for_rare_but_devastating_": {
-      "title": "Designing Feedback Systems for Rare but Devastating Events",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Mon",
-      "date": "2026-11-30",
-      "time": "1 PM",
-      "sort": 13,
-      "when": "Mon, 11/30 · 1:00 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/11/30/designing-feedback-systems-rare-devastating-events",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
-    },
-    "nyu_tandon_2026_11_30_ph_d_dissertation_defense_equitable_access_to_social": {
-      "title": "Ph.D. Dissertation Defense: Equitable Access to Social and Physical Infrastructure Systems",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Mon",
-      "date": "2026-11-30",
-      "time": "2:30 PM",
-      "sort": 14.5,
-      "when": "Mon, 11/30 · 2:30 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/11/30/phd-dissertation-defense-equitable-access-social-and-physical-infrastructure",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
-    },
     "nyu_tandon_2026_12_01_instructional_tech_drop_in_sessions": {
       "title": "Instructional Tech Drop-in Sessions",
       "type": "tech",
@@ -1402,39 +1334,90 @@
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Workshop / Training"
     },
-    "jc_culture_10005068_2026_11_30_toy_drive_donations_2026": {
-      "title": "Toy Drive Donations 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Mon",
-      "date": "2026-11-30",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Mon, 11/30 · 9am",
+    "nyu_tandon_2026_12_03_yule_s_nonsense_correlation_moments_density_and_test": {
+      "title": "Yule’s “nonsense correlation”: Moments, density, and tests of independence for non-stationary Gaussian processes",
+      "type": "tech",
+      "label": "Lecture / Panel",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "time": "11 AM",
+      "sort": 11,
+      "when": "Thu, 12/03 · 11:00 AM",
       "price": "Free / varies",
       "free": true,
-      "place": "CITY OF JC CITY HALL, 280 GROVE ST, JERSEY CITY",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/toy-drive-donations-2026/2026-11-30/",
-      "map": "https://maps.google.com/?q=CITY%20OF%20JC%20CITY%20HALL%2C%20280%20GROVE%20ST%2C%20JERSEY%20CITY",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: City Hall Events Community Holiday Events Kids Activities What's Coming Up?."
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/03/yules-nonsense-correlation-moments-density-and-tests-independence-non-stationary",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Lecture / Panel"
     },
-    "jc_culture_45462_2026_11_30_smush_workshop_make_a_zine_2026": {
-      "title": "SMUSH WORKSHOP – Make a Zine! 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Mon",
-      "date": "2026-11-30",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Mon, 11/30 · 6pm",
+    "nyu_tandon_2026_12_03_instructional_tech_drop_in_sessions": {
+      "title": "Instructional Tech Drop-in Sessions",
+      "type": "tech",
+      "label": "Workshop / Training",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "time": "12 PM",
+      "sort": 12,
+      "when": "Thu, 12/03 · 12:00 PM",
       "price": "Free / varies",
       "free": true,
-      "place": "Priscilla Gardner Main Library, 472 JERSEY AVE., Jersey City, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/smush-workshop-make-a-zine-2026-3/",
-      "map": "https://maps.google.com/?q=Priscilla%20Gardner%20Main%20Library%2C%20472%20JERSEY%20AVE.%2C%20Jersey%20City%2C%20NJ",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Literature & Education What's Coming Up?."
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/03/instructional-tech-drop-sessions",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Workshop / Training"
+    },
+    "nyu_tandon_2026_12_03_peter_carr_seminar_series_andrey_itkin_and_steven_ca": {
+      "title": "Peter Carr Seminar Series: Andrey Itkin and Steven Campbell",
+      "type": "tech",
+      "label": "Lecture / Panel",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "time": "4 PM",
+      "sort": 16,
+      "when": "Thu, 12/03 · 4:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/03/peter-carr-seminar-series-andrey-itkin-and-steven-campbell",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Lecture / Panel"
+    },
+    "nyu_tandon_2026_12_03_fireside_chat_with_gordon_meth_ite_international_pre": {
+      "title": "Fireside Chat with Gordon Meth, ITE International President",
+      "type": "tech",
+      "label": "Lecture / Panel",
+      "day": "Thu",
+      "date": "2026-12-03",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Thu, 12/03 · 5:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/03/fireside-chat-gordon-meth-ite-international-president",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Lecture / Panel"
+    },
+    "nyu_tandon_2026_12_04_breaking_pseudoequilibrium_states_for_enhanced_carbo": {
+      "title": "Breaking Pseudoequilibrium States for Enhanced Carbon Recovery in Hydrothermal Biomass-to-Biofuel Conversions",
+      "type": "tech",
+      "label": "Lecture / Panel",
+      "day": "Fri",
+      "date": "2026-12-04",
+      "time": "10:45 AM",
+      "sort": 10.75,
+      "when": "Fri, 12/04 · 10:45 AM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/04/breaking-pseudoequilibrium-states-enhanced-carbon-recovery-hydrothermal-biomass",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Lecture / Panel"
     },
     "jc_culture_10005069_2026_12_01_toy_drive_donations_2026": {
       "title": "Toy Drive Donations 2026",
@@ -1994,10 +1977,15 @@
       "gary_2026_12_03_small_business_ai_builder",
       "jc_culture_10005071_2026_12_03_toy_drive_donations_2026"
     ],
+    "cluster_2026_12_03_12_pm": [
+      "gary_2026_12_03_the_builder_series_wellness_launch",
+      "nyu_tandon_2026_12_03_instructional_tech_drop_in_sessions"
+    ],
     "cluster_2026_12_03_5_pm": [
       "gary_2026_12_03_startup_mixer",
       "gary_2026_12_03_ai_automation_for_b2b_what_founders_get_right",
-      "gary_2026_12_03_agents_of_risk_insurance_ai_build_pitch"
+      "gary_2026_12_03_agents_of_risk_insurance_ai_build_pitch",
+      "nyu_tandon_2026_12_03_fireside_chat_with_gordon_meth_ite_international_pre"
     ],
     "cluster_2026_12_03_6_pm": [
       "gary_2026_12_03_longevity_holiday_party",
@@ -2013,10 +2001,6 @@
     "cluster_2026_12_02_11_pm": [
       "luma_2026_12_02_health_ai_happy_hour_health_frontier_nyc",
       "luma_2026_12_02_your_ai_agents_organized_with_notion"
-    ],
-    "cluster_2026_11_30_11_am": [
-      "nyu_tandon_2026_11_30_using_programmable_signaling_to_tune_therapeutic_imm",
-      "nyu_tandon_2026_11_30_learning_to_control_quantum_devices_with_natalia_are"
     ],
     "cluster_2026_12_01_11_am": [
       "nyu_tandon_2026_12_01_instructional_tech_drop_in_sessions",
