@@ -1,241 +1,241 @@
 {
   "meta": {
-    "checked": "Dec 5, 2026, 8:07 PM EST",
+    "checked": "Dec 6, 2026, 1:58 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
         "iso": "2026-12-06",
-        "key": "Sat",
-        "label": "Sat",
-        "date": "Dec 5"
-      },
-      {
-        "iso": "2026-12-07",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 6"
       },
       {
-        "iso": "2026-12-08",
+        "iso": "2026-12-07",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 7"
       },
       {
-        "iso": "2026-12-09",
+        "iso": "2026-12-08",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 8"
       },
       {
-        "iso": "2026-12-10",
+        "iso": "2026-12-09",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 9"
       },
       {
-        "iso": "2026-12-11",
+        "iso": "2026-12-10",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 10"
       },
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-11",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
+      },
+      {
+        "iso": "2026-12-12",
+        "key": "Sat",
+        "label": "Sat",
+        "date": "Dec 12"
       }
     ],
     "monthDays": [
       {
         "iso": "2026-12-06",
-        "key": "Sat",
-        "label": "Sat",
-        "date": "Dec 5"
-      },
-      {
-        "iso": "2026-12-07",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 6"
       },
       {
-        "iso": "2026-12-08",
+        "iso": "2026-12-07",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 7"
       },
       {
-        "iso": "2026-12-09",
+        "iso": "2026-12-08",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 8"
       },
       {
-        "iso": "2026-12-10",
+        "iso": "2026-12-09",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 9"
       },
       {
-        "iso": "2026-12-11",
+        "iso": "2026-12-10",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 10"
       },
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-11",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-12",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-13",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-14",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-15",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-16",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-17",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-19",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-20",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-21",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-22",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-23",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-24",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-25",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-26",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-27",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-28",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-29",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2026-12-30",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2026-12-31",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
+      },
+      {
+        "iso": "2027-01-05",
+        "key": "Tue",
+        "label": "Tue",
+        "date": "Jan 5"
       }
     ],
-    "todayKey": "Sat",
+    "todayKey": "Sun",
     "times": [
       "8 AM",
       "8:30 AM",
@@ -550,23 +550,6 @@
       "map": "https://maps.google.com/?q=e%2086th%20st%20at%20east%20end%20ave%20(yorkville)%20NYC",
       "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sun 5pm: the annual carl schurz park holiday tree lighting: e 86th st at east end ave (yorkville)."
     },
-    "gary_2026_12_05_agentic_finance_hack": {
-      "title": "Agentic Finance Hack",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Sat",
-      "date": "2026-12-05",
-      "time": "9:30 AM",
-      "sort": 9.5,
-      "when": "Sat, 12/05 · 9:30am",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/vhrfocr/Agentic-Finance-Hack",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Pradeep Dhananjaya (Tech Lead, Amazon AWS)."
-    },
     "gary_2026_12_06_nyc_founder_reset": {
       "title": "NYC Founder Reset",
       "type": "startup",
@@ -788,23 +771,6 @@
       "map": "https://maps.google.com/?q=74Wythe%2C%2074%20Wythe%20Ave",
       "summary": "Gary's Guide: Registration is temporarily closed for Assemble NYC, but the event is going forward. Check back to this page soon, or send us a message to get a reminder when it opens back up!The Twilio team is in town for AI Week, & we're kicking things off early. We're bringing together a select group of local developers & builders for a high-energy evening experience focused entirely on the future of AI & Communications.Whether you're a local builder or traveling in for the conference, this is your chance to explore our newest product suite for the AI landscape(including Conversational Intelligence, Claude Code skills, & the Ola platform),and get the inspiration to build next-generation customer experiences.Agenda5:00 PM: Doors Open6:15 PM 6:45 PM: Twilio Conversations:The Communication Backbone for the Agentic Era7:00 PM 8:00 PM: TwilioWorld: Escape the IVR Interactive Build Challenge8:00 PM 9:30 PM: Closing receptionMost recently, we assembled in Berlin - you can get a sense for what the evening is like in this video:Space is limited. Please register as soon as possible to secure your spot.We can't wait to see you soon!"
     },
-    "gary_2026_12_08_nachotuesday_founder_vc_holiday_happy_hour": {
-      "title": "NachoTuesday Founder & VC Holiday Happy Hour",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Tue",
-      "date": "2026-12-08",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Tue, 12/08 · 5:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/0l1buvs/NachoTuesday-Founder-VC-Holiday-Happy-Hour",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: NachoNacho - The B2B SaaS & AI + Services Marketplace, MongoDB, & B2B NYC will host this exclusive NYC SaaS & AI Founder + Investor Annual Holiday Happy Hour. This event will include sponsored drinks & appetizers. This networking event will be exclusively for SaaS/AI: Founders (minimum Seed funded & later) C-Suites Investors/VCs Tech media Your application will be carefully screened. No +1s allowed. Only approved guests will be allowed onto the premises. We regularly host Founder + VC events in NYC, SF, LA, & Austin with an amazing turnout of hundreds of participating investors & Founders. You can see photos from our previous events here to get an idea. We want everyone to have genuine conversations & build real connections here where founders can share their vision, investors can find the next great startup investment opportunity, & media members can get an inside track of the latest deals & tech trends. This is part of our NachoTuesday series, which includes in-person events as well as online thought leadership C-Suite interviews (https://nachonacho.com/nachotuesday). Special thanks to our partners: NYC B2B: The premier B2B startup community for 15,000+ founders, operators, & investors. We host monthly events that regularly have 100-200+ founders each. MongoDB: The leading modern database platform empowering developers to build flexible, scalable, data-driven applications. Their MongoDB for Startups program offers Atlas credits, Voyage AI tokens, technical expertise, & dedicated support on a modern, AI-ready data platform."
-    },
     "gary_2026_12_08_ai_the_culture_irl_plan_your_best_year_with_ai": {
       "title": "AI & The Culture IRL - Plan Your Best Year With AI",
       "type": "tech",
@@ -872,23 +838,6 @@
       "link": "https://www.garysguide.com/events/6hjzusu/Holiday-Founder-Facials",
       "map": "https://maps.google.com/?q=Kiehl's%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Holiday Mask Party: An Intimate Evening of Self-Care & ConnectionnJoin us for an exclusive evening in East Village, where self-care meets entrepreneurship! Limited to just 15 ambitious individuals, this intimate gathering brings together Gen Z founders, creators, & investors across sectors for a winter celebration of skincare & meaningful connections.nWinner Special Experience:nLove your skin! Join us in-store for a relaxing afternoon & discover the perfect mask for your skin's needs. Our skincare experts will be on hand to provide personalized consultations & complimentary samples. RSVP to secure your spot!nReserve your spot quickly as spaces are limited.n5:30pm-5:45pm Check-In all guests & Signup for Kiehl's Loyaltyn5:45pm-6:00pm Quick Derma-Reader Skin Analysisn6:00pm-6:30pm Expert led mask applicationn6:30pm-7:00pm Minglenok but who even is genztea??nGenZtea is a community-led experiential marketing agency connecting brands with Gen Z founders, creators, & investors through IRL activations & campus partnerships. - 80+ events across NYC, SF, & LA.njoin our newsletter for monthly deep dives with a Gen Z lens https://genztea.beehiiv.com/subscribenreach is the new resumenEvent Notice:nThis event will be photographed & filmed. By attending, you grant GenZtea permission to use photographs & video footage for marketing & communication purposes. Attendance also includes subscription to the GenZtea newsletter."
-    },
-    "gary_2026_12_08_ai_founders_supper_club": {
-      "title": "AI Founders Supper Club",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Tue",
-      "date": "2026-12-08",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Tue, 12/08 · 6:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/ieb74d4/AI-Founders-Supper-Club",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With AI Furnace."
     },
     "gary_2026_12_08_building_ai_applications_at_scale": {
       "title": "Building AI Applications At Scale",
@@ -1025,6 +974,23 @@
       "link": "https://www.garysguide.com/events/15jp5hr/-AI-Summit-AI-Agents-Security-Tapas-Night",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: New York gets busy during AI Summit week. We're starting it the evening before, with something smaller. On Tuesday, 8 December, Linro is hosting security, platform & engineering leaders at The Ten Bells on the Lower East Side, both New Yorkers & people in town for the summit. AI agents now change code & infrastructure faster than any team can review it. Most of us are still working out what that means for security & accountability, so that's the one question on the table. The rest is shared plates, good wine & good company. No slides, no pitches. Seats are limited. Request to join & we'll confirm your spot. How the evening runs: 7:00 pm Doors open, first glass 7:30 pm Short welcome & the question for the night 7:40 pm Tapas, wine & open conversations 9:15 pm Last round 9:30 pm Close"
+    },
+    "gary_2026_12_08_nachotuesday_founder_vc_holiday_happy_hour": {
+      "title": "NachoTuesday - Founder & VC Holiday Happy Hour",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2026-12-08",
+      "time": "8 PM",
+      "sort": 20,
+      "when": "Tue, 12/08 · 8:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/ev1r15t/NachoTuesday-Founder-VC-Holiday-Happy-Hour",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: NachoNacho - The B2B SaaS & AI + Services Marketplace, MongoDB, & B2B NYC will host this exclusive NYC SaaS & AI Founder + Investor Annual Holiday Happy Hour. This event will include sponsored drinks & appetizers.This networking event will be exclusively for SaaS/AI:Founders (minimum Seed funded & later)C-SuitesInvestors/VCsTech mediaYour application will be carefully screened. No +1s allowed. Only approved guests will be allowed onto the premises.We regularly host Founder + VC events in NYC, SF, LA, & Austin with an amazing turnout of hundreds of participating investors & Founders. You can see photos from our previous events here to get an idea. We want everyone to have genuine conversations & build real connections here where founders can share their vision, investors can find the next great startup investment opportunity, & media members can get an inside track of the latest deals & tech trends.This is part of our NachoTuesday series, which includes in-person events as well as online thought leadership C-Suite interviews (https://nachonacho.com/nachotuesday).Special thanks to our partners:NYC B2B: The premier B2B startup community for 15,000+ founders, operators, & investors. We host monthly events that regularly have 100-200+ founders each.MongoDB: The leading modern database platform empowering developers to build flexible, scalable, data-driven applications. Their MongoDB for Startups program offers Atlas credits, Voyage AI tokens, technical expertise, & dedicated support on a modern, AI-ready data platform."
     },
     "gary_2026_12_09_ai_summit_turn_ai_ambition_into_real_world_impact": {
       "title": "AI Summit - Turn AI Ambition Into Real-World Impact",
@@ -1194,7 +1160,7 @@
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/f64nlph/The-Ugly-Side-Of-Moving-Your-Startup",
       "map": "https://maps.google.com/?q=Venue%2C%201270%206th%20Ave",
-      "summary": "Gary's Guide: With Colectivo & Ugly Talk."
+      "summary": "Gary's Guide: With Rafa Barroso (Co-Founder, Colectivo), Luis Huertas (Founder/CEO, Caldris AI), Hector Terrero (Founder/CEO, Heva), Marisse Solano (Founder/CEO, Iriscience), Christopher Martinez (Founder/CEO, Ziora Copilot)."
     },
     "gary_2026_12_09_fa_la_la_founder_mode": {
       "title": "Fa-La-La Founder Mode",
@@ -1280,6 +1246,57 @@
       "link": "https://www.garysguide.com/events/f1k7xea/Startup-Partnerships-Dinner",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Verci."
+    },
+    "gary_2026_12_10_nyc_technology_forum": {
+      "title": "NYC Technology Forum",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "time": "8 AM",
+      "sort": 8,
+      "when": "Thu, 12/10 · 8:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Marriott At Brooklyn Bridge, 333 Adams St, Brooklyn",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/dwgjuxc/NYC-Technology-Forum",
+      "map": "https://maps.google.com/?q=Marriott%20At%20Brooklyn%20Bridge%2C%20333%20Adams%20St%2C%20Brooklyn",
+      "summary": "Gary's Guide: With Michael Garner (Chief Business Diversity Officer, NYC)."
+    },
+    "gary_2026_12_10_ai_product_summit": {
+      "title": "AI Product Summit",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "time": "3 PM",
+      "sort": 15,
+      "when": "Thu, 12/10 · 3:00pm",
+      "price": "$325",
+      "free": false,
+      "place": "BrainStation, 136 Crosby St, 4th Fl",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/8jevvh5/AI-Product-Summit",
+      "map": "https://maps.google.com/?q=BrainStation%2C%20136%20Crosby%20St%2C%204th%20Fl",
+      "summary": "Gary's Guide: With Nicola Macchitella (Product, Waymo), Brian Moreno (SVP, AI Hub), Nabeel Barqawi (Product Conversational AI, Disney), Akshat Khandelwal (Product Lead, DoorDash)."
+    },
+    "gary_2026_12_10_founder_vc_dinner": {
+      "title": "Founder VC Dinner",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Thu, 12/10 · 5:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Oppenheimer & Co, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/m5wvgrl/Founder-VC-Dinner",
+      "map": "https://maps.google.com/?q=Oppenheimer%20%26%20Co%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Join us for an evening bringing together founders, venture capitalists, & investors for meaningful conversations, valuable connections, & new opportunities across the startup & investment ecosystem. Hosted at Oppenheimer & Co., this dinner creates space to exchange ideas, share perspectives, explore potential collaborations, & connect with people shaping the future of business & innovation.Expect great conversations, a room full of ambitious minds, & opportunities to build relationships that go beyond the evening. Agenda5:00 PM 6:00 PM | Curated Networking & Dinner6:00 PM - 6:10 PM | Intro of PartnersFounders BayOppenheimer & Co. Inc6:10 PM 6:40 PM | Lightning Talk6:40 PM 7:40 PM | Panel7:40 PM 8:50 PM | Open Networking8:50 PM 9:00 PM | Closing Remarks by Oppenheimer & Co. Inc Who Is This For?This dinner is designed for: Founders & Co-founders building & scaling startups Venture Capitalists & Investors looking to connect with emerging companies & fellow investors Angel Investors exploring promising founders & new opportunities Entrepreneurs & Business Leaders interested in innovation, growth, & strategic partnerships Ecosystem Builders supporting the next generation of companies What to ExpectMeaningful conversations with founders & investorsNew connections across the startup & venture capital communityOpportunities to exchange insights & explore collaborationsAn evening centered on innovation, ambition, & shared perspectives Come ready to connect, exchange ideas, & meet people building whats next.We look forward to welcoming you for an evening of conversation, collaboration, & new possibilities.About UsFounders Bay is a 200,000+ member community of founders, executives, investors & operators weekly curated events, expert workshops, & mentorship. Proudly woman-owned & operated by Mariane Bekker.Create your account at foundersbay.com to unlock the member directory, exclusive events, & perks.Follow us on IG & LinkedinEvent Terms & ConsentBy registering for & attending this event, you agree to release & hold harmless Founders Bay, its affiliates, employees, & partners from any & all liability, claims, demands, or causes of action arising out of or related to your participation in the event, to the fullest extent permitted by law.By registering, you consent to receive communications from Founders Bay, the co-hosts, the sponsors, including newsletters, event updates, & related resources. You may unsubscribe at any time.By registering, you acknowledge & agree to Founders Bays Terms of Service & Privacy Policy, including how your information may be collected, used, & shared.This event may be photographed, recorded, or filmed. By attending, you grant Founders Bay the irrevocable right & permission to use your name, likeness, image, voice, & participation in any media now known or later developed, for promotional, marketing, & editorial purposes, without compensation.Founders Bay members attend for free. Subscribe here for 30% off membership: https://foundersbay.com/membership"
     },
     "luma_2026_12_07_vc_late_night": {
       "title": "VC Late Night",
@@ -1467,6 +1484,23 @@
       "link": "https://engineering.nyu.edu/events/2026/12/10/columbia-nyu-financial-engineering-colloquium-rene-aid-ofelia-bonesini-and-yuhua",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Lecture / Panel"
+    },
+    "nyu_tandon_2026_12_10_cue_department_holiday_celebration_2026": {
+      "title": "CUE Department Holiday Celebration 2026",
+      "type": "tech",
+      "label": "Special",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "time": "4 PM",
+      "sort": 16,
+      "when": "Thu, 12/10 · 4:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/10/cue-department-holiday-celebration-2026",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Special"
     },
     "jc_culture_10005074_2026_12_06_toy_drive_donations_2026": {
       "title": "Toy Drive Donations 2026",
@@ -1833,10 +1867,6 @@
       "gary_2026_12_08_marketing_playbook_ai_automation",
       "gary_2026_12_08_canada_us_france_ai_business_opptys_symposium"
     ],
-    "cluster_2026_12_08_5_pm": [
-      "gary_2026_12_08_twilio_assemble_future_of_comms_ai",
-      "gary_2026_12_08_nachotuesday_founder_vc_holiday_happy_hour"
-    ],
     "cluster_2026_12_08_5_30_pm": [
       "gary_2026_12_08_ai_the_culture_irl_plan_your_best_year_with_ai",
       "gary_2026_12_08_from_pilot_to_patient_deploying_ai_agents_in_healthc",
@@ -1844,7 +1874,6 @@
     ],
     "cluster_2026_12_08_6_pm": [
       "gary_2026_12_08_holiday_founder_facials",
-      "gary_2026_12_08_ai_founders_supper_club",
       "gary_2026_12_08_building_ai_applications_at_scale",
       "gary_2026_12_08_pitch_night_applied_ai",
       "gary_2026_12_08_ai_founders_holiday_party"
@@ -1874,6 +1903,10 @@
     "cluster_2026_12_07_11_pm": [
       "luma_2026_12_07_the_future_of_ai_infrastructure",
       "luma_2026_12_07_the_shortlist_december_founder_showcase"
+    ],
+    "cluster_2026_12_10_4_pm": [
+      "nyu_tandon_2026_12_10_columbia_nyu_financial_engineering_colloquium_rene_a",
+      "nyu_tandon_2026_12_10_cue_department_holiday_celebration_2026"
     ]
   }
 }
