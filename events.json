@@ -1,47 +1,47 @@
 {
   "meta": {
-    "checked": "Dec 6, 2026, 1:58 PM EST",
+    "checked": "Dec 6, 2026, 8:25 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
-        "iso": "2026-12-06",
+        "iso": "2026-12-07",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 6"
       },
       {
-        "iso": "2026-12-07",
+        "iso": "2026-12-08",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 7"
       },
       {
-        "iso": "2026-12-08",
+        "iso": "2026-12-09",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 8"
       },
       {
-        "iso": "2026-12-09",
+        "iso": "2026-12-10",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 9"
       },
       {
-        "iso": "2026-12-10",
+        "iso": "2026-12-11",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 10"
       },
       {
-        "iso": "2026-12-11",
+        "iso": "2026-12-12",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-13",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
@@ -49,187 +49,187 @@
     ],
     "monthDays": [
       {
-        "iso": "2026-12-06",
+        "iso": "2026-12-07",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 6"
       },
       {
-        "iso": "2026-12-07",
+        "iso": "2026-12-08",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 7"
       },
       {
-        "iso": "2026-12-08",
+        "iso": "2026-12-09",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 8"
       },
       {
-        "iso": "2026-12-09",
+        "iso": "2026-12-10",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 9"
       },
       {
-        "iso": "2026-12-10",
+        "iso": "2026-12-11",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 10"
       },
       {
-        "iso": "2026-12-11",
+        "iso": "2026-12-12",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-13",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-15",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-19",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-20",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-21",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-22",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-23",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-24",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-25",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-26",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-27",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-28",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-29",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-30",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-31",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2027-01-02",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-03",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-04",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-05",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-06",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
@@ -245,6 +245,7 @@
       "11 AM",
       "11:30 AM",
       "12 PM",
+      "1:30 PM",
       "2 PM",
       "2:30 PM",
       "3 PM",
@@ -257,6 +258,7 @@
       "7 PM",
       "8 PM",
       "10:30 PM",
+      "10:45 PM",
       "11 PM"
     ]
   },
@@ -448,41 +450,7 @@
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
     },
-    "skint_94213_0_the_12th_annual_fort_greene_holiday_tree_lighting": {
-      "title": "the 12th annual fort greene holiday tree lighting",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Sat",
-      "date": "2026-12-05",
-      "time": "4 PM",
-      "sort": 16,
-      "when": "Sat, 12/05 · 4pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "fort greene park, near the myrtle ave + st",
-      "source": "The Skint",
-      "link": "https://myrtleavenue.org/event/the-12th-annual-fort-greene-tree-lighting/",
-      "map": "https://maps.google.com/?q=fort%20greene%20park%2C%20near%20the%20myrtle%20ave%20%2B%20st%20NYC",
-      "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sat 4pm: the 12th annual fort greene holiday tree lighting: fort greene park, near the myrtle ave + st. edwards street entrance."
-    },
-    "skint_94213_1_the_annual_bronx_little_italy_christmas_tree_lightin": {
-      "title": "the annual bronx little italy christmas tree lighting ceremony",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Sat",
-      "date": "2026-12-05",
-      "time": "4 PM",
-      "sort": 16,
-      "when": "Sat, 12/05 · 4-6pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "ciccarone park (arthur ave + east 188th st, bronx)",
-      "source": "The Skint",
-      "link": "https://bronxlittleitaly.com/events/bronx-little-italy-christmas-tree-lighting-ceremony-2026/",
-      "map": "https://maps.google.com/?q=ciccarone%20park%20(arthur%20ave%20%2B%20east%20188th%20st%2C%20bronx)%20NYC",
-      "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sat 4-6pm: the annual bronx little italy christmas tree lighting ceremony: ciccarone park (arthur ave + east 188th st, bronx)."
-    },
-    "skint_94213_2_the_seaport_s_chanukah_menorah_lighting_balloon_bash": {
+    "skint_94213_0_the_seaport_s_chanukah_menorah_lighting_balloon_bash": {
       "title": "the seaport’s chanukah menorah lighting + balloon bash",
       "type": "art",
       "label": "Art / Culture",
@@ -499,7 +467,7 @@
       "map": "https://maps.google.com/?q=heineken%20riverdeck%20at%20pier%2017%20NYC",
       "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sun 3-5pm: the seaport’s chanukah menorah lighting + balloon bash: heineken riverdeck at pier 17."
     },
-    "skint_94213_3_the_14th_annual_astoria_park_holiday_festival_tree_l": {
+    "skint_94213_1_the_14th_annual_astoria_park_holiday_festival_tree_l": {
       "title": "the 14th annual astoria park holiday festival + tree lighting celebration",
       "type": "market",
       "label": "Festival / Market",
@@ -516,7 +484,7 @@
       "map": "https://maps.google.com/?q=astoria%20park%20great%20lawn%20NYC",
       "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sun 3pm-5pm: the 14th annual astoria park holiday festival + tree lighting celebration: astoria park great lawn."
     },
-    "skint_94213_4_the_35th_annual_tompkins_square_park_tree_lighting": {
+    "skint_94213_2_the_35th_annual_tompkins_square_park_tree_lighting": {
       "title": "the 35th annual tompkins square park tree lighting",
       "type": "park",
       "label": "Parks / Outdoor",
@@ -533,7 +501,7 @@
       "map": "https://maps.google.com/?q=NYC%20NYC",
       "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sun 5pm: the 35th annual tompkins square park tree lighting:"
     },
-    "skint_94213_5_the_annual_carl_schurz_park_holiday_tree_lighting": {
+    "skint_94213_3_the_annual_carl_schurz_park_holiday_tree_lighting": {
       "title": "the annual carl schurz park holiday tree lighting",
       "type": "park",
       "label": "Parks / Outdoor",
@@ -1349,6 +1317,40 @@
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: The Shortlist NY, Ivor Stratford, Lauren Stein"
     },
+    "luma_2026_12_08_nyc_pitch_night_applied_ai": {
+      "title": "NYC Pitch Night: Applied AI",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2026-12-08",
+      "time": "10:45 PM",
+      "sort": 22.75,
+      "when": "Tue, 12/08 · 10:45pm",
+      "price": "Free",
+      "free": true,
+      "place": "Project Farmhouse",
+      "source": "Luma NYC",
+      "link": "https://luma.com/uejvnrij",
+      "map": "https://maps.google.com/?q=Project%20Farmhouse%20NYC",
+      "summary": "Luma NYC: Swissnex in New York, Swissnex in Boston and New York, C10 Labs, Anne Blum, Javad Mushtaq, Max Kuivenhoven, Raphael Emery, Sohan Daryanani, Oriane Rutsche"
+    },
+    "luma_2026_12_09_fintech_coffee_nyc": {
+      "title": "Fintech Coffee NYC",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "time": "1:30 PM",
+      "sort": 13.5,
+      "when": "Wed, 12/09 · 1:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/rwew51iq",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: The Financial News Network, FNN, Safi Keshvargar, Madison Hackman"
+    },
     "nyu_tandon_2026_12_07_publishing_in_nature_biomedical_engineering": {
       "title": "Publishing in Nature Biomedical Engineering",
       "type": "tech",
@@ -1501,57 +1503,6 @@
       "link": "https://engineering.nyu.edu/events/2026/12/10/cue-department-holiday-celebration-2026",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Special"
-    },
-    "jc_culture_10005074_2026_12_06_toy_drive_donations_2026": {
-      "title": "Toy Drive Donations 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Sun, 12/06 · 9am",
-      "price": "Free / varies",
-      "free": true,
-      "place": "CITY OF JC CITY HALL, 280 GROVE ST, JERSEY CITY",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/toy-drive-donations-2026/2026-12-06/",
-      "map": "https://maps.google.com/?q=CITY%20OF%20JC%20CITY%20HALL%2C%20280%20GROVE%20ST%2C%20JERSEY%20CITY",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: City Hall Events Community Holiday Events Kids Activities What's Coming Up?."
-    },
-    "jc_culture_44746_2026_12_06_happy_holiday_market_2026": {
-      "title": "Happy Holiday Market 2026",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Sun, 12/06 · 11am",
-      "price": "Free / varies",
-      "free": true,
-      "place": "The Ashford, 145 Newark Avenue, Jersey City, New Jersey",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/happy-holiday-market-2026-2/",
-      "map": "https://maps.google.com/?q=The%20Ashford%2C%20145%20Newark%20Avenue%2C%20Jersey%20City%2C%20New%20Jersey",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Holiday Events Outdoor What's Coming Up?."
-    },
-    "jc_culture_43694_2026_12_06_smush_gallery_work_share_monthly_artist_feedback_ses": {
-      "title": "Smush Gallery Work / Share Monthly Artist Feedback Sessions 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Sun, 12/06 · 6pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "Jersey City",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/smush-gallery-work-share-monthly-artist-feedback-sessions-2026-4/",
-      "map": "https://maps.google.com/?q=Jersey+City+events",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community."
     },
     "jc_culture_10005075_2026_12_07_toy_drive_donations_2026": {
       "title": "Toy Drive Donations 2026",
@@ -1836,21 +1787,13 @@
       "juggling",
       "ted_rosenthal"
     ],
-    "cluster_2026_12_05_4_pm": [
-      "skint_94213_0_the_12th_annual_fort_greene_holiday_tree_lighting",
-      "skint_94213_1_the_annual_bronx_little_italy_christmas_tree_lightin"
-    ],
     "cluster_2026_12_06_3_pm": [
-      "skint_94213_2_the_seaport_s_chanukah_menorah_lighting_balloon_bash",
-      "skint_94213_3_the_14th_annual_astoria_park_holiday_festival_tree_l"
+      "skint_94213_0_the_seaport_s_chanukah_menorah_lighting_balloon_bash",
+      "skint_94213_1_the_14th_annual_astoria_park_holiday_festival_tree_l"
     ],
     "cluster_2026_12_06_5_pm": [
-      "skint_94213_4_the_35th_annual_tompkins_square_park_tree_lighting",
-      "skint_94213_5_the_annual_carl_schurz_park_holiday_tree_lighting"
-    ],
-    "cluster_2026_12_06_6_pm": [
-      "gary_2026_12_06_nyc_founder_reset",
-      "jc_culture_43694_2026_12_06_smush_gallery_work_share_monthly_artist_feedback_ses"
+      "skint_94213_2_the_35th_annual_tompkins_square_park_tree_lighting",
+      "skint_94213_3_the_annual_carl_schurz_park_holiday_tree_lighting"
     ],
     "cluster_2026_12_07_6_pm": [
       "gary_2026_12_07_the_shortlist_founder_showcase",
