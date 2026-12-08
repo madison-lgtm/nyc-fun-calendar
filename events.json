@@ -1,241 +1,241 @@
 {
   "meta": {
-    "checked": "Dec 7, 2026, 7:12 PM EST",
+    "checked": "Dec 8, 2026, 1:30 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
         "iso": "2026-12-08",
-        "key": "Mon",
-        "label": "Mon",
-        "date": "Dec 7"
-      },
-      {
-        "iso": "2026-12-09",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 8"
       },
       {
-        "iso": "2026-12-10",
+        "iso": "2026-12-09",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 9"
       },
       {
-        "iso": "2026-12-11",
+        "iso": "2026-12-10",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 10"
       },
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-11",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-12",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-13",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
+      },
+      {
+        "iso": "2026-12-14",
+        "key": "Mon",
+        "label": "Mon",
+        "date": "Dec 14"
       }
     ],
     "monthDays": [
       {
         "iso": "2026-12-08",
-        "key": "Mon",
-        "label": "Mon",
-        "date": "Dec 7"
-      },
-      {
-        "iso": "2026-12-09",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 8"
       },
       {
-        "iso": "2026-12-10",
+        "iso": "2026-12-09",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 9"
       },
       {
-        "iso": "2026-12-11",
+        "iso": "2026-12-10",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 10"
       },
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-11",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-12",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-13",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-14",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-15",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-16",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-17",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-19",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-20",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-21",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-22",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-23",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-24",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-25",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-26",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-27",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-28",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-29",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2026-12-30",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2026-12-31",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-05",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-06",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
+      },
+      {
+        "iso": "2027-01-07",
+        "key": "Thu",
+        "label": "Thu",
+        "date": "Jan 7"
       }
     ],
-    "todayKey": "Mon",
+    "todayKey": "Tue",
     "times": [
       "12 AM",
       "7:30 AM",
@@ -260,9 +260,9 @@
       "7 PM",
       "8 PM",
       "10 PM",
-      "10:30 PM",
       "10:45 PM",
-      "11 PM"
+      "11 PM",
+      "11:30 PM"
     ]
   },
   "events": {
@@ -1218,57 +1218,6 @@
       "map": "https://maps.google.com/?q=Marriott%20At%20Brooklyn%20Bridge%2C%20333%20Adams%20St%2C%20Brooklyn",
       "summary": "Gary's Guide: With Michael Garner (Chief Business Diversity Officer, NYC)."
     },
-    "luma_2026_12_07_vc_late_night": {
-      "title": "VC Late Night",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "10:30 PM",
-      "sort": 22.5,
-      "when": "Mon, 12/07 · 10:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "733 3rd Ave",
-      "source": "Luma NYC",
-      "link": "https://luma.com/dg233i92",
-      "map": "https://maps.google.com/?q=733%203rd%20Ave%20NYC",
-      "summary": "Luma NYC: Matthew Hooper, Matthew Hooper, Alex Trotta, Cheryl Campos, Jack Kirkpatrick, Laurent Span, Theron McCollough, Alex Meredith"
-    },
-    "luma_2026_12_07_the_future_of_ai_infrastructure": {
-      "title": "The Future of AI Infrastructure",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "11 PM",
-      "sort": 23,
-      "when": "Mon, 12/07 · 11pm",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/gzudtj1k",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Crazy Startup Guy, Crazy Startup Guy, Anthony Erondu, Akaanksha Sinha, Srinivas Venkat, Joshua Ness, unofficials.club, Charles Slamowitz"
-    },
-    "luma_2026_12_07_the_shortlist_december_founder_showcase": {
-      "title": "The Shortlist: December Founder Showcase",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "11 PM",
-      "sort": 23,
-      "when": "Mon, 12/07 · 11pm",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/shortlistdecember",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: The Shortlist NY, Ivor Stratford, Lauren Stein, Betaworks"
-    },
     "luma_2026_12_08_nyc_pitch_night_applied_ai": {
       "title": "NYC Pitch Night: Applied AI",
       "type": "tech",
@@ -1280,10 +1229,10 @@
       "when": "Tue, 12/08 · 10:45pm",
       "price": "Free",
       "free": true,
-      "place": "Project Farmhouse",
+      "place": "New York, NY",
       "source": "Luma NYC",
       "link": "https://luma.com/uejvnrij",
-      "map": "https://maps.google.com/?q=Project%20Farmhouse%20NYC",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: Swissnex in New York, Swissnex in Boston and New York, C10 Labs, Anne Blum, Javad Mushtaq, Max Kuivenhoven, Raphael Emery, Sohan Daryanani, Oriane Rutsche"
     },
     "luma_2026_12_09_the_gtm_engineer_gala": {
@@ -1337,39 +1286,73 @@
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: Mutiny, Jaleh Rezaei, Pavilion"
     },
-    "nyu_tandon_2026_12_07_publishing_in_nature_biomedical_engineering": {
-      "title": "Publishing in Nature Biomedical Engineering",
+    "luma_2026_12_09_marketing_engineer_meetup_nyc_holiday_edition": {
+      "title": "Marketing Engineer Meetup NYC (Holiday Edition)",
       "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Mon, 12/07 · 11:00 AM",
-      "price": "Free / varies",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Wed, 12/09 · 11pm",
+      "price": "Free",
       "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/07/publishing-nature-biomedical-engineering",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/rt58bcqc",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Profound Community Events, Scott Strand, Nick Lafferty"
     },
-    "nyu_tandon_2026_12_07_ph_d_dissertation_defense_strengthening_evidence_for": {
-      "title": "Ph.D. Dissertation Defense: Strengthening Evidence for Human-Centered Urban Transportation Planning",
+    "luma_2026_12_09_mo_news_live_behind_the_headlines_ai_s_threats_and_p": {
+      "title": "Mo News Live: Behind the Headlines + AI’s Threats and Promises",
       "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "4 PM",
-      "sort": 16,
-      "when": "Mon, 12/07 · 4:00 PM",
-      "price": "Free / varies",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Wed, 12/09 · 11pm",
+      "price": "$55",
+      "free": false,
+      "place": "Dream Downtown, by Hyatt",
+      "source": "Luma NYC",
+      "link": "https://luma.com/monewslive",
+      "map": "https://maps.google.com/?q=Dream%20Downtown%2C%20by%20Hyatt%20NYC",
+      "summary": "Luma NYC: Mo News"
+    },
+    "luma_2026_12_09_the_ai_summit_after_hours": {
+      "title": "THE AI SUMMIT - After hours.",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Wed, 12/09 · 11pm",
+      "price": "Free",
       "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/07/phd-dissertation-defense-strengthening-evidence-human-centered-urban",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
+      "place": "Nittis Italian Restaurant in Hell's Kitchen",
+      "source": "Luma NYC",
+      "link": "https://luma.com/ai-summit-ny-after-hours",
+      "map": "https://maps.google.com/?q=Nittis%20Italian%20Restaurant%20in%20Hell's%20Kitchen%20NYC",
+      "summary": "Luma NYC: Vapi, Vapi Events, LangChain Events"
+    },
+    "luma_2026_12_09_irl_is_the_new_url": {
+      "title": "IRL is the New URL",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "time": "11:30 PM",
+      "sort": 23.5,
+      "when": "Wed, 12/09 · 11:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "33 W 17th St",
+      "source": "Luma NYC",
+      "link": "https://luma.com/founders-h6od",
+      "map": "https://maps.google.com/?q=33%20W%2017th%20St%20NYC",
+      "summary": "Luma NYC: Founders House, Damian Tenuta, Alysha Malik, Louisa Li"
     },
     "nyu_tandon_2026_12_08_instructional_tech_drop_in_sessions": {
       "title": "Instructional Tech Drop-in Sessions",
@@ -1489,6 +1472,40 @@
       "link": "https://engineering.nyu.edu/events/2026/12/10/columbia-nyu-financial-engineering-colloquium-rene-aid-ofelia-bonesini-and-yuhua",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Lecture / Panel"
+    },
+    "nyu_tandon_2026_12_10_cue_department_holiday_celebration_2026": {
+      "title": "CUE Department Holiday Celebration 2026",
+      "type": "tech",
+      "label": "Special",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "time": "4 PM",
+      "sort": 16,
+      "when": "Thu, 12/10 · 4:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/10/cue-department-holiday-celebration-2026",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Special"
+    },
+    "nyu_tandon_2026_12_10_chemists_club_2026_eggnog_gala": {
+      "title": "Chemists' Club: 2026 Eggnog Gala",
+      "type": "tech",
+      "label": "Career Development",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Thu, 12/10 · 6:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/10/chemists-club-2026-eggnog-gala",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Career Development"
     },
     "jc_culture_10003580_2026_12_09_hamilton_park_farmers_market_2026": {
       "title": "Hamilton Park Farmers Market 2026",
@@ -1739,9 +1756,18 @@
       "gary_2026_12_09_ai_summit_after_the_demo_data_ai_builders_happy_hour",
       "gary_2026_12_09_design_engg_night_agentic_commerce"
     ],
-    "cluster_2026_12_07_11_pm": [
-      "luma_2026_12_07_the_future_of_ai_infrastructure",
-      "luma_2026_12_07_the_shortlist_december_founder_showcase"
+    "cluster_2026_12_09_11_pm": [
+      "luma_2026_12_09_marketing_engineer_meetup_nyc_holiday_edition",
+      "luma_2026_12_09_mo_news_live_behind_the_headlines_ai_s_threats_and_p",
+      "luma_2026_12_09_the_ai_summit_after_hours"
+    ],
+    "cluster_2026_12_10_4_pm": [
+      "nyu_tandon_2026_12_10_columbia_nyu_financial_engineering_colloquium_rene_a",
+      "nyu_tandon_2026_12_10_cue_department_holiday_celebration_2026"
+    ],
+    "cluster_2026_12_10_6_pm": [
+      "nyu_tandon_2026_12_10_chemists_club_2026_eggnog_gala",
+      "jc_culture_45129_2026_12_10_legends_gala_19_2026"
     ]
   }
 }
