@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 6, 2026, 8:25 PM EST",
+    "checked": "Dec 7, 2026, 7:12 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-07",
-        "key": "Sun",
-        "label": "Sun",
-        "date": "Dec 6"
-      },
       {
         "iso": "2026-12-08",
         "key": "Mon",
@@ -45,15 +39,15 @@
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
+      },
+      {
+        "iso": "2026-12-14",
+        "key": "Sun",
+        "label": "Sun",
+        "date": "Dec 13"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-07",
-        "key": "Sun",
-        "label": "Sun",
-        "date": "Dec 6"
-      },
       {
         "iso": "2026-12-08",
         "key": "Mon",
@@ -233,10 +227,18 @@
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
+      },
+      {
+        "iso": "2027-01-07",
+        "key": "Wed",
+        "label": "Wed",
+        "date": "Jan 6"
       }
     ],
-    "todayKey": "Sun",
+    "todayKey": "Mon",
     "times": [
+      "12 AM",
+      "7:30 AM",
       "8 AM",
       "8:30 AM",
       "9 AM",
@@ -257,6 +259,7 @@
       "6:30 PM",
       "7 PM",
       "8 PM",
+      "10 PM",
       "10:30 PM",
       "10:45 PM",
       "11 PM"
@@ -449,91 +452,6 @@
       "map": "https://maps.google.com/?q=Bryant+Park+Lawn",
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
-    },
-    "skint_94213_0_the_seaport_s_chanukah_menorah_lighting_balloon_bash": {
-      "title": "the seaport’s chanukah menorah lighting + balloon bash",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "time": "3 PM",
-      "sort": 15,
-      "when": "Sun, 12/06 · 3-5pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "heineken riverdeck at pier 17",
-      "source": "The Skint",
-      "link": "https://theseaport.nyc/events/chanukah/",
-      "map": "https://maps.google.com/?q=heineken%20riverdeck%20at%20pier%2017%20NYC",
-      "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sun 3-5pm: the seaport’s chanukah menorah lighting + balloon bash: heineken riverdeck at pier 17."
-    },
-    "skint_94213_1_the_14th_annual_astoria_park_holiday_festival_tree_l": {
-      "title": "the 14th annual astoria park holiday festival + tree lighting celebration",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "time": "3 PM",
-      "sort": 15,
-      "when": "Sun, 12/06 · 3pm-5pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "astoria park great lawn",
-      "source": "The Skint",
-      "link": "https://www.centralastoria.org/events-directory/holiday-festival-tree-lighting-celebration",
-      "map": "https://maps.google.com/?q=astoria%20park%20great%20lawn%20NYC",
-      "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sun 3pm-5pm: the 14th annual astoria park holiday festival + tree lighting celebration: astoria park great lawn."
-    },
-    "skint_94213_2_the_35th_annual_tompkins_square_park_tree_lighting": {
-      "title": "the 35th annual tompkins square park tree lighting",
-      "type": "park",
-      "label": "Parks / Outdoor",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Sun, 12/06 · 5pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "NYC",
-      "source": "The Skint",
-      "link": "https://evgrieve.com/2026/11/the-35th-annual-tompkins-square-park.html",
-      "map": "https://maps.google.com/?q=NYC%20NYC",
-      "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sun 5pm: the 35th annual tompkins square park tree lighting:"
-    },
-    "skint_94213_3_the_annual_carl_schurz_park_holiday_tree_lighting": {
-      "title": "the annual carl schurz park holiday tree lighting",
-      "type": "park",
-      "label": "Parks / Outdoor",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Sun, 12/06 · 5pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "e 86th st at east end ave (yorkville)",
-      "source": "The Skint",
-      "link": "https://www.carlschurzparknyc.org/events",
-      "map": "https://maps.google.com/?q=e%2086th%20st%20at%20east%20end%20ave%20(yorkville)%20NYC",
-      "summary": "holiday lights and displays. Pulled from The Skint's public article feed: sun 5pm: the annual carl schurz park holiday tree lighting: e 86th st at east end ave (yorkville)."
-    },
-    "gary_2026_12_06_nyc_founder_reset": {
-      "title": "NYC Founder Reset",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Sun",
-      "date": "2026-12-06",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Sun, 12/06 · 6:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Othership Flatiron, 23 W 20th St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/13v0adl/NYC-Founder-Reset",
-      "map": "https://maps.google.com/?q=Othership%20Flatiron%2C%2023%20W%2020th%20St",
-      "summary": "Gary's Guide: For Series A+ founders only."
     },
     "gary_2026_12_07_alternatives_investments_data_revolution": {
       "title": "Alternatives Investments & Data Revolution",
@@ -739,6 +657,23 @@
       "map": "https://maps.google.com/?q=74Wythe%2C%2074%20Wythe%20Ave",
       "summary": "Gary's Guide: Registration is temporarily closed for Assemble NYC, but the event is going forward. Check back to this page soon, or send us a message to get a reminder when it opens back up!The Twilio team is in town for AI Week, & we're kicking things off early. We're bringing together a select group of local developers & builders for a high-energy evening experience focused entirely on the future of AI & Communications.Whether you're a local builder or traveling in for the conference, this is your chance to explore our newest product suite for the AI landscape(including Conversational Intelligence, Claude Code skills, & the Ola platform),and get the inspiration to build next-generation customer experiences.Agenda5:00 PM: Doors Open6:15 PM 6:45 PM: Twilio Conversations:The Communication Backbone for the Agentic Era7:00 PM 8:00 PM: TwilioWorld: Escape the IVR Interactive Build Challenge8:00 PM 9:30 PM: Closing receptionMost recently, we assembled in Berlin - you can get a sense for what the evening is like in this video:Space is limited. Please register as soon as possible to secure your spot.We can't wait to see you soon!"
     },
+    "gary_2026_12_08_claude_build_day": {
+      "title": "Claude Build Day",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2026-12-08",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Tue, 12/08 · 5:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/ia3wkf6/Claude-Build-Day",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Marie Roker-Jones (Founder, Curious Culture), Ryan Michie (AI Lead, Marine Tiger), Xiaochen Zhang (Founder/CEO, AI 2030)."
+    },
     "gary_2026_12_08_ai_the_culture_irl_plan_your_best_year_with_ai": {
       "title": "AI & The Culture IRL - Plan Your Best Year With AI",
       "type": "tech",
@@ -772,6 +707,23 @@
       "link": "https://www.garysguide.com/events/xncje1x/From-Pilot-To-Patient-Deploying-AI-Agents-In-Healthcare",
       "map": "https://maps.google.com/?q=Civic%20Hall%2C%20124%20E%2014th%20St",
       "summary": "Gary's Guide: With Sharon Rao (Applied AI Research, Alterra Labs)."
+    },
+    "gary_2026_12_08_cornell_tech_presents_builders_disruptors": {
+      "title": "Cornell Tech Presents - Builders & Disruptors",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2026-12-08",
+      "time": "5:30 PM",
+      "sort": 17.5,
+      "when": "Tue, 12/08 · 5:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Verizon Exec Education Center, 34 N Loop Road",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/9u48vck/Cornell-Tech-Presents-Builders-Disruptors",
+      "map": "https://maps.google.com/?q=Verizon%20Exec%20Education%20Center%2C%2034%20N%20Loop%20Road",
+      "summary": "Gary's Guide: With Eric Glyman (Co-Founder/Co-CEO of Ramp), Greg Morrisett (Dean, Cornell Tech)."
     },
     "gary_2026_12_08_atlassian_for_startups_demo_night": {
       "title": "Atlassian For Startups Demo Night",
@@ -960,6 +912,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: NachoNacho - The B2B SaaS & AI + Services Marketplace, MongoDB, & B2B NYC will host this exclusive NYC SaaS & AI Founder + Investor Annual Holiday Happy Hour. This event will include sponsored drinks & appetizers.This networking event will be exclusively for SaaS/AI:Founders (minimum Seed funded & later)C-SuitesInvestors/VCsTech mediaYour application will be carefully screened. No +1s allowed. Only approved guests will be allowed onto the premises.We regularly host Founder + VC events in NYC, SF, LA, & Austin with an amazing turnout of hundreds of participating investors & Founders. You can see photos from our previous events here to get an idea. We want everyone to have genuine conversations & build real connections here where founders can share their vision, investors can find the next great startup investment opportunity, & media members can get an inside track of the latest deals & tech trends.This is part of our NachoTuesday series, which includes in-person events as well as online thought leadership C-Suite interviews (https://nachonacho.com/nachotuesday).Special thanks to our partners:NYC B2B: The premier B2B startup community for 15,000+ founders, operators, & investors. We host monthly events that regularly have 100-200+ founders each.MongoDB: The leading modern database platform empowering developers to build flexible, scalable, data-driven applications. Their MongoDB for Startups program offers Atlas credits, Voyage AI tokens, technical expertise, & dedicated support on a modern, AI-ready data platform."
     },
+    "gary_2026_12_09_williamsburg_run_founders_creatives_coffee": {
+      "title": "Williamsburg Run - Founders, Creatives & Coffee",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "time": "7:30 AM",
+      "sort": 7.5,
+      "when": "Wed, 12/09 · 7:30am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/no6r53t/Williamsburg-Run-Founders-Creatives-Coffee",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Bringing together founders, creators, creatives, & runners from across Williamsburg for our weekly Wednesday morning run. Meet at Padel Haus Williamsburg at 7:30 AM, drop your bag, & well head out together for an easy 5K around the neighborhood. Well finish back at Padel Haus for coffee, smoothies, & a hang. Padel Haus has us covered with bag drop & showers afterward, so bring a change of clothes if youre heading straight to work. All paces welcome. Come for the run, stay for the people & coffee. See you Wednesday morning! Jonathan & Damian"
+    },
     "gary_2026_12_09_ai_summit_turn_ai_ambition_into_real_world_impact": {
       "title": "AI Summit - Turn AI Ambition Into Real-World Impact",
       "type": "tech",
@@ -1061,6 +1030,23 @@
       "link": "https://www.garysguide.com/events/xb86yet/AI-Build-Lab-For-Founders-What-Founders-Can-Do-With-AI-Now",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Take your idea from concept to launch in a series of interactive sessions. Leverage AI tools to build a live product, put it in front of users, & leave with honest feedback, concrete next steps, & the tools to keep going - no coding background required.Who it is forCurrent NYU students, Alumni, & FacultyPeople who code & people who don't.Anyone who wants to test an idea quickly & cheaply before committing time & money to it.Key highlightsHands-on from start to finish. Every session ends with something real in hand, not just notes.Real customers, not guesses. Founders talk to 5 to 10 potential users & put a working product in front of them.Two tracks. No-code founders build with tools like Lovable, Replit, v0 & Bolt. Founders who code use Claude Code or Cursor.Honest checks built in. Founders open & verify every source, set their success target before the results come in, & have a second tool test every build.A live product with a real ask. Each product goes live with a waitlist, pre-order or booking option.Demo day. The series ends with founders presenting to guest founders & investors.Tools they keep. Every founder leaves with the full Leverage kit & their own working setup.What founders walk away withA tested idea. Assumptions checked against real conversations & real data.A live product MVP. Reviewed, tested, & in front of first users, or a clear & cheap \\"
+    },
+    "gary_2026_12_09_vast_tensormesh_ai_infra_meetup": {
+      "title": "VAST & Tensormesh AI Infra Meetup",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "time": "5:30 PM",
+      "sort": 17.5,
+      "when": "Wed, 12/09 · 5:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/83qvt1x/VAST-Tensormesh-AI-Infra-Meetup",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Anat Heilper (Dir. AI Architecture, VAST Data), Gal Lapid (S/w Enggr, VAST Data), Nick Barcet (Head of Engg, Tensormesh)."
     },
     "gary_2026_12_09_junto_founder_dinner": {
       "title": "Junto Founder Dinner",
@@ -1232,40 +1218,6 @@
       "map": "https://maps.google.com/?q=Marriott%20At%20Brooklyn%20Bridge%2C%20333%20Adams%20St%2C%20Brooklyn",
       "summary": "Gary's Guide: With Michael Garner (Chief Business Diversity Officer, NYC)."
     },
-    "gary_2026_12_10_ai_product_summit": {
-      "title": "AI Product Summit",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "3 PM",
-      "sort": 15,
-      "when": "Thu, 12/10 · 3:00pm",
-      "price": "$325",
-      "free": false,
-      "place": "BrainStation, 136 Crosby St, 4th Fl",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/8jevvh5/AI-Product-Summit",
-      "map": "https://maps.google.com/?q=BrainStation%2C%20136%20Crosby%20St%2C%204th%20Fl",
-      "summary": "Gary's Guide: With Nicola Macchitella (Product, Waymo), Brian Moreno (SVP, AI Hub), Nabeel Barqawi (Product Conversational AI, Disney), Akshat Khandelwal (Product Lead, DoorDash)."
-    },
-    "gary_2026_12_10_founder_vc_dinner": {
-      "title": "Founder VC Dinner",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Thu, 12/10 · 5:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Oppenheimer & Co, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/m5wvgrl/Founder-VC-Dinner",
-      "map": "https://maps.google.com/?q=Oppenheimer%20%26%20Co%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Join us for an evening bringing together founders, venture capitalists, & investors for meaningful conversations, valuable connections, & new opportunities across the startup & investment ecosystem. Hosted at Oppenheimer & Co., this dinner creates space to exchange ideas, share perspectives, explore potential collaborations, & connect with people shaping the future of business & innovation.Expect great conversations, a room full of ambitious minds, & opportunities to build relationships that go beyond the evening. Agenda5:00 PM 6:00 PM | Curated Networking & Dinner6:00 PM - 6:10 PM | Intro of PartnersFounders BayOppenheimer & Co. Inc6:10 PM 6:40 PM | Lightning Talk6:40 PM 7:40 PM | Panel7:40 PM 8:50 PM | Open Networking8:50 PM 9:00 PM | Closing Remarks by Oppenheimer & Co. Inc Who Is This For?This dinner is designed for: Founders & Co-founders building & scaling startups Venture Capitalists & Investors looking to connect with emerging companies & fellow investors Angel Investors exploring promising founders & new opportunities Entrepreneurs & Business Leaders interested in innovation, growth, & strategic partnerships Ecosystem Builders supporting the next generation of companies What to ExpectMeaningful conversations with founders & investorsNew connections across the startup & venture capital communityOpportunities to exchange insights & explore collaborationsAn evening centered on innovation, ambition, & shared perspectives Come ready to connect, exchange ideas, & meet people building whats next.We look forward to welcoming you for an evening of conversation, collaboration, & new possibilities.About UsFounders Bay is a 200,000+ member community of founders, executives, investors & operators weekly curated events, expert workshops, & mentorship. Proudly woman-owned & operated by Mariane Bekker.Create your account at foundersbay.com to unlock the member directory, exclusive events, & perks.Follow us on IG & LinkedinEvent Terms & ConsentBy registering for & attending this event, you agree to release & hold harmless Founders Bay, its affiliates, employees, & partners from any & all liability, claims, demands, or causes of action arising out of or related to your participation in the event, to the fullest extent permitted by law.By registering, you consent to receive communications from Founders Bay, the co-hosts, the sponsors, including newsletters, event updates, & related resources. You may unsubscribe at any time.By registering, you acknowledge & agree to Founders Bays Terms of Service & Privacy Policy, including how your information may be collected, used, & shared.This event may be photographed, recorded, or filmed. By attending, you grant Founders Bay the irrevocable right & permission to use your name, likeness, image, voice, & participation in any media now known or later developed, for promotional, marketing, & editorial purposes, without compensation.Founders Bay members attend for free. Subscribe here for 30% off membership: https://foundersbay.com/membership"
-    },
     "luma_2026_12_07_vc_late_night": {
       "title": "VC Late Night",
       "type": "startup",
@@ -1277,10 +1229,10 @@
       "when": "Mon, 12/07 · 10:30pm",
       "price": "Free",
       "free": true,
-      "place": "EisnerAmper",
+      "place": "733 3rd Ave",
       "source": "Luma NYC",
       "link": "https://luma.com/dg233i92",
-      "map": "https://maps.google.com/?q=EisnerAmper%20NYC",
+      "map": "https://maps.google.com/?q=733%203rd%20Ave%20NYC",
       "summary": "Luma NYC: Matthew Hooper, Matthew Hooper, Alex Trotta, Cheryl Campos, Jack Kirkpatrick, Laurent Span, Theron McCollough, Alex Meredith"
     },
     "luma_2026_12_07_the_future_of_ai_infrastructure": {
@@ -1315,7 +1267,7 @@
       "source": "Luma NYC",
       "link": "https://luma.com/shortlistdecember",
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: The Shortlist NY, Ivor Stratford, Lauren Stein"
+      "summary": "Luma NYC: The Shortlist NY, Ivor Stratford, Lauren Stein, Betaworks"
     },
     "luma_2026_12_08_nyc_pitch_night_applied_ai": {
       "title": "NYC Pitch Night: Applied AI",
@@ -1334,6 +1286,23 @@
       "map": "https://maps.google.com/?q=Project%20Farmhouse%20NYC",
       "summary": "Luma NYC: Swissnex in New York, Swissnex in Boston and New York, C10 Labs, Anne Blum, Javad Mushtaq, Max Kuivenhoven, Raphael Emery, Sohan Daryanani, Oriane Rutsche"
     },
+    "luma_2026_12_09_the_gtm_engineer_gala": {
+      "title": "The GTM Engineer Gala",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2026-12-09",
+      "time": "12 AM",
+      "sort": 0,
+      "when": "Tue, 12/09 · 12am",
+      "price": "$49",
+      "free": false,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/4vwz7bp1",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: The GTM Engineer Lab Calendar, Noah Adelstein"
+    },
     "luma_2026_12_09_fintech_coffee_nyc": {
       "title": "Fintech Coffee NYC",
       "type": "startup",
@@ -1351,6 +1320,23 @@
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: The Financial News Network, FNN, Safi Keshvargar, Madison Hackman"
     },
+    "luma_2026_12_09_show_tell_selling_with_ai_with_profound_ramp_replit_": {
+      "title": "Show & Tell: Selling with AI (with Profound, Ramp, Replit, Pavilion RevGenius, and Mutiny)",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "time": "10 PM",
+      "sort": 22,
+      "when": "Wed, 12/09 · 10pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/2bhy3nmf",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Mutiny, Jaleh Rezaei, Pavilion"
+    },
     "nyu_tandon_2026_12_07_publishing_in_nature_biomedical_engineering": {
       "title": "Publishing in Nature Biomedical Engineering",
       "type": "tech",
@@ -1365,6 +1351,23 @@
       "place": "NYU Tandon / Online",
       "source": "NYU Tandon",
       "link": "https://engineering.nyu.edu/events/2026/12/07/publishing-nature-biomedical-engineering",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Lecture / Panel"
+    },
+    "nyu_tandon_2026_12_07_ph_d_dissertation_defense_strengthening_evidence_for": {
+      "title": "Ph.D. Dissertation Defense: Strengthening Evidence for Human-Centered Urban Transportation Planning",
+      "type": "tech",
+      "label": "Lecture / Panel",
+      "day": "Mon",
+      "date": "2026-12-07",
+      "time": "4 PM",
+      "sort": 16,
+      "when": "Mon, 12/07 · 4:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/07/phd-dissertation-defense-strengthening-evidence-human-centered-urban",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Lecture / Panel"
     },
@@ -1486,108 +1489,6 @@
       "link": "https://engineering.nyu.edu/events/2026/12/10/columbia-nyu-financial-engineering-colloquium-rene-aid-ofelia-bonesini-and-yuhua",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Lecture / Panel"
-    },
-    "nyu_tandon_2026_12_10_cue_department_holiday_celebration_2026": {
-      "title": "CUE Department Holiday Celebration 2026",
-      "type": "tech",
-      "label": "Special",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "4 PM",
-      "sort": 16,
-      "when": "Thu, 12/10 · 4:00 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/10/cue-department-holiday-celebration-2026",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Special"
-    },
-    "jc_culture_10005075_2026_12_07_toy_drive_donations_2026": {
-      "title": "Toy Drive Donations 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Mon, 12/07 · 9am",
-      "price": "Free / varies",
-      "free": true,
-      "place": "CITY OF JC CITY HALL, 280 GROVE ST, JERSEY CITY",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/toy-drive-donations-2026/2026-12-07/",
-      "map": "https://maps.google.com/?q=CITY%20OF%20JC%20CITY%20HALL%2C%20280%20GROVE%20ST%2C%20JERSEY%20CITY",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: City Hall Events Community Holiday Events Kids Activities What's Coming Up?."
-    },
-    "jc_culture_45550_2026_12_07_free_balance_fall_risk_screenings_in_jersey_city": {
-      "title": "Free Balance & Fall-Risk Screenings in Jersey City",
-      "type": "entertainment",
-      "label": "Music / Movies",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "10 AM",
-      "sort": 10,
-      "when": "Mon, 12/07 · 10am",
-      "price": "Free",
-      "free": true,
-      "place": "Holsman Physical Therapy, 961 Garfield Ave, Jersey City, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/free-balance-fall-risk-screenings-in-jersey-city/",
-      "map": "https://maps.google.com/?q=Holsman%20Physical%20Therapy%2C%20961%20Garfield%20Ave%2C%20Jersey%20City%2C%20NJ",
-      "summary": "Holsman Physical Therapy is offering free 20-minute balance and fall-risk screenings, by appointment, at its Jersey City clinic from Monday, December 7, through Friday, December 11. The screening uses the NO FALL PROTOCOL®, a set of standard tests physical therapists use to check balance and fall risk: the Berg Balance Scale, the Timed Up and Go (TUG) test, and the 4-Stage Balance Test. You leave with your results and simple next steps. According to the CDC, more than one in four adults 65 and older falls each year. No insurance or referral is needed for the screening. Call 201-932-2656 to book."
-    },
-    "jc_culture_45709_2026_12_07_grand_menorah_lighting_2026": {
-      "title": "Grand Menorah Lighting 2026",
-      "type": "park",
-      "label": "Parks / Outdoor",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Mon, 12/07 · 5pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "CITY OF JC CITY HALL, 280 GROVE ST, JERSEY CITY",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/grand-menorah-lighting-2026/",
-      "map": "https://maps.google.com/?q=CITY%20OF%20JC%20CITY%20HALL%2C%20280%20GROVE%20ST%2C%20JERSEY%20CITY",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: City Hall Events Community Holiday Events Outdoor What's Coming Up?."
-    },
-    "jc_culture_45464_2026_12_07_smush_workshop_make_a_zine_2026": {
-      "title": "SMUSH WORKSHOP – Make a Zine! 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Mon, 12/07 · 6pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "Priscilla Gardner Main Library, 472 JERSEY AVE., Jersey City, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/smush-workshop-make-a-zine-2026-4/",
-      "map": "https://maps.google.com/?q=Priscilla%20Gardner%20Main%20Library%2C%20472%20JERSEY%20AVE.%2C%20Jersey%20City%2C%20NJ",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Literature & Education What's Coming Up?."
-    },
-    "jc_culture_45195_2026_12_07_happy_hour_with_death_conversations_about_what_matte": {
-      "title": "Happy Hour with Death: Conversations About What Matters Most",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Mon",
-      "date": "2026-12-07",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Mon, 12/07 · 6pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "Porta Jersey City, 135 Newark Ave, Jersey City, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/happy-hour-with-death-conversations-about-what-matters-most/",
-      "map": "https://maps.google.com/?q=Porta%20Jersey%20City%2C%20135%20Newark%20Ave%2C%20Jersey%20City%2C%20NJ",
-      "summary": "Join us to start the conversation you keep putting off: life, death, and what you want. Come curious, pair up, get honest. Dec 7 at Porta, Jersey City."
     },
     "jc_culture_10003580_2026_12_09_hamilton_park_farmers_market_2026": {
       "title": "Hamilton Park Farmers Market 2026",
@@ -1787,20 +1688,10 @@
       "juggling",
       "ted_rosenthal"
     ],
-    "cluster_2026_12_06_3_pm": [
-      "skint_94213_0_the_seaport_s_chanukah_menorah_lighting_balloon_bash",
-      "skint_94213_1_the_14th_annual_astoria_park_holiday_festival_tree_l"
-    ],
-    "cluster_2026_12_06_5_pm": [
-      "skint_94213_2_the_35th_annual_tompkins_square_park_tree_lighting",
-      "skint_94213_3_the_annual_carl_schurz_park_holiday_tree_lighting"
-    ],
     "cluster_2026_12_07_6_pm": [
       "gary_2026_12_07_the_shortlist_founder_showcase",
       "gary_2026_12_07_deepline_gtm_ai_outcome_engg_lightning_talks",
-      "gary_2026_12_07_ai_in_women_s_health_from_diagnosis_to_care",
-      "jc_culture_45464_2026_12_07_smush_workshop_make_a_zine_2026",
-      "jc_culture_45195_2026_12_07_happy_hour_with_death_conversations_about_what_matte"
+      "gary_2026_12_07_ai_in_women_s_health_from_diagnosis_to_care"
     ],
     "cluster_2026_12_07_6_30_pm": [
       "gary_2026_12_07_counterfictional_futures_speculations_on_machine_int",
@@ -1810,9 +1701,14 @@
       "gary_2026_12_08_marketing_playbook_ai_automation",
       "gary_2026_12_08_canada_us_france_ai_business_opptys_symposium"
     ],
+    "cluster_2026_12_08_5_pm": [
+      "gary_2026_12_08_twilio_assemble_future_of_comms_ai",
+      "gary_2026_12_08_claude_build_day"
+    ],
     "cluster_2026_12_08_5_30_pm": [
       "gary_2026_12_08_ai_the_culture_irl_plan_your_best_year_with_ai",
       "gary_2026_12_08_from_pilot_to_patient_deploying_ai_agents_in_healthc",
+      "gary_2026_12_08_cornell_tech_presents_builders_disruptors",
       "gary_2026_12_08_atlassian_for_startups_demo_night"
     ],
     "cluster_2026_12_08_6_pm": [
@@ -1846,10 +1742,6 @@
     "cluster_2026_12_07_11_pm": [
       "luma_2026_12_07_the_future_of_ai_infrastructure",
       "luma_2026_12_07_the_shortlist_december_founder_showcase"
-    ],
-    "cluster_2026_12_10_4_pm": [
-      "nyu_tandon_2026_12_10_columbia_nyu_financial_engineering_colloquium_rene_a",
-      "nyu_tandon_2026_12_10_cue_department_holiday_celebration_2026"
     ]
   }
 }
