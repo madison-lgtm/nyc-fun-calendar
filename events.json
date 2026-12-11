@@ -1,245 +1,245 @@
 {
   "meta": {
-    "checked": "Dec 10, 2026, 11:00 PM EST",
+    "checked": "Dec 11, 2026, 4:49 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
         "iso": "2026-12-11",
-        "key": "Thu",
-        "label": "Thu",
-        "date": "Dec 10"
-      },
-      {
-        "iso": "2026-12-12",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-12",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-13",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-14",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-15",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-16",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
+      },
+      {
+        "iso": "2026-12-17",
+        "key": "Thu",
+        "label": "Thu",
+        "date": "Dec 17"
       }
     ],
     "monthDays": [
       {
         "iso": "2026-12-11",
-        "key": "Thu",
-        "label": "Thu",
-        "date": "Dec 10"
-      },
-      {
-        "iso": "2026-12-12",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-12",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-13",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-14",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-15",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-16",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-17",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-19",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-20",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-21",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-22",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-23",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-24",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-25",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-26",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-27",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-28",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-29",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2026-12-30",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2026-12-31",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-05",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-06",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-07",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-08",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-09",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
+      },
+      {
+        "iso": "2027-01-10",
+        "key": "Sun",
+        "label": "Sun",
+        "date": "Jan 10"
       }
     ],
-    "todayKey": "Thu",
+    "todayKey": "Fri",
     "times": [
-      "1 AM",
       "8 AM",
       "9 AM",
+      "9:15 AM",
       "9:30 AM",
       "10 AM",
       "10:45 AM",
@@ -257,7 +257,8 @@
       "6 PM",
       "6:30 PM",
       "7 PM",
-      "8 PM"
+      "8 PM",
+      "11 PM"
     ]
   },
   "events": {
@@ -448,261 +449,6 @@
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
     },
-    "gary_2026_12_10_nyc_technology_forum": {
-      "title": "NYC Technology Forum",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "8 AM",
-      "sort": 8,
-      "when": "Thu, 12/10 · 8:00am",
-      "price": "Free",
-      "free": true,
-      "place": "Marriott At Brooklyn Bridge, 333 Adams St, Brooklyn",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/dwgjuxc/NYC-Technology-Forum",
-      "map": "https://maps.google.com/?q=Marriott%20At%20Brooklyn%20Bridge%2C%20333%20Adams%20St%2C%20Brooklyn",
-      "summary": "Gary's Guide: With Michael Garner (Chief Business Diversity Officer, NYC)."
-    },
-    "gary_2026_12_10_the_2027_ai_playbook_tangible_business_outcomes": {
-      "title": "The 2027 AI Playbook - Tangible Business Outcomes",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "9:30 AM",
-      "sort": 9.5,
-      "when": "Thu, 12/10 · 9:30am",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/1942gk7/The-2027-AI-Playbook-Tangible-Business-Outcomes",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Everyone is talking about AI, but far fewer people can tell you what it has actually delivered. La Creme de la STEM & The AI Collective are bringing together three leaders who are building & backing AI every day for a candid morning conversation about what's working. Panelists Laura Colagrande, GTM & Partnerships at Vercel Christine Hong, Founder's Office at Dust Mirit Lugassi, Early-Stage Investor at Laconia Capital Moderator Marion Siboni, CEO & Founder of La Creme de la STEM From real enterprise use cases to agentic AI in everyday practice, we'll go past the hype & get practical about where AI fits & how teams can get started. Come with your questions, & leave with ideas you can take back to your own team. Registration requires approval. Venue details will be shared with registered guests."
-    },
-    "gary_2026_12_10_substack_creative_club_align_your_business_your_bran": {
-      "title": "Substack Creative Club: Align Your Business & Your Brand with Ellen Hockley at Fabrik",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "12 PM",
-      "sort": 12,
-      "when": "Thu, 12/10 · 12:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/53ghijc/Substack-Creative-Club-Align-Your-Business-amp-Your-Brand-with-Ellen-Hockley-at-Fabrik",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: You must sign up on the Fabrik App to get the full details be approved."
-    },
-    "gary_2026_12_10_ai_product_summit": {
-      "title": "AI Product Summit",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "3 PM",
-      "sort": 15,
-      "when": "Thu, 12/10 · 3:00pm",
-      "price": "$325",
-      "free": false,
-      "place": "BrainStation, 136 Crosby St, 4th Fl",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/8jevvh5/AI-Product-Summit",
-      "map": "https://maps.google.com/?q=BrainStation%2C%20136%20Crosby%20St%2C%204th%20Fl",
-      "summary": "Gary's Guide: With Nicola Macchitella (Product, Waymo), Brian Moreno (SVP, AI Hub), Nabeel Barqawi (Product Conversational AI, Disney), Akshat Khandelwal (Product Lead, DoorDash)."
-    },
-    "gary_2026_12_10_founder_vc_dinner": {
-      "title": "Founder VC Dinner",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Thu, 12/10 · 5:00pm",
-      "price": "$20",
-      "free": false,
-      "place": "Oppenheimer & Co, 666 3rd Ave",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/v8py1n3/Founder-VC-Dinner",
-      "map": "https://maps.google.com/?q=Oppenheimer%20%26%20Co%2C%20666%203rd%20Ave",
-      "summary": "Gary's Guide: With Veni Dhir (ADP Ventures), Priyanka Yerandekar (Venture Forward Capital), Victoria Liu (S2G Investments), Erica Minnihan (Reign Ventures), Aryuna Merdygeeva (Olhon Social Capital), Radha Amalraj (Founder/CEO, Stealth AI Startup)."
-    },
-    "gary_2026_12_10_1pb_founder_pitch_night_pitch_for_5k": {
-      "title": "1PB Founder Pitch Night - Pitch For $5K",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "5:30 PM",
-      "sort": 17.5,
-      "when": "Thu, 12/10 · 5:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "The Grisly Pear, 243 W 54th St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/bja45yd/1PB-Founder-Pitch-Night-Pitch-For-5K",
-      "map": "https://maps.google.com/?q=The%20Grisly%20Pear%2C%20243%20W%2054th%20St",
-      "summary": "Gary's Guide: With Louis Vichy (Co-Founder, OpenRouter)."
-    },
-    "gary_2026_12_10_daytona_ai_builders": {
-      "title": "Daytona AI Builders",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "5:30 PM",
-      "sort": 17.5,
-      "when": "Thu, 12/10 · 5:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/3ywa4e0/Daytona-AI-Builders",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Muhammad Annas Hashmi (DevRel, Daytona), Marijan Cipcic (Principal Events, Daytona)."
-    },
-    "gary_2026_12_10_dev_ai_nyc": {
-      "title": "Dev AI NYC",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "5:30 PM",
-      "sort": 17.5,
-      "when": "Thu, 12/10 · 5:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, 166 Crosby St, 11th Fl",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/um2unl7/Dev-AI-NYC",
-      "map": "https://maps.google.com/?q=Venue%2C%20166%20Crosby%20St%2C%2011th%20Fl",
-      "summary": "Gary's Guide: With Charlton McIlwain (Prof. Media, Culture & Communication @ NYU)."
-    },
-    "gary_2026_12_10_the_builder_series": {
-      "title": "The Builder Series",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Thu, 12/10 · 6:00pm",
-      "price": "$25",
-      "free": false,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/91q9mff/The-Builder-Series",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With founders, operators, investors & others."
-    },
-    "gary_2026_12_10_voice_ai_stack_building_w_eliseai_assemblyai": {
-      "title": "Voice AI Stack - Building w/ EliseAI & AssemblyAI",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Thu, 12/10 · 6:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/4gp31dk/Voice-AI-Stack-Building-w-EliseAI-AssemblyAI",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Akshay Ramaswamy & Shruti Goli (Products, EliseAI), Luka Chkhetiani (Head of Realtime Research, AssemblyAI), Justin Zhao (Engg Tech Lead, EliseAI)."
-    },
-    "gary_2026_12_10_the_infinite_wager_risk_uncertainty_philosophy_of_pr": {
-      "title": "The Infinite Wager - Risk, Uncertainty & Philosophy Of Predictive Tech",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "6:30 PM",
-      "sort": 18.5,
-      "when": "Thu, 12/10 · 6:30pm",
-      "price": "$10",
-      "free": false,
-      "place": "Index Greenpoint, 698 Manhattan Ave, 2nd Fl, Brooklyn",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/qy9daor/The-Infinite-Wager-Risk-Uncertainty-Philosophy-Of-Predictive-Tech",
-      "map": "https://maps.google.com/?q=Index%20Greenpoint%2C%20698%20Manhattan%20Ave%2C%202nd%20Fl%2C%20Brooklyn",
-      "summary": "Gary's Guide: With Emma Stamm (Founder, Lenox Institute for Advanced Study)."
-    },
-    "gary_2026_12_10_fintech_dinner_w_basic_capital": {
-      "title": "FinTech Dinner w/ Basic Capital",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Thu, 12/10 · 7:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Midtown, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/u9ywzyh/FinTech-Dinner-w-Basic-Capital",
-      "map": "https://maps.google.com/?q=Midtown%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: The best conversations at a fintech company happen when the CEO, CFO, CHRO, & COO are in the same room. Outside of board meetings, that rarely happens. This dinner fixes that. Basic Capital is hosting a small, curated dinner for C-suite leaders at NYC fintech companies. No panels, no slides, no pitches. Just good food & an honest conversation across functions. Expect to talk about what's on everyone's plate right now: --> Scaling the team without blowing up the budget --> Hiring & keeping great people in a competitive market --> Compliance, risk, & building for regulators --> Comp, benefits, & what employees actually value Where finance, people, & ops leaders keep missing each other A CFO hears how a CHRO thinks about retention. A COO hears how a CEO thinks about headcount. Everyone leaves with ideas they wouldn't get from their own function. Seats are limited to keep the conversation real. Request your spot below. We'd love to have you at the table."
-    },
-    "gary_2026_12_10_the_next_version_dinner_for_exceptional_founders": {
-      "title": "The Next Version - Dinner For Exceptional Founders",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Thu, 12/10 · 7:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/t5yi3jt/The-Next-Version-Dinner-For-Exceptional-Founders",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Mercury & Unicorner invite you to The Next Version: a 10-person Series A+ founder dinner. No panel or pitches. Request to join; the location will be shared with approved guests."
-    },
-    "gary_2026_12_10_cultivated_capital_dinner_for_gps_lps_founders": {
-      "title": "Cultivated Capital - Dinner For GPs, LPs & Founders",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Thu, 12/10 · 7:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/d9td4i2/Cultivated-Capital-Dinner-For-GPs-LPs-Founders",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Constance Thurmond (Kora Insights)."
-    },
-    "gary_2026_12_10_nyc_founders_funders_holiday_party": {
-      "title": "NYC Founders & Funders Holiday Party",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "8 PM",
-      "sort": 20,
-      "when": "Thu, 12/10 · 8:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/9amzu2j/NYC-Founders-Funders-Holiday-Party",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Deel & Soma Capital."
-    },
     "gary_2026_12_11_madison_avenue_media_advertising_hackathon": {
       "title": "Madison Avenue - Media & Advertising Hackathon",
       "type": "tech",
@@ -770,6 +516,23 @@
       "link": "https://www.garysguide.com/events/526t246/Madison-Avenue-Media-Advertising-Hackathon",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Plug & Play VC."
+    },
+    "gary_2026_12_12_build_a_gtm_automation_with_micro": {
+      "title": "Build a GTM Automation with Micro",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Sat",
+      "date": "2026-12-12",
+      "time": "9:30 AM",
+      "sort": 9.5,
+      "when": "Sat, 12/12 · 9:30am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/g2ljqe6/Build-a-GTM-Automation-with-Micro",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Build a GTM Automation Build one automation. Get access to them all.Every participant gets access to all GTM automations built during the hackathon, a shared library of workflows you can use and customize for your own business.Join Micro, Corgi, and NYC B2B at Corgi Cafe for a hands-on day of building with founders, GTM engineers, sales and marketing professionals, developers, and AI enthusiasts.Turn your idea into a working AI-powered workflow for lead generation, prospect research, personalized outreach, competitive intelligence, content creation, or another GTM challenge.What to expectBuild a functional AI-powered GTM automation.Discover new AI tools, APIs, and agentic workflows.Collaborate with founders, engineers, and GTM professionals.Present your automation to fellow participants.Get access to every automation built during the hackathon.Network with NYC's growing AI and startup community.About MicroMicro connects your agent to 120+ tools and 4,000+ API endpoints across sales, marketing, data enrichment, web scraping, SEO, social media, and more. One platform, pay only for what you use.Micro makes building sophisticated AI agents and automations faster, easier, and much more affordable. Simply pay for what you use, without committing to subscriptions.Bring an idea and a laptop. Leave with your own automation and access to everyone else's.Join our NYC Whatsapp communityConnect with builders and founders for more NYC events, weekly coworking, hackathons, happy hours, networking, demos, pitches, and more.Presented by Micro, Corgi & NYC B2B."
     },
     "gary_2026_12_13_fifth_avenue_agentic_commerce_hack": {
       "title": "Fifth Avenue - Agentic Commerce Hack",
@@ -907,6 +670,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Celebrate another year of building, grit, & growth with the people who lived it right alongside you. Join the NYC Founders Club for our annual Holiday Party-an evening to step away from the daily grind, raise a glass, & celebrate the incredible community driving New York tech forward. We're taking over the room for great drinks, festive bites, music, & effortless conversation with fellow founders, operators, & creators across the city. Space is limited to keep the room buzzing yet connected. Reserve your spot & let's toast to the season together!"
     },
+    "gary_2026_12_14_business_owners_meetup": {
+      "title": "Business Owners Meetup",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Mon",
+      "date": "2026-12-14",
+      "time": "7 PM",
+      "sort": 19,
+      "when": "Mon, 12/14 · 7:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/xjqc34a/Business-Owners-Meetup",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: A curated evening with business owners, founders and creators to connect over drinks in a relaxed, high-quality setting.FormatFree-flow networking throughout the evening in a small group setting (30-50 people).Lova Kremer is the Chief Marketing Officer at Lightning Media Global, a curated community designed to bridge the gap between digital creators and high-velocity entrepreneurs.We don't just host \\"
+    },
     "gary_2026_12_15_qcon_ai": {
       "title": "QCon AI",
       "type": "tech",
@@ -975,6 +755,57 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Good pizza. Great conversations. Cool AI projects.Join us at Fabrik in Tribeca for another NYC AI Builder Night, hosted by Vonage!This time, we're keeping things casual. No presentations or workshops. Just a room full of people interested in building with AI, sharing ideas, learning from each other, & making new connections.What's Happening? Pizza & PeopleGrab a slice, meet other AI builders, & find out what people around NYC are experimenting with. AI Demo: TBDBenjamin Aronov from Vonage will kick things off with a quick demo of an AI agent. Show & TellWorking on something cool? We'd love to see it!Share an AI app, agent, automation, experiment, or even something that isn't quite working yet. Demos can be informal. No slides required. Open Build & HangoutThe rest of the evening is yours. Work on your own project, get feedback, find a collaborator, exchange ideas, or simply hang out & talk AI.Who Should Come?Whether you're a developer shipping AI agents, a founder experimenting with AI products, or someone who's just starting to build, you're welcome.You don't need a finished project or advanced technical skills. We're bringing together people who are curious, creative, & interested in what AI makes possible.Bring your laptop if you want to build. Bring your curiosity either way."
     },
+    "gary_2026_12_15_ai_circle_x_epam_signal_noise_downtown_nyc_gallery_n": {
+      "title": "AI CIRCLE X EPAM | Signal & Noise: Downtown NYC Gallery Night for AI Researchers",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2026-12-15",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Tue, 12/15 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/hynn8ki/AI-CIRCLE-X-EPAM-Signal-amp-Noise-Downtown-NYC-Gallery-Night-for-AI-Researchers",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: An NYC Gallery Night for the People Building AIHosted by EPAM AI CircleA year of benchmarks, breakthroughs, failed experiments, and things that worked in the demo but definitely not in production.We figured the people behind it all deserve a proper night out.This December, EPAM and AI Circle are taking over two floors of a downtown New York gallery for an evening bringing together the researchers, engineers, and builders advancing artificial intelligence.The Evening6:006:30 PM | Arrival, drinks & introductions6:3010:00 PM | Open private art gallery across two floors, live music/DJ, food, drinks & great companyExplore the space, enjoy the music, have some great food & drinks, and make your way into conversations worth having.The idea is simple: Less noise. Better signal.We spend so much of the year debating model capabilities, chasing benchmarks, debugging systems, and figuring out what actually works beyond the research paper.But some of the most interesting conversations happen when there's no presentation, no agenda, and no one trying to sell you anything. This is an evening for those conversations.Meet the researcher whose paper you've been following. Find out what another team learned when their agent finally hit production. Trade thoughts on what's overhyped, what's underrated, and what might actually change the field next year.Or forget about AI entirely for a few hours. We promise that's allowed too.The Evening6:006:30 PM | Arrival, drinks & introductions6:309:00 PM | Open private art gallery across two floors, live music, food, drinks & great companyExplore the space, enjoy the music, and make your way into conversations worth having.Who's in the Room?A curated mix of people working across the frontier of AI:AI and ML researchers from frontier labs, research institutions, and industryResearch and software engineers building next-generation models and systemsEvaluation, post-training, inference, and infrastructure specialistsTechnical program managers, founders, and hands-on AI buildersNot another room full of people talking about AI. A room full of people actually building it.Who Should Join?If you've spent the year with your head down in the research, the code, the experiments, or the deployment challenges, consider this your invitation to come up for air.Bring your curiosity. Bring your opinions. Bring the colleague who's been living in the same codebase for six months.We'll take care of the rest.Good art. Good music. Great minds. See you downtown, NYC.Feel free to invite colleagues and peers who would enjoy the evening. Space is limited, and registration is subject to host approval.epam is a global digital engineering and AI transformation company working at the intersection of software engineering, cloud, data, and artificial intelligence. The company partners with organizations to build and scale AI-enabled products, platforms, and enterprise systems, with a focus on turning emerging technologies into reliable, production-ready solutions. Learn more about epam.AI Circle is a community of practitioners across research and deployment that are advancing the frontier of AI. Our members come from frontier AI native startups through large enterprises. We host events at our chapters in SF, NYC, Seattle, London, Paris, MIT and Stanford. Learn more about AI Circle."
+    },
+    "gary_2026_12_15_trader_tuesday_no_3_builders_traders_founders": {
+      "title": "Trader Tuesday No. 3 - Builders, Traders & Founders",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2026-12-15",
+      "time": "6:30 PM",
+      "sort": 18.5,
+      "when": "Tue, 12/15 · 6:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "PubKey - The Bitcoin Bar, 85 Washington Pl",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/m8k29um/Trader-Tuesday-No-3-Builders-Traders-Founders",
+      "map": "https://maps.google.com/?q=PubKey%20-%20The%20Bitcoin%20Bar%2C%2085%20Washington%20Pl",
+      "summary": "Gary's Guide: With Arushi Sharma (Founding Team, Strategy & Growth, The NYC Memo), Anand Raj (Founding Team, The NYC Memo)."
+    },
+    "gary_2026_12_15_is_software_dead_group_discussion": {
+      "title": "Is Software Dead? (Group Discussion)",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2026-12-15",
+      "time": "6:30 PM",
+      "sort": 18.5,
+      "when": "Tue, 12/15 · 6:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/8iqydfa/Is-Software-Dead-Group-Discussion",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Where are you finding yourself on the software is dead/in the future cheap AIs will just do whatever people want on the fly\\"
+    },
     "gary_2026_12_15_how_dangerous_is_ai_really": {
       "title": "How Dangerous Is AI, Really?",
       "type": "tech",
@@ -991,6 +822,40 @@
       "link": "https://www.garysguide.com/events/hzw1vrp/How-Dangerous-Is-AI-Really",
       "map": "https://maps.google.com/?q=Pete's%20Candy%20Store%2C%20709%20Lorimer%20St%2C%20Brooklyn",
       "summary": "Gary's Guide: With Emily Forlini (AI Reporter, Fortune)."
+    },
+    "gary_2026_12_15_rsvp_to_nyc_ai_builders_holiday_party_botopia_finale": {
+      "title": "RSVP to NYC AI Builders Holiday Party + BOTOPIA Finale | a16z x Cognition | Partiful",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2026-12-15",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Tue, 12/15 · 11:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/m7jsiqn/RSVP-to-NYC-AI-Builders-Holiday-Party-BOTOPIA-Finale-a16z-x-Cognition-Partiful",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: . .Join a16z and Cognition for a holiday party with NYC's AI builders. Expect hot chocolate, bites, holiday cheer, a Bot competition, and of course, Cognition's infamous Devin plushies.' ?An engineering teammate that owns a goal. It plans the work, leads a team of Devins in parallel, checks their work and brings you only the decisions that need you. Pick a real engineering outcome your company owns today and hand it to a Devin Bot. The bigger the job, the better. Some examples from our team: . We pointed a Bot at our iOS app and it built the Android version: 1,134 PRs in 44 days, with zero Android engineers. . One studio runs about 20 Bots that cover Unity, UI, iOS, Android, testing and releases. They went from 50 to 1,900 PRs a week. ' , . Hand it a rival's product and have it close every gap before your next launch. . Apply by Sat, Dec 12, 11:59 PM ET. Tell us the most ambitious job you'd give your Devin Bot.. Submit by Sun, Dec 13, 5:00 PM ET. Via screen recording, send the goal you gave your Bot, what it shipped and how often it needed you.Judges score scope of work, autonomy and business impact. : https://tally.so/r/gb0LjKFinalists pitch their company and their Bot live to the room. Winners get a pitch meeting with an a16z partner for potential funding, and up to $500,000 in Devin credits to run their Bot for a year. Not competing and want your own bot? We'll set you up with a Devin Bot when you arrive. Our team will be around all night to help. : : Doors open: : Finalists pitch live: : Winners announced: : Party wrapsCredits and funding are not guaranteed; any investment is at a16z's discretion."
+    },
+    "gary_2026_12_16_the_capital_summit": {
+      "title": "The Capital Summit",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2026-12-16",
+      "time": "9 AM",
+      "sort": 9,
+      "when": "Wed, 12/16 · 9:00am",
+      "price": "$950",
+      "free": false,
+      "place": "The Mezzanine, 55 Broadway",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/8ghcazd/The-Capital-Summit",
+      "map": "https://maps.google.com/?q=The%20Mezzanine%2C%2055%20Broadway",
+      "summary": "Gary's Guide: With Katie Weiss (Principal / US, ff Venture Capital), Victoria Pettibone (CIO and Managing Partner, Astia), David Rose (Founder & Executive Chairman, Gust), Alex King (Managing Partner, Plain Sight Capital), Meir Rabkin (Managing Partner, Blue Vision Capital), Sonny Vo (General Partner, Nanostar Ventures), Matt Wolfman (Principal, UP.Partners), Erica Duignan Minnihan (General Partner, Reign Ventures), Zenetta Burger (Partner, Giant Ventures)."
     },
     "gary_2026_12_16_onesixone_ventures_holiday_soiree": {
       "title": "OneSixOne Ventures Holiday Soiree",
@@ -1093,6 +958,40 @@
       "link": "https://www.garysguide.com/events/qbwtkwh/FoundersBoost-Demo-Day",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Demos by 20xwork, DUKE Analytics, Sapphi, Second Seat AI, SparkLift, Vester."
+    },
+    "gary_2026_12_16_sweater_weather_gtm": {
+      "title": "Sweater Weather GTM",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2026-12-16",
+      "time": "6:30 PM",
+      "sort": 18.5,
+      "when": "Wed, 12/16 · 6:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Interlude Rooftop Lounge, Full details upon confirmation",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/pq1kteu/Sweater-Weather-GTM",
+      "map": "https://maps.google.com/?q=Interlude%20Rooftop%20Lounge%2C%20Full%20details%20upon%20confirmation",
+      "summary": "Gary's Guide: Sweater Weather GTM is an invite-only evening for GTM leaders - Founders, CROs, & Sales, PreSales, & Solutions leaders at SaaS companies. There are no pitches & no badge scanning, just real conversations, good drinks & highly questionable knitwear. What to expect: Best GTM leaders, one rooftop, & no pipeline talks. Ugliest sweater wins a prize. Be prepared. Wed, Dec 16 6:30 to 9:30pm Midtown: Invite-only night at Interlude rooftop lounge Hand-picked cocktails & food, just like the guest list Entry Ticket: YOU MUST WEAR AN UGLY CHRISTMAS SWEATER Spots are limited & every RSVP is approved by the hosts, so the room stays small & the conversations stay real."
+    },
+    "gary_2026_12_17_claude_on_cacao_salon_for_founders": {
+      "title": "Claude on Cacao - Salon for Founders",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2026-12-17",
+      "time": "10 AM",
+      "sort": 10,
+      "when": "Thu, 12/17 · 10:00am",
+      "price": "$45",
+      "free": false,
+      "place": "Fabrik Tribeca, 12-16 Vestry St, 4th Fl",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/br4qudr/Claude-on-Cacao-Salon-for-Founders",
+      "map": "https://maps.google.com/?q=Fabrik%20Tribeca%2C%2012-16%20Vestry%20St%2C%204th%20Fl",
+      "summary": "Gary's Guide: Claude writes your emails. Claude drafts your pitch. Claude sands down every rough edge. So where did you go? We're trading the mess for the polish, & the mess is where people actually meet: the pause, the wrong word, the thing you almost didn't say. When every pitch, post & apology comes out flawless, flawless stops meaning anything. Authentic becomes the new average. So we're gathering for a morning of thought-provoking conversation about what it means to stay human while we build with AI. Which parts of your voice are worth protecting? What do we lose when the hard sentence gets written for us? What kind of AI future are we agreeing to, one shortcut at a time? The room votes on one question to go deep on: keeping your own voice in the age of Claude, the AI future we're willing to accept, or why the best work with Claude needs something to push against. We open with cacao & connection practices, so you arrive in your body before you speak. Then breakfast, & twenty founders, creatives & technologists being honest out loud. Leave the polish at the door. Hosted by Sasha Sakhar of SUGARHAUS, who holds the space with cacao & connection practices; Diamando Stratakos, AI creative director & storytelling coach; & Geoff Scott, CTO, founder & SIM New York Metro board member."
     },
     "gary_2026_12_17_numeraxial_ai_investment_platform_launch": {
       "title": "Numeraxial AI Investment Platform Launch",
@@ -1213,22 +1112,90 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Building a startup is hard, doing it in isolation is 1000x harder!Run by founders, for founders. This is your chance to meet amazing people, who become friends.Share, brainstorm, problem-solve & give back - & let's make things a little easier as we create the next big thing.All events at lu.ma/theknowledgeshop"
     },
-    "luma_2026_12_11_founders_funders_nyc_holiday_party": {
-      "title": "Founders & Funders NYC Holiday Party",
+    "gary_2026_12_18_robotax_techwalk": {
+      "title": "RoboTax TechWalk",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Fri",
+      "date": "2026-12-18",
+      "time": "9 AM",
+      "sort": 9,
+      "when": "Fri, 12/18 · 9:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Central Park, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/43oh5ff/RoboTax-TechWalk",
+      "map": "https://maps.google.com/?q=Central%20Park%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Arielle Shipper (Head of Ops, Every), Michelle Sahar (Head of Policy, OpenPolicy), Susan Youngblood (BVP)."
+    },
+    "gary_2026_12_18_holiday_tech_happy_hour": {
+      "title": "Holiday Tech Happy Hour",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Fri",
+      "date": "2026-12-18",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Fri, 12/18 · 5:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Time Out Market Union Sq, 124 E 14th St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/j0qv399/Holiday-Tech-Happy-Hour",
+      "map": "https://maps.google.com/?q=Time%20Out%20Market%20Union%20Sq%2C%20124%20E%2014th%20St",
+      "summary": "Gary's Guide: With Startup Grind."
+    },
+    "gary_2027_01_06_co_working_for_social_entrepreneurs": {
+      "title": "Co-Working For Social Entrepreneurs",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2027-01-06",
+      "time": "2 PM",
+      "sort": 14,
+      "when": "Wed, 01/06 · 2:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Anew Caf & Goods, 526 Hudson St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/9xv4utw/Co-Working-For-Social-Entrepreneurs",
+      "map": "https://maps.google.com/?q=Anew%20Caf%20%26%20Goods%2C%20526%20Hudson%20St",
+      "summary": "Gary's Guide: A weekly gathering where you can join fellow social impact entrepreneurs of all stripes & co-work over coffee & pastries at Anew Caf & Goods. We'll reserve space in the caf for the meeting, please order a drink or pastry. Looking forward to seeing you! Anew is a gathering space & discovery center for social transformation located in NYC. We host interactive events & workshops, an accelerator program for nonprofits, & a retail lab featuring ethically-sourced coffee & gifts."
+    },
+    "gary_2027_01_07_apm_product_teardown_interviews_101": {
+      "title": "APM Product Teardown Interviews 101",
       "type": "startup",
       "label": "Startup / Business",
       "day": "Thu",
-      "date": "2026-12-11",
-      "time": "1 AM",
-      "sort": 1,
-      "when": "Thu, 12/11 · 1am",
+      "date": "2027-01-07",
+      "time": "1 PM",
+      "sort": 13,
+      "when": "Thu, 01/07 · 1:00pm",
       "price": "Free",
       "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/oggjcok5",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Deel Startup Club, Paola Villanueva, Madeleine Futterman, Jordynn Johnson-Knoops, Max Kuivenhoven, Lou Abrams, Julia Miklasevich, Patrick Steyn"
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/qv2d5p7/APM-Product-Teardown-Interviews-101",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: SKYLER'S PRODUCT SQUADThe #1 IRL community for college women in Product Management. Elevate your career, develop your product sense, cultivate community.Instagram: @skylersproductsquadNewsletter: skylerbasco.beehiiv.comFor paid Fabrik Members: Message Skyler Basco in the Fabrik Slack for a free ticket.ABOUTAn insider intensive on how to ace APM Product Teardown interviews at Big Tech companies like Microsoft, Google, Disney, & more. We'll break down Skyler's proven 5-step framework for Product Teardown interviews, then you'll practice live with real teardown prompts, peers, & feedback in the room.Skyler Basco is a Tech Content Creator (100K+), Ex-Microsoft Product Manager, & Founder & APM Career Coach at Student to Big Tech. She's helped 100+ women land Associate Product Manager (APM) offers at Fortune 500 companies, & has spoken at Harvard, Princeton, Columbia, TEDx, & more.LinkedIn (56K+): @skylerbascoInstagram (33K+): @theskylerbascoWHO IS THIS FORIf you're a college woman, this is definitely 100% for you if:Youve been actively applying to Associate Product Manager (APM) roles, yet still get rejected & ghosted.You are 100% serious & committed to becoming an Associate Product Manager (APM) within the next year.You crave a community of female APMs to lean on.You want to go from rejections to endless APM offers.You're ready to elevate your life, mindset, & PM career.SCHEDULE1:00 PM - 1:10 PM: Registration1:10 PM - 2:00 PM: Workshop2:00 PM - 2:40 PM: Group Photos, Peer Mock Interviews, & 1:1 Photo Ops2:40 PM - 3:20 PM: Hot Seat Interviews & Live Feedback3:20 PM - 3:45 PM: Live LinkedIn Post Challenge3:45 PM - 4:00 PM: Awards & GiveawaysRegistration opens at 1:00 PM & doors close at exactly 1:10 PM. Please arrive by 1:10 PM, as you may be turned away if you arrive late.WHAT TO BRINGValid U.S. Photo ID (i.e. drivers license) for security check-inFully-charged mobile device with the apps downloaded:Luma (for QR code check-in)LinkedIn (for Live LinkedIn Post Challenge)Fully-charged laptop (optional), if you prefer to take notes digitallyPurse, tote bag, and/or laptop briefcase for your itemsDue to venue capacity, please do not bring suitcases. Notebooks & pens will also be provided to take notes.DRESS CODENeutral Business Professional, with Pops of Dark Red. Dress the part & you'll be eligible for our \\"
+    },
+    "gary_2027_01_07_startup_tech_mixer": {
+      "title": "Startup & Tech Mixer",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2027-01-07",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Thu, 01/07 · 5:00pm",
+      "price": "$5",
+      "free": false,
+      "place": "Sour Mouse, 110 Delancey St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/e4szuup/Startup-Tech-Mixer",
+      "map": "https://maps.google.com/?q=Sour%20Mouse%2C%20110%20Delancey%20St",
+      "summary": "Gary's Guide: NYC Tech &Startup Mixer - brought to you by Startup+ We're putting founders, engineers, investors, recruiters, freelancers, & mentors in the same room for a night of straightup networking. No panels, no speeches-just real conversations. If you're testing an idea, raising cash, or hiring your first dev, this is the place to be. Newsletter (exclusive entry & event drops): https://newsletter.startupplus.club Sponsorship / press: email - contact@startupplus.club Volunteer (Complimentary Ticket): email - contact@startupplus.club Why swing by? Meet 100+ builders & backers in one go Swap stories, get quick feedback, share lessons learned Spot future cofounders, investors, customers-maybe all three What's the setup? We've got a dedicated space, & name tags at the door Flash a business card or a LinkedIn QR-whatever works Dress code? Businesscasual. Jeans totally fine. A quick word on Startup+ We kicked this off in 2021, in the middle of the pandemic, because Zoom mixers just weren't cutting it. Fastforward: 25k members, 75+ mixers, 12 pitch nights, & 6000 folks through the doors. We keep it simple-connect good people & let the magic happen. Headsup: capacity is capped. Only confirmed Luma RSVPs are admitted at the door. Walkins = no go. Fine print : By joining, you agree that photos/video taken may be used in future Startup+ promos. Also, you agree that the contact info collected will be used to send future event invites & promotions via newsletter/other event platforms. See you IRL!!!"
     },
     "luma_2026_12_11_robot_hackathon_sim_jam": {
       "title": "Robot Hackathon: Sim Jam",
@@ -1246,74 +1213,6 @@
       "link": "https://luma.com/2harruur",
       "map": "https://maps.google.com/?q=Viam%20NYC",
       "summary": "Luma NYC: Viam, Camila Lamoratta, Alyssa Demirjian, Shannon Bradshaw"
-    },
-    "nyu_tandon_2026_12_10_ph_d_dissertation_defense_intersect_a_framework_for_": {
-      "title": "Ph.D. Dissertation Defense: Intersect: A Framework for the Assessment of the Urban Environmental Microbiome",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "2 PM",
-      "sort": 14,
-      "when": "Thu, 12/10 · 2:00 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/10/phd-dissertation-defense-intersect-framework-assessment-urban-environmental",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
-    },
-    "nyu_tandon_2026_12_10_columbia_nyu_financial_engineering_colloquium_rene_a": {
-      "title": "Columbia-NYU Financial Engineering Colloquium: Rene Aïd, Ofelia Bonesini, and Yuhua Zhu",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "4 PM",
-      "sort": 16,
-      "when": "Thu, 12/10 · 4:00 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/10/columbia-nyu-financial-engineering-colloquium-rene-aid-ofelia-bonesini-and-yuhua",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
-    },
-    "nyu_tandon_2026_12_10_cue_department_holiday_celebration_2026": {
-      "title": "CUE Department Holiday Celebration 2026",
-      "type": "tech",
-      "label": "Special",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "4 PM",
-      "sort": 16,
-      "when": "Thu, 12/10 · 4:00 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/10/cue-department-holiday-celebration-2026",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Special"
-    },
-    "nyu_tandon_2026_12_10_chemists_club_2026_eggnog_gala": {
-      "title": "Chemists' Club: 2026 Eggnog Gala",
-      "type": "tech",
-      "label": "Career Development",
-      "day": "Thu",
-      "date": "2026-12-10",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Thu, 12/10 · 6:00 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/10/chemists-club-2026-eggnog-gala",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Career Development"
     },
     "nyu_tandon_2026_12_11_anti_fouling_soft_composite_materials_using_stimuli_": {
       "title": "Anti-Fouling Soft Composite Materials Using Stimuli-Responsive Reconfiguration",
@@ -1399,6 +1298,74 @@
       "link": "https://engineering.nyu.edu/events/2026/12/15/civil-engineering-capstone-final-presentations-day-1",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Special"
+    },
+    "nyu_tandon_2026_12_15_urban_branch_pub_talks_do_trees_save_cities": {
+      "title": "Urban Branch Pub Talks: Do Trees Save Cities?",
+      "type": "tech",
+      "label": "Lecture / Panel",
+      "day": "Tue",
+      "date": "2026-12-15",
+      "time": "4 PM",
+      "sort": 16,
+      "when": "Tue, 12/15 · 4:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/15/urban-branch-pub-talks-do-trees-save-cities",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Lecture / Panel"
+    },
+    "nyu_tandon_2026_12_16_transportation_and_environmental_engineering_capston": {
+      "title": "Transportation and Environmental Engineering Capstone Final Presentations",
+      "type": "tech",
+      "label": "Special",
+      "day": "Wed",
+      "date": "2026-12-16",
+      "time": "9:15 AM",
+      "sort": 9.25,
+      "when": "Wed, 12/16 · 9:15 AM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/16/transportation-and-environmental-engineering-capstone-final-presentations",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Special"
+    },
+    "nyu_tandon_2026_12_17_civil_engineering_capstone_final_presentations_day_2": {
+      "title": "Civil Engineering Capstone Final Presentations (Day 2)",
+      "type": "tech",
+      "label": "Special",
+      "day": "Thu",
+      "date": "2026-12-17",
+      "time": "1 PM",
+      "sort": 13,
+      "when": "Thu, 12/17 · 1:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/17/civil-engineering-capstone-final-presentations",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Special"
+    },
+    "nyu_tandon_2026_12_18_ph_d_dissertation_defense_revisiting_hazard_exposure": {
+      "title": "Ph.D. Dissertation Defense: Revisiting Hazard, Exposure, and Vulnerability in Flood Risk Analysis",
+      "type": "tech",
+      "label": "Lecture / Panel",
+      "day": "Fri",
+      "date": "2026-12-18",
+      "time": "10 AM",
+      "sort": 10,
+      "when": "Fri, 12/18 · 10:00 AM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2026/12/18/phd-dissertation-defense-revisiting-hazard-exposure-and-vulnerability-flood-risk",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Lecture / Panel"
     },
     "jc_culture_45561_2026_12_11_ugly_sweater_and_pj_dance_party": {
       "title": "Ugly Sweater and PJ Dance Party",
@@ -1547,21 +1514,6 @@
       "juggling",
       "ted_rosenthal"
     ],
-    "cluster_2026_12_10_5_30_pm": [
-      "gary_2026_12_10_1pb_founder_pitch_night_pitch_for_5k",
-      "gary_2026_12_10_daytona_ai_builders",
-      "gary_2026_12_10_dev_ai_nyc"
-    ],
-    "cluster_2026_12_10_6_pm": [
-      "gary_2026_12_10_the_builder_series",
-      "gary_2026_12_10_voice_ai_stack_building_w_eliseai_assemblyai",
-      "nyu_tandon_2026_12_10_chemists_club_2026_eggnog_gala"
-    ],
-    "cluster_2026_12_10_7_pm": [
-      "gary_2026_12_10_fintech_dinner_w_basic_capital",
-      "gary_2026_12_10_the_next_version_dinner_for_exceptional_founders",
-      "gary_2026_12_10_cultivated_capital_dinner_for_gps_lps_founders"
-    ],
     "cluster_2026_12_11_10_am": [
       "gary_2026_12_11_nyc_coffee_club_early_stage_b2b_founders_funders",
       "gary_2026_12_11_ai_briefing_getting_ai_thru_legal_risk_review"
@@ -1569,12 +1521,17 @@
     "cluster_2026_12_14_7_pm": [
       "gary_2026_12_14_funded_founder_ip_law_dinner",
       "gary_2026_12_14_after_hours_at_no_more_investors_operators",
-      "gary_2026_12_14_founders_club_friends_holiday_party"
+      "gary_2026_12_14_founders_club_friends_holiday_party",
+      "gary_2026_12_14_business_owners_meetup"
     ],
     "cluster_2026_12_15_5_30_pm": [
       "gary_2026_12_15_ditch_the_deck_ai_show_not_tell",
       "gary_2026_12_15_successful_cofounders_fight_well_w_each_other",
       "gary_2026_12_15_ai_builder_nights_pizza_prompts"
+    ],
+    "cluster_2026_12_15_6_30_pm": [
+      "gary_2026_12_15_trader_tuesday_no_3_builders_traders_founders",
+      "gary_2026_12_15_is_software_dead_group_discussion"
     ],
     "cluster_2026_12_16_6_pm": [
       "gary_2026_12_16_startup_pitch_mixer",
@@ -1582,7 +1539,8 @@
     ],
     "cluster_2026_12_16_6_30_pm": [
       "gary_2026_12_16_pitch_roast_live_dune",
-      "gary_2026_12_16_foundersboost_demo_day"
+      "gary_2026_12_16_foundersboost_demo_day",
+      "gary_2026_12_16_sweater_weather_gtm"
     ],
     "cluster_2026_12_17_5_30_pm": [
       "gary_2026_12_17_numeraxial_ai_investment_platform_launch",
@@ -1592,9 +1550,9 @@
       "gary_2026_12_17_lace_the_halls_holiday_party",
       "gary_2026_12_17_ny_hardware_meetup_holiday_party"
     ],
-    "cluster_2026_12_10_4_pm": [
-      "nyu_tandon_2026_12_10_columbia_nyu_financial_engineering_colloquium_rene_a",
-      "nyu_tandon_2026_12_10_cue_department_holiday_celebration_2026"
+    "cluster_2026_12_18_9_am": [
+      "gary_2026_12_18_founder_coffee_meet",
+      "gary_2026_12_18_robotax_techwalk"
     ]
   }
 }
