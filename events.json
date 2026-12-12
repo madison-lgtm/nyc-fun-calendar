@@ -1,241 +1,241 @@
 {
   "meta": {
-    "checked": "Dec 11, 2026, 10:52 PM EST",
+    "checked": "Dec 12, 2026, 5:14 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
         "iso": "2026-12-12",
-        "key": "Fri",
-        "label": "Fri",
-        "date": "Dec 11"
-      },
-      {
-        "iso": "2026-12-13",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-13",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-14",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-15",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-16",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-17",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
+      },
+      {
+        "iso": "2026-12-18",
+        "key": "Fri",
+        "label": "Fri",
+        "date": "Dec 18"
       }
     ],
     "monthDays": [
       {
         "iso": "2026-12-12",
-        "key": "Fri",
-        "label": "Fri",
-        "date": "Dec 11"
-      },
-      {
-        "iso": "2026-12-13",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-13",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-14",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-15",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-16",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-17",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-19",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-20",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-21",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-22",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-23",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-24",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-25",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-26",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-27",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-28",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-29",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2026-12-30",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2026-12-31",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-05",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-06",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-07",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-08",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-09",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-10",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
+      },
+      {
+        "iso": "2027-01-11",
+        "key": "Mon",
+        "label": "Mon",
+        "date": "Jan 11"
       }
     ],
-    "todayKey": "Fri",
+    "todayKey": "Sat",
     "times": [
       "8 AM",
       "8:30 AM",
@@ -243,7 +243,6 @@
       "9:15 AM",
       "9:30 AM",
       "10 AM",
-      "10:45 AM",
       "11 AM",
       "11:30 AM",
       "12 PM",
@@ -1198,40 +1197,6 @@
       "link": "https://www.garysguide.com/events/f2olc3a/NRF-2027",
       "map": "https://maps.google.com/?q=Javits%20Center%2C%20429%2011th%20Ave",
       "summary": "Gary's Guide: With Michelle Gass (CEO, Levi Strauss), Sven Gerjets (CTO, Gap), Giri Agarwal (Founder/CEO, Incisiv), Lauren Brindley (CDO, Ulta Beauty), Barbara Buhr (SVP, Destination XL), Bob Eddy (CEO, BJ's), Nick Green (CEO, Thrive Market)."
-    },
-    "nyu_tandon_2026_12_11_anti_fouling_soft_composite_materials_using_stimuli_": {
-      "title": "Anti-Fouling Soft Composite Materials Using Stimuli-Responsive Reconfiguration",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Fri",
-      "date": "2026-12-11",
-      "time": "10:45 AM",
-      "sort": 10.75,
-      "when": "Fri, 12/11 · 10:45 AM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/11/anti-fouling-soft-composite-materials-using-stimuli-responsive-reconfiguration",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
-    },
-    "nyu_tandon_2026_12_11_ph_d_dissertation_defense_scene_understanding_for_ur": {
-      "title": "Ph.D. Dissertation Defense: Scene Understanding for Urban Decision Making: Reliability, Adaptivity, and Scalability",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Fri",
-      "date": "2026-12-11",
-      "time": "2:30 PM",
-      "sort": 14.5,
-      "when": "Fri, 12/11 · 2:30 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/11/phd-dissertation-defense-scene-understanding-urban-decision-making-reliability",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
     },
     "nyu_tandon_2026_12_14_rapid_protein_biomarker_profiling_for_precision_crit": {
       "title": "Rapid Protein Biomarker Profiling for Precision Critical Care: Advances in Microfluidic Biosensing and Digital Immunoassay",
