@@ -1,47 +1,47 @@
 {
   "meta": {
-    "checked": "Dec 11, 2026, 4:49 AM EST",
+    "checked": "Dec 11, 2026, 10:52 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
-        "iso": "2026-12-11",
+        "iso": "2026-12-12",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-13",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-15",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
@@ -49,187 +49,187 @@
     ],
     "monthDays": [
       {
-        "iso": "2026-12-11",
+        "iso": "2026-12-12",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 11"
       },
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-13",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-15",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-19",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-20",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-21",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-22",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-23",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-24",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-25",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-26",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-27",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-28",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-29",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-30",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-31",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2027-01-02",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-03",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-04",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-05",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-06",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-07",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-08",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-09",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-10",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-11",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
@@ -238,6 +238,7 @@
     "todayKey": "Fri",
     "times": [
       "8 AM",
+      "8:30 AM",
       "9 AM",
       "9:15 AM",
       "9:30 AM",
@@ -257,6 +258,7 @@
       "6 PM",
       "6:30 PM",
       "7 PM",
+      "7:30 PM",
       "8 PM",
       "11 PM"
     ]
@@ -449,57 +451,6 @@
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
     },
-    "gary_2026_12_11_madison_avenue_media_advertising_hackathon": {
-      "title": "Madison Avenue - Media & Advertising Hackathon",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Fri",
-      "date": "2026-12-11",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Fri, 12/11 · 9:00am",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/exbtxau/Madison-Avenue-Media-Advertising-Hackathon",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With founders Mateo Pedro (Lance), Jalphy (Feel Sceen), Sharon Melzer (Aventa), Adam Harder (InPress), Ore Segal (Head of Startup Ecosystem, Base44), Anand Chunduri (Enggr, Giggles Platforms), DJ Patel (VC)."
-    },
-    "gary_2026_12_11_nyc_coffee_club_early_stage_b2b_founders_funders": {
-      "title": "NYC Coffee Club - Early-Stage B2B Founders & Funders",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Fri",
-      "date": "2026-12-11",
-      "time": "10 AM",
-      "sort": 10,
-      "when": "Fri, 12/11 · 10:00am",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/x73n7wv/NYC-Coffee-Club-Early-Stage-B2B-Founders-Funders",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Olivia O'Sullivan, Naomi Goez & Lauren Roberts (Forum Ventures)."
-    },
-    "gary_2026_12_11_ai_briefing_getting_ai_thru_legal_risk_review": {
-      "title": "AI Briefing - Getting AI Thru Legal & Risk Review",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Fri",
-      "date": "2026-12-11",
-      "time": "10 AM",
-      "sort": 10,
-      "when": "Fri, 12/11 · 10:00am",
-      "price": "Free",
-      "free": true,
-      "place": "Civic Hall, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/uskgx0o/AI-Briefing-Getting-AI-Thru-Legal-Risk-Review",
-      "map": "https://maps.google.com/?q=Civic%20Hall%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Startup Grind."
-    },
     "gary_2026_12_12_madison_avenue_media_advertising_hackathon": {
       "title": "Madison Avenue - Media & Advertising Hackathon",
       "type": "tech",
@@ -517,8 +468,8 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Plug & Play VC."
     },
-    "gary_2026_12_12_build_a_gtm_automation_with_micro": {
-      "title": "Build a GTM Automation with Micro",
+    "gary_2026_12_12_build_gtm_automation_w_micro": {
+      "title": "Build GTM Automation w/ Micro",
       "type": "startup",
       "label": "Startup / Business",
       "day": "Sat",
@@ -530,9 +481,9 @@
       "free": true,
       "place": "Venue, To Be Announced",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/g2ljqe6/Build-a-GTM-Automation-with-Micro",
+      "link": "https://www.garysguide.com/events/g2ljqe6/Build-GTM-Automation-w-Micro",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Build a GTM Automation Build one automation. Get access to them all.Every participant gets access to all GTM automations built during the hackathon, a shared library of workflows you can use and customize for your own business.Join Micro, Corgi, and NYC B2B at Corgi Cafe for a hands-on day of building with founders, GTM engineers, sales and marketing professionals, developers, and AI enthusiasts.Turn your idea into a working AI-powered workflow for lead generation, prospect research, personalized outreach, competitive intelligence, content creation, or another GTM challenge.What to expectBuild a functional AI-powered GTM automation.Discover new AI tools, APIs, and agentic workflows.Collaborate with founders, engineers, and GTM professionals.Present your automation to fellow participants.Get access to every automation built during the hackathon.Network with NYC's growing AI and startup community.About MicroMicro connects your agent to 120+ tools and 4,000+ API endpoints across sales, marketing, data enrichment, web scraping, SEO, social media, and more. One platform, pay only for what you use.Micro makes building sophisticated AI agents and automations faster, easier, and much more affordable. Simply pay for what you use, without committing to subscriptions.Bring an idea and a laptop. Leave with your own automation and access to everyone else's.Join our NYC Whatsapp communityConnect with builders and founders for more NYC events, weekly coworking, hackathons, happy hours, networking, demos, pitches, and more.Presented by Micro, Corgi & NYC B2B."
+      "summary": "Gary's Guide: Build a GTM Automation Build one automation. Get access to them all.Every participant gets access to all GTM automations built during the hackathon, a shared library of workflows you can use & customize for your own business.Join Micro, Corgi, & NYC B2B at Corgi Cafe for a hands-on day of building with founders, GTM engineers, sales & marketing professionals, developers, & AI enthusiasts.Turn your idea into a working AI-powered workflow for lead generation, prospect research, personalized outreach, competitive intelligence, content creation, or another GTM challenge.What to expectBuild a functional AI-powered GTM automation.Discover new AI tools, APIs, & agentic workflows.Collaborate with founders, engineers, & GTM professionals.Present your automation to fellow participants.Get access to every automation built during the hackathon.Network with NYC's growing AI & startup community.About MicroMicro connects your agent to 120+ tools & 4,000+ API endpoints across sales, marketing, data enrichment, web scraping, SEO, social media, & more. One platform, pay only for what you use.Micro makes building sophisticated AI agents & automations faster, easier, & much more affordable. Simply pay for what you use, without committing to subscriptions.Bring an idea & a laptop. Leave with your own automation & access to everyone else's.Join our NYC Whatsapp communityConnect with builders & founders for more NYC events, weekly coworking, hackathons, happy hours, networking, demos, pitches, & more.Presented by Micro, Corgi & NYC B2B."
     },
     "gary_2026_12_13_fifth_avenue_agentic_commerce_hack": {
       "title": "Fifth Avenue - Agentic Commerce Hack",
@@ -685,7 +636,7 @@
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/xjqc34a/Business-Owners-Meetup",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: A curated evening with business owners, founders and creators to connect over drinks in a relaxed, high-quality setting.FormatFree-flow networking throughout the evening in a small group setting (30-50 people).Lova Kremer is the Chief Marketing Officer at Lightning Media Global, a curated community designed to bridge the gap between digital creators and high-velocity entrepreneurs.We don't just host \\"
+      "summary": "Gary's Guide: With Lova Kremer (CMO, Lightning Media)."
     },
     "gary_2026_12_15_qcon_ai": {
       "title": "QCon AI",
@@ -755,8 +706,8 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Good pizza. Great conversations. Cool AI projects.Join us at Fabrik in Tribeca for another NYC AI Builder Night, hosted by Vonage!This time, we're keeping things casual. No presentations or workshops. Just a room full of people interested in building with AI, sharing ideas, learning from each other, & making new connections.What's Happening? Pizza & PeopleGrab a slice, meet other AI builders, & find out what people around NYC are experimenting with. AI Demo: TBDBenjamin Aronov from Vonage will kick things off with a quick demo of an AI agent. Show & TellWorking on something cool? We'd love to see it!Share an AI app, agent, automation, experiment, or even something that isn't quite working yet. Demos can be informal. No slides required. Open Build & HangoutThe rest of the evening is yours. Work on your own project, get feedback, find a collaborator, exchange ideas, or simply hang out & talk AI.Who Should Come?Whether you're a developer shipping AI agents, a founder experimenting with AI products, or someone who's just starting to build, you're welcome.You don't need a finished project or advanced technical skills. We're bringing together people who are curious, creative, & interested in what AI makes possible.Bring your laptop if you want to build. Bring your curiosity either way."
     },
-    "gary_2026_12_15_ai_circle_x_epam_signal_noise_downtown_nyc_gallery_n": {
-      "title": "AI CIRCLE X EPAM | Signal & Noise: Downtown NYC Gallery Night for AI Researchers",
+    "gary_2026_12_15_signal_noise_downtown_gallery_night_for_ai_researche": {
+      "title": "Signal & Noise - Downtown Gallery Night For AI Researchers",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Tue",
@@ -768,12 +719,12 @@
       "free": true,
       "place": "Venue, To Be Announced",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/hynn8ki/AI-CIRCLE-X-EPAM-Signal-amp-Noise-Downtown-NYC-Gallery-Night-for-AI-Researchers",
+      "link": "https://www.garysguide.com/events/hynn8ki/Signal-Noise-Downtown-Gallery-Night-For-AI-Researchers",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: An NYC Gallery Night for the People Building AIHosted by EPAM AI CircleA year of benchmarks, breakthroughs, failed experiments, and things that worked in the demo but definitely not in production.We figured the people behind it all deserve a proper night out.This December, EPAM and AI Circle are taking over two floors of a downtown New York gallery for an evening bringing together the researchers, engineers, and builders advancing artificial intelligence.The Evening6:006:30 PM | Arrival, drinks & introductions6:3010:00 PM | Open private art gallery across two floors, live music/DJ, food, drinks & great companyExplore the space, enjoy the music, have some great food & drinks, and make your way into conversations worth having.The idea is simple: Less noise. Better signal.We spend so much of the year debating model capabilities, chasing benchmarks, debugging systems, and figuring out what actually works beyond the research paper.But some of the most interesting conversations happen when there's no presentation, no agenda, and no one trying to sell you anything. This is an evening for those conversations.Meet the researcher whose paper you've been following. Find out what another team learned when their agent finally hit production. Trade thoughts on what's overhyped, what's underrated, and what might actually change the field next year.Or forget about AI entirely for a few hours. We promise that's allowed too.The Evening6:006:30 PM | Arrival, drinks & introductions6:309:00 PM | Open private art gallery across two floors, live music, food, drinks & great companyExplore the space, enjoy the music, and make your way into conversations worth having.Who's in the Room?A curated mix of people working across the frontier of AI:AI and ML researchers from frontier labs, research institutions, and industryResearch and software engineers building next-generation models and systemsEvaluation, post-training, inference, and infrastructure specialistsTechnical program managers, founders, and hands-on AI buildersNot another room full of people talking about AI. A room full of people actually building it.Who Should Join?If you've spent the year with your head down in the research, the code, the experiments, or the deployment challenges, consider this your invitation to come up for air.Bring your curiosity. Bring your opinions. Bring the colleague who's been living in the same codebase for six months.We'll take care of the rest.Good art. Good music. Great minds. See you downtown, NYC.Feel free to invite colleagues and peers who would enjoy the evening. Space is limited, and registration is subject to host approval.epam is a global digital engineering and AI transformation company working at the intersection of software engineering, cloud, data, and artificial intelligence. The company partners with organizations to build and scale AI-enabled products, platforms, and enterprise systems, with a focus on turning emerging technologies into reliable, production-ready solutions. Learn more about epam.AI Circle is a community of practitioners across research and deployment that are advancing the frontier of AI. Our members come from frontier AI native startups through large enterprises. We host events at our chapters in SF, NYC, Seattle, London, Paris, MIT and Stanford. Learn more about AI Circle."
+      "summary": "Gary's Guide: Wih AI Circle & EPAM."
     },
-    "gary_2026_12_15_trader_tuesday_no_3_builders_traders_founders": {
-      "title": "Trader Tuesday No. 3 - Builders, Traders & Founders",
+    "gary_2026_12_15_trader_tuesday_builders_traders_founders": {
+      "title": "Trader Tuesday - Builders, Traders & Founders",
       "type": "startup",
       "label": "Startup / Business",
       "day": "Tue",
@@ -783,14 +734,14 @@
       "when": "Tue, 12/15 · 6:30pm",
       "price": "Free",
       "free": true,
-      "place": "PubKey - The Bitcoin Bar, 85 Washington Pl",
+      "place": "PubKey Bitcoin Bar, 85 Washington Pl",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/m8k29um/Trader-Tuesday-No-3-Builders-Traders-Founders",
-      "map": "https://maps.google.com/?q=PubKey%20-%20The%20Bitcoin%20Bar%2C%2085%20Washington%20Pl",
-      "summary": "Gary's Guide: With Arushi Sharma (Founding Team, Strategy & Growth, The NYC Memo), Anand Raj (Founding Team, The NYC Memo)."
+      "link": "https://www.garysguide.com/events/m8k29um/Trader-Tuesday-Builders-Traders-Founders",
+      "map": "https://maps.google.com/?q=PubKey%20Bitcoin%20Bar%2C%2085%20Washington%20Pl",
+      "summary": "Gary's Guide: With Arushi Sharma (Strategy & Growth, The NYC Memo), Anand Raj (Founding Team, The NYC Memo)."
     },
-    "gary_2026_12_15_is_software_dead_group_discussion": {
-      "title": "Is Software Dead? (Group Discussion)",
+    "gary_2026_12_15_is_software_dead": {
+      "title": "Is Software Dead?",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Tue",
@@ -800,10 +751,10 @@
       "when": "Tue, 12/15 · 6:30pm",
       "price": "Free",
       "free": true,
-      "place": "Venue, To Be Announced",
+      "place": "Fractal Tech, 111 Conselyea St, 2nd Fl",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/8iqydfa/Is-Software-Dead-Group-Discussion",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "link": "https://www.garysguide.com/events/8iqydfa/Is-Software-Dead",
+      "map": "https://maps.google.com/?q=Fractal%20Tech%2C%20111%20Conselyea%20St%2C%202nd%20Fl",
       "summary": "Gary's Guide: Where are you finding yourself on the software is dead/in the future cheap AIs will just do whatever people want on the fly\\"
     },
     "gary_2026_12_15_how_dangerous_is_ai_really": {
@@ -823,8 +774,8 @@
       "map": "https://maps.google.com/?q=Pete's%20Candy%20Store%2C%20709%20Lorimer%20St%2C%20Brooklyn",
       "summary": "Gary's Guide: With Emily Forlini (AI Reporter, Fortune)."
     },
-    "gary_2026_12_15_rsvp_to_nyc_ai_builders_holiday_party_botopia_finale": {
-      "title": "RSVP to NYC AI Builders Holiday Party + BOTOPIA Finale | a16z x Cognition | Partiful",
+    "gary_2026_12_15_ai_builders_holiday_party_botopia_finale": {
+      "title": "AI Builders Holiday Party + Botopia Finale",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Tue",
@@ -836,9 +787,9 @@
       "free": true,
       "place": "Venue, To Be Announced",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/m7jsiqn/RSVP-to-NYC-AI-Builders-Holiday-Party-BOTOPIA-Finale-a16z-x-Cognition-Partiful",
+      "link": "https://www.garysguide.com/events/m7jsiqn/AI-Builders-Holiday-Party-Botopia-Finale",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: . .Join a16z and Cognition for a holiday party with NYC's AI builders. Expect hot chocolate, bites, holiday cheer, a Bot competition, and of course, Cognition's infamous Devin plushies.' ?An engineering teammate that owns a goal. It plans the work, leads a team of Devins in parallel, checks their work and brings you only the decisions that need you. Pick a real engineering outcome your company owns today and hand it to a Devin Bot. The bigger the job, the better. Some examples from our team: . We pointed a Bot at our iOS app and it built the Android version: 1,134 PRs in 44 days, with zero Android engineers. . One studio runs about 20 Bots that cover Unity, UI, iOS, Android, testing and releases. They went from 50 to 1,900 PRs a week. ' , . Hand it a rival's product and have it close every gap before your next launch. . Apply by Sat, Dec 12, 11:59 PM ET. Tell us the most ambitious job you'd give your Devin Bot.. Submit by Sun, Dec 13, 5:00 PM ET. Via screen recording, send the goal you gave your Bot, what it shipped and how often it needed you.Judges score scope of work, autonomy and business impact. : https://tally.so/r/gb0LjKFinalists pitch their company and their Bot live to the room. Winners get a pitch meeting with an a16z partner for potential funding, and up to $500,000 in Devin credits to run their Bot for a year. Not competing and want your own bot? We'll set you up with a Devin Bot when you arrive. Our team will be around all night to help. : : Doors open: : Finalists pitch live: : Winners announced: : Party wrapsCredits and funding are not guaranteed; any investment is at a16z's discretion."
+      "summary": "Gary's Guide: Hot chocolate, bites, Bot competition & Devin plushies w/ A16Z x Cognition."
     },
     "gary_2026_12_16_the_capital_summit": {
       "title": "The Capital Summit",
@@ -855,7 +806,7 @@
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/8ghcazd/The-Capital-Summit",
       "map": "https://maps.google.com/?q=The%20Mezzanine%2C%2055%20Broadway",
-      "summary": "Gary's Guide: With Katie Weiss (Principal / US, ff Venture Capital), Victoria Pettibone (CIO and Managing Partner, Astia), David Rose (Founder & Executive Chairman, Gust), Alex King (Managing Partner, Plain Sight Capital), Meir Rabkin (Managing Partner, Blue Vision Capital), Sonny Vo (General Partner, Nanostar Ventures), Matt Wolfman (Principal, UP.Partners), Erica Duignan Minnihan (General Partner, Reign Ventures), Zenetta Burger (Partner, Giant Ventures)."
+      "summary": "Gary's Guide: With David Rose (Founder, Gust), Katie Weiss (ff Venture Capital), Victoria Pettibone (Astia), Alex King (Plain Sight Capital), Meir Rabkin (Blue Vision Capital), Sonny Vo (Nanostar VC), Matt Wolfman (UP Partners), Erica Duignan Minnihan (Reign VC), Zenetta Burger (Giant Ventures)."
     },
     "gary_2026_12_16_onesixone_ventures_holiday_soiree": {
       "title": "OneSixOne Ventures Holiday Soiree",
@@ -970,14 +921,14 @@
       "when": "Wed, 12/16 · 6:30pm",
       "price": "Free",
       "free": true,
-      "place": "Interlude Rooftop Lounge, Full details upon confirmation",
+      "place": "Interlude Rooftop Lounge, To Be Announced",
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/pq1kteu/Sweater-Weather-GTM",
-      "map": "https://maps.google.com/?q=Interlude%20Rooftop%20Lounge%2C%20Full%20details%20upon%20confirmation",
-      "summary": "Gary's Guide: Sweater Weather GTM is an invite-only evening for GTM leaders - Founders, CROs, & Sales, PreSales, & Solutions leaders at SaaS companies. There are no pitches & no badge scanning, just real conversations, good drinks & highly questionable knitwear. What to expect: Best GTM leaders, one rooftop, & no pipeline talks. Ugliest sweater wins a prize. Be prepared. Wed, Dec 16 6:30 to 9:30pm Midtown: Invite-only night at Interlude rooftop lounge Hand-picked cocktails & food, just like the guest list Entry Ticket: YOU MUST WEAR AN UGLY CHRISTMAS SWEATER Spots are limited & every RSVP is approved by the hosts, so the room stays small & the conversations stay real."
+      "map": "https://maps.google.com/?q=Interlude%20Rooftop%20Lounge%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Invite-only evening for GTM leaders."
     },
     "gary_2026_12_17_claude_on_cacao_salon_for_founders": {
-      "title": "Claude on Cacao - Salon for Founders",
+      "title": "Claude On Cacao - Salon For Founders",
       "type": "startup",
       "label": "Startup / Business",
       "day": "Thu",
@@ -989,9 +940,9 @@
       "free": false,
       "place": "Fabrik Tribeca, 12-16 Vestry St, 4th Fl",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/br4qudr/Claude-on-Cacao-Salon-for-Founders",
+      "link": "https://www.garysguide.com/events/br4qudr/Claude-On-Cacao-Salon-For-Founders",
       "map": "https://maps.google.com/?q=Fabrik%20Tribeca%2C%2012-16%20Vestry%20St%2C%204th%20Fl",
-      "summary": "Gary's Guide: Claude writes your emails. Claude drafts your pitch. Claude sands down every rough edge. So where did you go? We're trading the mess for the polish, & the mess is where people actually meet: the pause, the wrong word, the thing you almost didn't say. When every pitch, post & apology comes out flawless, flawless stops meaning anything. Authentic becomes the new average. So we're gathering for a morning of thought-provoking conversation about what it means to stay human while we build with AI. Which parts of your voice are worth protecting? What do we lose when the hard sentence gets written for us? What kind of AI future are we agreeing to, one shortcut at a time? The room votes on one question to go deep on: keeping your own voice in the age of Claude, the AI future we're willing to accept, or why the best work with Claude needs something to push against. We open with cacao & connection practices, so you arrive in your body before you speak. Then breakfast, & twenty founders, creatives & technologists being honest out loud. Leave the polish at the door. Hosted by Sasha Sakhar of SUGARHAUS, who holds the space with cacao & connection practices; Diamando Stratakos, AI creative director & storytelling coach; & Geoff Scott, CTO, founder & SIM New York Metro board member."
+      "summary": "Gary's Guide: With Sasha Sakhar (Founder, SUGARHAUS), Geoff Scott (Founder, KindnessFlywheel), Diamando Stratakos (AI creative dir.)."
     },
     "gary_2026_12_17_numeraxial_ai_investment_platform_launch": {
       "title": "Numeraxial AI Investment Platform Launch",
@@ -1095,6 +1046,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Food, drinks, live jazz band, hardware demos, holiday market & more w/ founders, enggrs, designers & hardware enthusiasts."
     },
+    "gary_2026_12_17_avengers_doomsday_private_screening_for_founders": {
+      "title": "Avengers Doomsday Private Screening For Founders",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2026-12-17",
+      "time": "7:30 PM",
+      "sort": 19.5,
+      "when": "Thu, 12/17 · 7:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/g3yt24q/Avengers-Doomsday-Private-Screening-For-Founders",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Niural Screening Club."
+    },
     "gary_2026_12_18_founder_coffee_meet": {
       "title": "Founder Coffee Meet",
       "type": "startup",
@@ -1157,10 +1125,10 @@
       "when": "Wed, 01/06 · 2:00pm",
       "price": "Free",
       "free": true,
-      "place": "Anew Caf & Goods, 526 Hudson St",
+      "place": "Anew Cafe & Goods, 526 Hudson St",
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/9xv4utw/Co-Working-For-Social-Entrepreneurs",
-      "map": "https://maps.google.com/?q=Anew%20Caf%20%26%20Goods%2C%20526%20Hudson%20St",
+      "map": "https://maps.google.com/?q=Anew%20Cafe%20%26%20Goods%2C%20526%20Hudson%20St",
       "summary": "Gary's Guide: A weekly gathering where you can join fellow social impact entrepreneurs of all stripes & co-work over coffee & pastries at Anew Caf & Goods. We'll reserve space in the caf for the meeting, please order a drink or pastry. Looking forward to seeing you! Anew is a gathering space & discovery center for social transformation located in NYC. We host interactive events & workshops, an accelerator program for nonprofits, & a retail lab featuring ethically-sourced coffee & gifts."
     },
     "gary_2027_01_07_apm_product_teardown_interviews_101": {
@@ -1197,22 +1165,39 @@
       "map": "https://maps.google.com/?q=Sour%20Mouse%2C%20110%20Delancey%20St",
       "summary": "Gary's Guide: NYC Tech &Startup Mixer - brought to you by Startup+ We're putting founders, engineers, investors, recruiters, freelancers, & mentors in the same room for a night of straightup networking. No panels, no speeches-just real conversations. If you're testing an idea, raising cash, or hiring your first dev, this is the place to be. Newsletter (exclusive entry & event drops): https://newsletter.startupplus.club Sponsorship / press: email - contact@startupplus.club Volunteer (Complimentary Ticket): email - contact@startupplus.club Why swing by? Meet 100+ builders & backers in one go Swap stories, get quick feedback, share lessons learned Spot future cofounders, investors, customers-maybe all three What's the setup? We've got a dedicated space, & name tags at the door Flash a business card or a LinkedIn QR-whatever works Dress code? Businesscasual. Jeans totally fine. A quick word on Startup+ We kicked this off in 2021, in the middle of the pandemic, because Zoom mixers just weren't cutting it. Fastforward: 25k members, 75+ mixers, 12 pitch nights, & 6000 folks through the doors. We keep it simple-connect good people & let the magic happen. Headsup: capacity is capped. Only confirmed Luma RSVPs are admitted at the door. Walkins = no go. Fine print : By joining, you agree that photos/video taken may be used in future Startup+ promos. Also, you agree that the contact info collected will be used to send future event invites & promotions via newsletter/other event platforms. See you IRL!!!"
     },
-    "luma_2026_12_11_robot_hackathon_sim_jam": {
-      "title": "Robot Hackathon: Sim Jam",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Fri",
-      "date": "2026-12-11",
-      "time": "1:30 PM",
-      "sort": 13.5,
-      "when": "Fri, 12/11 · 1:30pm",
+    "gary_2027_01_07_the_builder_series": {
+      "title": "The Builder Series",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2027-01-07",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Thu, 01/07 · 6:00pm",
       "price": "Free",
       "free": true,
-      "place": "Viam",
-      "source": "Luma NYC",
-      "link": "https://luma.com/2harruur",
-      "map": "https://maps.google.com/?q=Viam%20NYC",
-      "summary": "Luma NYC: Viam, Camila Lamoratta, Alyssa Demirjian, Shannon Bradshaw"
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/ckam3np/The-Builder-Series",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With founders, operators, investors & others."
+    },
+    "gary_2027_01_10_nrf_2027": {
+      "title": "NRF 2027",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Sun",
+      "date": "2027-01-10",
+      "time": "8:30 AM",
+      "sort": 8.5,
+      "when": "Sun, 01/10 · 8:30am",
+      "price": "Varies",
+      "free": false,
+      "place": "Javits Center, 429 11th Ave",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/f2olc3a/NRF-2027",
+      "map": "https://maps.google.com/?q=Javits%20Center%2C%20429%2011th%20Ave",
+      "summary": "Gary's Guide: With Michelle Gass (CEO, Levi Strauss), Sven Gerjets (CTO, Gap), Giri Agarwal (Founder/CEO, Incisiv), Lauren Brindley (CDO, Ulta Beauty), Barbara Buhr (SVP, Destination XL), Bob Eddy (CEO, BJ's), Nick Green (CEO, Thrive Market)."
     },
     "nyu_tandon_2026_12_11_anti_fouling_soft_composite_materials_using_stimuli_": {
       "title": "Anti-Fouling Soft Composite Materials Using Stimuli-Responsive Reconfiguration",
@@ -1367,40 +1352,6 @@
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Lecture / Panel"
     },
-    "jc_culture_45561_2026_12_11_ugly_sweater_and_pj_dance_party": {
-      "title": "Ugly Sweater and PJ Dance Party",
-      "type": "entertainment",
-      "label": "Music / Movies",
-      "day": "Fri",
-      "date": "2026-12-11",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Fri, 12/11 · 7pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "Grace Church Van Vorst, 39 Erie Street, Jersey City",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/ugly-sweater-and-pj-dance-party/",
-      "map": "https://maps.google.com/?q=Grace%20Church%20Van%20Vorst%2C%2039%20Erie%20Street%2C%20Jersey%20City",
-      "summary": "Family Promise of Hudson County invites the community to celebrate the holiday season at its Ugly Sweater & PJ Dance Party, a festive fundraiser combining holiday entertainment with a meaningful cause. Guests are encouraged to wear their most outrageous holiday sweaters or coziest festive pajamas for an evening featuring music by DJ Smiley, dancing, an Ugly Sweater Showdown, exciting raffles, and food and beverages available for purchase. The event offers an opportunity for friends, neighbors, and community members to come together, make new connections, and enjoy a memorable evening while giving back. All proceeds from the event will support Family Promise of Hudson County’s efforts to provide families experiencing homelessness with the resources, guidance, and opportunities they need to create lasting change for themselves and their children."
-    },
-    "jc_culture_45545_2026_12_11_smush_gallery_december_dance_2026": {
-      "title": "SMUSH Gallery December Dance 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Fri",
-      "date": "2026-12-11",
-      "time": "8 PM",
-      "sort": 20,
-      "when": "Fri, 12/11 · 8pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "Smush Gallery, 340 Summit Ave, Jersey City, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/smush-gallery-december-dance-2026-3/",
-      "map": "https://maps.google.com/?q=Smush%20Gallery%2C%20340%20Summit%20Ave%2C%20Jersey%20City%2C%20NJ",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Visual & Performing Arts What's Coming Up?."
-    },
     "jc_culture_44748_2026_12_12_happy_holiday_market_2026": {
       "title": "Happy Holiday Market 2026",
       "type": "market",
@@ -1469,6 +1420,23 @@
       "map": "https://maps.google.com/?q=The%20Ashford%2C%20145%20Newark%20Avenue%2C%20Jersey%20City%2C%20New%20Jersey",
       "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Holiday Events Outdoor What's Coming Up?."
     },
+    "jc_culture_45821_2026_12_13_winter_wonderland_business_expo_2026": {
+      "title": "Winter Wonderland Business Expo 2026",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Sun",
+      "date": "2026-12-13",
+      "time": "12 PM",
+      "sort": 12,
+      "when": "Sun, 12/13 · 12pm",
+      "price": "Free / varies",
+      "free": true,
+      "place": "MOOSE LODGE, 60 WEST SIDE AVE., JERSEY CITY, NJ",
+      "source": "Jersey City Cultural Affairs",
+      "link": "https://jerseycityculture.org/event/winter-wonderland-business-expo-2026/",
+      "map": "https://maps.google.com/?q=MOOSE%20LODGE%2C%2060%20WEST%20SIDE%20AVE.%2C%20JERSEY%20CITY%2C%20NJ",
+      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Holiday Events What's Coming Up?."
+    },
     "jc_culture_10003581_2026_12_16_hamilton_park_farmers_market_2026": {
       "title": "Hamilton Park Farmers Market 2026",
       "type": "market",
@@ -1486,8 +1454,8 @@
       "map": "https://maps.google.com/?q=Hamilton%20Park%2C%209%20McWilliams%20Pl.%2C%20Jersey%20City%2C%20NJ",
       "summary": "Join us at the Hamilton Park Farmers Market, your midweek destination for fresh, local, and thoughtfully crafted food and goods. Each week, we’re proud to feature farm-fresh produce from Stony Hill Farm alongside a curated selection of specialty vendors. Browse a variety of offerings including our long time vendor Pickles and Olives, fresh seafood from Scale Fish Market, and prepared foods perfect for dinner. You can also find baked goods, candles, personal care products, and more. You can even take advantage of convenient services like on-site knife sharpening while you shop. On the first and second Wednesdays of each month, enjoy live entertainment that adds to the vibrant, community atmosphere of the market. Whether you’re shopping for the week, grabbing a bite, or simply enjoying the park, the Hamilton Park Farmers Market is a welcoming space to connect with local vendors and neighbors."
     },
-    "jc_culture_45499_2026_12_16_toy_drive_2026": {
-      "title": "Toy Drive 2026",
+    "jc_culture_45499_2026_12_16_the_jersey_city_annual_toy_drive_2026": {
+      "title": "The Jersey City Annual Toy Drive 2026",
       "type": "art",
       "label": "Art / Culture",
       "day": "Wed",
@@ -1502,6 +1470,23 @@
       "link": "https://jerseycityculture.org/event/toy-drive-2026/",
       "map": "https://maps.google.com/?q=CITY%20HALL%20CHAMBERS%2C%20280%20GROVE%20ST%2C%20JERSEY%20CITY%2C%20NJ",
       "summary": "Official Jersey City Cultural Affairs listing. Categories: City Hall Events Community Holiday Events Kids Activities What's Coming Up?."
+    },
+    "jc_culture_45721_2026_12_19_the_gift_that_remains_a_free_gospel_christmas_musica": {
+      "title": "The Gift That Remains: A Free Gospel Christmas Musical",
+      "type": "entertainment",
+      "label": "Music / Movies",
+      "day": "Sat",
+      "date": "2026-12-19",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Sat, 12/19 · 6pm",
+      "price": "Free",
+      "free": true,
+      "place": "New Hope Missionary Baptist Church, 472-76 Bergen Avenue, Jersey City, NJ",
+      "source": "Jersey City Cultural Affairs",
+      "link": "https://jerseycityculture.org/event/the-gift-that-remains-a-free-gospel-christmas-musical/",
+      "map": "https://maps.google.com/?q=New%20Hope%20Missionary%20Baptist%20Church%2C%20472-76%20Bergen%20Avenue%2C%20Jersey%20City%2C%20NJ",
+      "summary": "New Hope Missionary Baptist Church presents “The Gift That Remains,” a free original gospel Christmas musical. It’s Christmas Eve at Big Mama’s house, and the family’s first Christmas without Grandpa. Through gospel music, dance and storytelling, the family rediscovers faith and the enduring gift of God’s love. Featuring New Hope’s Worship Team and live band, the Rosebuds Children’s Dance Team and the Anointed Praise Dancers. Doors open at 5:30 PM. Gift giveaways for the kids, refreshments available for purchase, and a Christmas Market with local vendors. Free parking. All are welcome. Admission is free! Reserve your tickets online: https://www.eventbrite.com/e/the-gift-that-remains-free-gospel-christmas-musical-in-jersey-city-tickets-2005603929342"
     }
   },
   "clusters": {
@@ -1513,10 +1498,6 @@
     "cluster_2026_06_11_12_pm": [
       "juggling",
       "ted_rosenthal"
-    ],
-    "cluster_2026_12_11_10_am": [
-      "gary_2026_12_11_nyc_coffee_club_early_stage_b2b_founders_funders",
-      "gary_2026_12_11_ai_briefing_getting_ai_thru_legal_risk_review"
     ],
     "cluster_2026_12_14_7_pm": [
       "gary_2026_12_14_funded_founder_ip_law_dinner",
@@ -1530,8 +1511,8 @@
       "gary_2026_12_15_ai_builder_nights_pizza_prompts"
     ],
     "cluster_2026_12_15_6_30_pm": [
-      "gary_2026_12_15_trader_tuesday_no_3_builders_traders_founders",
-      "gary_2026_12_15_is_software_dead_group_discussion"
+      "gary_2026_12_15_trader_tuesday_builders_traders_founders",
+      "gary_2026_12_15_is_software_dead"
     ],
     "cluster_2026_12_16_6_pm": [
       "gary_2026_12_16_startup_pitch_mixer",
