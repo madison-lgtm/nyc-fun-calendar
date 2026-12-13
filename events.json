@@ -1,47 +1,47 @@
 {
   "meta": {
-    "checked": "Dec 12, 2026, 5:14 AM EST",
+    "checked": "Dec 12, 2026, 9:29 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-13",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-15",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-19",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
@@ -49,187 +49,187 @@
     ],
     "monthDays": [
       {
-        "iso": "2026-12-12",
+        "iso": "2026-12-13",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 12"
       },
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-15",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-19",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-20",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-21",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-22",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-23",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-24",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-25",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-26",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-27",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-28",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-29",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-30",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-31",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2027-01-02",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-03",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-04",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-05",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-06",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-07",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-08",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-09",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-10",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-11",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-12",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
@@ -258,7 +258,8 @@
       "6:30 PM",
       "7 PM",
       "7:30 PM",
-      "8 PM",
+      "10 PM",
+      "10:30 PM",
       "11 PM"
     ]
   },
@@ -1198,6 +1199,91 @@
       "map": "https://maps.google.com/?q=Javits%20Center%2C%20429%2011th%20Ave",
       "summary": "Gary's Guide: With Michelle Gass (CEO, Levi Strauss), Sven Gerjets (CTO, Gap), Giri Agarwal (Founder/CEO, Incisiv), Lauren Brindley (CDO, Ulta Beauty), Barbara Buhr (SVP, Destination XL), Bob Eddy (CEO, BJ's), Nick Green (CEO, Thrive Market)."
     },
+    "luma_2026_12_14_creative_builders_x_design_engineering_assembly": {
+      "title": "Creative Builders x Design Engineering Assembly",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Mon",
+      "date": "2026-12-14",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Mon, 12/14 · 11pm",
+      "price": "Free",
+      "free": true,
+      "place": "Datadog",
+      "source": "Luma NYC",
+      "link": "https://luma.com/0noy6xf1",
+      "map": "https://maps.google.com/?q=Datadog%20NYC",
+      "summary": "Luma NYC: Natalya Shelburne, Natalya Shelburne, Doug DeMarco, Datadog"
+    },
+    "luma_2026_12_14_dream_it_prompt_it_pin_it_2027_ai_vision_board_works": {
+      "title": "Dream It, Prompt It, Pin It: 2027 AI Vision Board Workshop",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Mon",
+      "date": "2026-12-14",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Mon, 12/14 · 11pm",
+      "price": "$5",
+      "free": false,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/3bywflrl",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: New York Coworking Friends, Kimberley Bueno, New York Coworking Friends, Nina Hessell"
+    },
+    "luma_2026_12_15_nyc_startup_happy_hour": {
+      "title": "NYC Startup Happy Hour",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2026-12-15",
+      "time": "10 PM",
+      "sort": 22,
+      "when": "Tue, 12/15 · 10pm",
+      "price": "Free",
+      "free": true,
+      "place": "Ace Bar",
+      "source": "Luma NYC",
+      "link": "https://luma.com/7kmim1nv",
+      "map": "https://maps.google.com/?q=Ace%20Bar%20NYC",
+      "summary": "Luma NYC: Tiffany Hendel, Tiffany Hendel, Nick Carroll"
+    },
+    "luma_2026_12_15_openai_x_lattice_partners_using_ai_to_do_more_with_l": {
+      "title": "OpenAI x Lattice Partners | Using AI to Do More With Less for NYC Businesses & Nonprofits",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2026-12-15",
+      "time": "10:30 PM",
+      "sort": 22.5,
+      "when": "Tue, 12/15 · 10:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/n8onl7bl",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Lattice Partners calendar, Bella Jung, Colin McDonnell"
+    },
+    "luma_2026_12_15_fintech_run_club_ft_rain_monk": {
+      "title": "Fintech Run Club ft. Rain + Monk",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2026-12-15",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Tue, 12/15 · 11pm",
+      "price": "Free",
+      "free": true,
+      "place": "Marsha P. Johnson Memorial Fountain",
+      "source": "Luma NYC",
+      "link": "https://luma.com/fintech-3ofy",
+      "map": "https://maps.google.com/?q=Marsha%20P.%20Johnson%20Memorial%20Fountain%20NYC",
+      "summary": "Luma NYC: FinTech Run Club, FinTech Run Club, Pedro D'Avila, Rain Events, Connor Griffin, Kendall Warson, Taylor Kim"
+    },
     "nyu_tandon_2026_12_14_rapid_protein_biomarker_profiling_for_precision_crit": {
       "title": "Rapid Protein Biomarker Profiling for Precision Critical Care: Advances in Microfluidic Biosensing and Digital Immunoassay",
       "type": "tech",
@@ -1317,57 +1403,6 @@
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Lecture / Panel"
     },
-    "jc_culture_44748_2026_12_12_happy_holiday_market_2026": {
-      "title": "Happy Holiday Market 2026",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sat",
-      "date": "2026-12-12",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Sat, 12/12 · 11am",
-      "price": "Free / varies",
-      "free": true,
-      "place": "The Ashford, 145 Newark Avenue, Jersey City, New Jersey",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/happy-holiday-market-2026-3/",
-      "map": "https://maps.google.com/?q=The%20Ashford%2C%20145%20Newark%20Avenue%2C%20Jersey%20City%2C%20New%20Jersey",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Holiday Events Outdoor What's Coming Up?."
-    },
-    "jc_culture_45774_2026_12_12_mjch_holiday_open_house_2026": {
-      "title": "MJCH Holiday Open House 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Sat",
-      "date": "2026-12-12",
-      "time": "1 PM",
-      "sort": 13,
-      "when": "Sat, 12/12 · 1pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "Museum of Jersey City History, 298 Academy St., Jersey City, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/mjch-holiday-open-house-2026/",
-      "map": "https://maps.google.com/?q=Museum%20of%20Jersey%20City%20History%2C%20298%20Academy%20St.%2C%20Jersey%20City%2C%20NJ",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Apple Tree House Community Holiday Events Visual & Performing Arts What's Coming Up?."
-    },
-    "jc_culture_45547_2026_12_12_smush_gallery_december_dance_2026": {
-      "title": "SMUSH Gallery December Dance 2026",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Sat",
-      "date": "2026-12-12",
-      "time": "8 PM",
-      "sort": 20,
-      "when": "Sat, 12/12 · 8pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "Smush Gallery, 340 Summit Ave, Jersey City, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/smush-gallery-december-dance-2026-4/",
-      "map": "https://maps.google.com/?q=Smush%20Gallery%2C%20340%20Summit%20Ave%2C%20Jersey%20City%2C%20NJ",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Visual & Performing Arts What's Coming Up?."
-    },
     "jc_culture_44750_2026_12_13_happy_holiday_market_2026": {
       "title": "Happy Holiday Market 2026",
       "type": "market",
@@ -1479,6 +1514,10 @@
       "gary_2026_12_15_trader_tuesday_builders_traders_founders",
       "gary_2026_12_15_is_software_dead"
     ],
+    "cluster_2026_12_15_11_pm": [
+      "gary_2026_12_15_ai_builders_holiday_party_botopia_finale",
+      "luma_2026_12_15_fintech_run_club_ft_rain_monk"
+    ],
     "cluster_2026_12_16_6_pm": [
       "gary_2026_12_16_startup_pitch_mixer",
       "gary_2026_12_16_ai_socratic_meetup"
@@ -1499,6 +1538,10 @@
     "cluster_2026_12_18_9_am": [
       "gary_2026_12_18_founder_coffee_meet",
       "gary_2026_12_18_robotax_techwalk"
+    ],
+    "cluster_2026_12_14_11_pm": [
+      "luma_2026_12_14_creative_builders_x_design_engineering_assembly",
+      "luma_2026_12_14_dream_it_prompt_it_pin_it_2027_ai_vision_board_works"
     ]
   }
 }
