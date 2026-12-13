@@ -1,242 +1,243 @@
 {
   "meta": {
-    "checked": "Dec 12, 2026, 9:29 PM EST",
+    "checked": "Dec 13, 2026, 3:06 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
         "iso": "2026-12-13",
-        "key": "Sat",
-        "label": "Sat",
-        "date": "Dec 12"
-      },
-      {
-        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-14",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-15",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-16",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-17",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
+      },
+      {
+        "iso": "2026-12-19",
+        "key": "Sat",
+        "label": "Sat",
+        "date": "Dec 19"
       }
     ],
     "monthDays": [
       {
         "iso": "2026-12-13",
-        "key": "Sat",
-        "label": "Sat",
-        "date": "Dec 12"
-      },
-      {
-        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-14",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-15",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-16",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-17",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-19",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-20",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-21",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-22",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-23",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-24",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-25",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-26",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-27",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-28",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-29",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2026-12-30",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2026-12-31",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-05",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-06",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-07",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-08",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-09",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-10",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-12",
+        "iso": "2027-01-11",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
+      },
+      {
+        "iso": "2027-01-12",
+        "key": "Tue",
+        "label": "Tue",
+        "date": "Jan 12"
       }
     ],
-    "todayKey": "Sat",
+    "todayKey": "Sun",
     "times": [
+      "7 AM",
       "8 AM",
       "8:30 AM",
       "9 AM",
@@ -451,40 +452,6 @@
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
     },
-    "gary_2026_12_12_madison_avenue_media_advertising_hackathon": {
-      "title": "Madison Avenue - Media & Advertising Hackathon",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Sat",
-      "date": "2026-12-12",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Sat, 12/12 · 9:00am",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/526t246/Madison-Avenue-Media-Advertising-Hackathon",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Plug & Play VC."
-    },
-    "gary_2026_12_12_build_gtm_automation_w_micro": {
-      "title": "Build GTM Automation w/ Micro",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Sat",
-      "date": "2026-12-12",
-      "time": "9:30 AM",
-      "sort": 9.5,
-      "when": "Sat, 12/12 · 9:30am",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/g2ljqe6/Build-GTM-Automation-w-Micro",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Build a GTM Automation Build one automation. Get access to them all.Every participant gets access to all GTM automations built during the hackathon, a shared library of workflows you can use & customize for your own business.Join Micro, Corgi, & NYC B2B at Corgi Cafe for a hands-on day of building with founders, GTM engineers, sales & marketing professionals, developers, & AI enthusiasts.Turn your idea into a working AI-powered workflow for lead generation, prospect research, personalized outreach, competitive intelligence, content creation, or another GTM challenge.What to expectBuild a functional AI-powered GTM automation.Discover new AI tools, APIs, & agentic workflows.Collaborate with founders, engineers, & GTM professionals.Present your automation to fellow participants.Get access to every automation built during the hackathon.Network with NYC's growing AI & startup community.About MicroMicro connects your agent to 120+ tools & 4,000+ API endpoints across sales, marketing, data enrichment, web scraping, SEO, social media, & more. One platform, pay only for what you use.Micro makes building sophisticated AI agents & automations faster, easier, & much more affordable. Simply pay for what you use, without committing to subscriptions.Bring an idea & a laptop. Leave with your own automation & access to everyone else's.Join our NYC Whatsapp communityConnect with builders & founders for more NYC events, weekly coworking, hackathons, happy hours, networking, demos, pitches, & more.Presented by Micro, Corgi & NYC B2B."
-    },
     "gary_2026_12_13_fifth_avenue_agentic_commerce_hack": {
       "title": "Fifth Avenue - Agentic Commerce Hack",
       "type": "tech",
@@ -535,6 +502,23 @@
       "link": "https://www.garysguide.com/events/bbcrnql/Code-Coffee",
       "map": "https://maps.google.com/?q=Fractal%20Tech%2C%20111%20Conselyea%20St%2C%202nd%20Fl%2C%20Brooklyn",
       "summary": "Gary's Guide: Code & Coffee is an inclusive, informal co-working session. People of all skill levels attend, & we love it that way. Many people (optionally) bring projects to work on, & many other people (optionally) socialize the entire time. It's entirely up to you! The Intro Circle Near the beginning of the event (2:30 pm), we do a standup in a circle: We first share organizer announcements, updates, & logistics Introductions (7 secs max): Your name Tech/coding topic(s) you want to talk about Non-tech topic(s) you want to talk about Job opportunities you're hiring for OR announce that you are looking for one. If none, that's cool. After the introduction circle, everything is self-organized. We sometimes have FEATURES in a nearby room; check out those events on Meetup as well. Doors close at 4:00pm. Please keep us updated in the comments if you're intending to show up late, as we want to ensure our venue hosts are able to clean up in time to get out by 5:00pm & enjoy their weekends. Please note: Attendees must climb 1 flight of stairs to access this space as there is no elevator available. Community Discord - come hang out before & after!: www.codeandcoffee.chat Our Venue & Coffee Sponsor Fractal Tech is a meeting place in the heart of Williamsburg for startup founders & engineers to do their most ambitious work. We offer daily events, a startup engineer accelerator, & 24/7 coworking access. Find out more at http://fractaltechhub.com/."
+    },
+    "gary_2026_12_14_fintech_run_club_jingle_jog": {
+      "title": "Fintech Run Club - Jingle Jog",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Mon",
+      "date": "2026-12-14",
+      "time": "7 AM",
+      "sort": 7,
+      "when": "Mon, 12/14 · 7:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Columbus Circle, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/7hwq6n0/Fintech-Run-Club-Jingle-Jog",
+      "map": "https://maps.google.com/?q=Columbus%20Circle%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With First Citizens Innovation Banking."
     },
     "gary_2026_12_14_venture_finance_summit_navigating_2026_liquidity_cru": {
       "title": "Venture Finance Summit - Navigating 2026 - Liquidity Crunch",
@@ -672,8 +656,8 @@
       "map": "https://maps.google.com/?q=Gunderson%20Dettmer%2C%201250%20Broadway",
       "summary": "Gary's Guide: With FoundersEdge."
     },
-    "gary_2026_12_15_successful_cofounders_fight_well_w_each_other": {
-      "title": "Successful CoFounders Fight Well w/ Each Other",
+    "gary_2026_12_15_cofounder_clinic_cofound_or_go_solo": {
+      "title": "CoFounder Clinic - CoFound or Go Solo",
       "type": "startup",
       "label": "Startup / Business",
       "day": "Tue",
@@ -685,9 +669,9 @@
       "free": true,
       "place": "Fabrik, 12-16 Vestry St, 4th Fl",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/197aqds/Successful-CoFounders-Fight-Well-w-Each-Other",
+      "link": "https://www.garysguide.com/events/197aqds/CoFounder-Clinic-CoFound-or-Go-Solo",
       "map": "https://maps.google.com/?q=Fabrik%2C%2012-16%20Vestry%20St%2C%204th%20Fl",
-      "summary": "Gary's Guide: With Anthony Rose (Founder, SeedLegals)."
+      "summary": "Gary's Guide: With Anthony Rose (Founder, SeedLegals), Dave Wolovsky (Mental Performance Coach)."
     },
     "gary_2026_12_15_ai_builder_nights_pizza_prompts": {
       "title": "AI Builder Nights - Pizza & Prompts",
@@ -1199,6 +1183,23 @@
       "map": "https://maps.google.com/?q=Javits%20Center%2C%20429%2011th%20Ave",
       "summary": "Gary's Guide: With Michelle Gass (CEO, Levi Strauss), Sven Gerjets (CTO, Gap), Giri Agarwal (Founder/CEO, Incisiv), Lauren Brindley (CDO, Ulta Beauty), Barbara Buhr (SVP, Destination XL), Bob Eddy (CEO, BJ's), Nick Green (CEO, Thrive Market)."
     },
+    "gary_2027_01_10_the_deployment_room_w_6_active_funds": {
+      "title": "The Deployment Room w/ 6 Active Funds",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Sun",
+      "date": "2027-01-10",
+      "time": "1 PM",
+      "sort": 13,
+      "when": "Sun, 01/10 · 1:00pm",
+      "price": "$150",
+      "free": false,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/bz4ceru/The-Deployment-Room-w-6-Active-Funds",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Mahir Laul (Laul Global Ventures), Triet Leminh (LMT Partners), Andrew Antar (AG Venture Capital), Gonzalo Quincot (Sinober), Shilpi Nayak (434 VC), Pranav Jajapur (ZERON Ventures)."
+    },
     "luma_2026_12_14_creative_builders_x_design_engineering_assembly": {
       "title": "Creative Builders x Design Engineering Assembly",
       "type": "tech",
@@ -1507,7 +1508,7 @@
     ],
     "cluster_2026_12_15_5_30_pm": [
       "gary_2026_12_15_ditch_the_deck_ai_show_not_tell",
-      "gary_2026_12_15_successful_cofounders_fight_well_w_each_other",
+      "gary_2026_12_15_cofounder_clinic_cofound_or_go_solo",
       "gary_2026_12_15_ai_builder_nights_pizza_prompts"
     ],
     "cluster_2026_12_15_6_30_pm": [
