@@ -1,47 +1,47 @@
 {
   "meta": {
-    "checked": "Dec 13, 2026, 3:06 AM EST",
+    "checked": "Dec 13, 2026, 9:16 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-15",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-19",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-20",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
@@ -49,187 +49,187 @@
     ],
     "monthDays": [
       {
-        "iso": "2026-12-13",
+        "iso": "2026-12-14",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 13"
       },
       {
-        "iso": "2026-12-14",
+        "iso": "2026-12-15",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 14"
       },
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-19",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-20",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-21",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-22",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-23",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-24",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-25",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-26",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-27",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-28",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-29",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-30",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-31",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2027-01-02",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-03",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-04",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-05",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-06",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-07",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-08",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-09",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-10",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-11",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-12",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
       },
       {
-        "iso": "2027-01-12",
+        "iso": "2027-01-13",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 12"
@@ -261,7 +261,8 @@
       "7:30 PM",
       "10 PM",
       "10:30 PM",
-      "11 PM"
+      "11 PM",
+      "11:30 PM"
     ]
   },
   "events": {
@@ -451,57 +452,6 @@
       "map": "https://maps.google.com/?q=Bryant+Park+Lawn",
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
-    },
-    "gary_2026_12_13_fifth_avenue_agentic_commerce_hack": {
-      "title": "Fifth Avenue - Agentic Commerce Hack",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Sun",
-      "date": "2026-12-13",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Sun, 12/13 · 9:00am",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/jeckmke/Fifth-Avenue-Agentic-Commerce-Hack",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Holiday shopping in NYC is chaos: forty open tabs, sold-out gifts, price drops you missed, & a returns line around the block. This year, the agents do the shopping. Fifth Avenue is a one-day, in-person hackathon for founders, engineers & builders who want to build the future of how people buy things. Show up Sunday morning & leave with a working product. Problem Statement The next shopper isn't a person. It's an agent. AI agents can now search, compare & check out for people, & every store, brand & payment company is racing to get ready. Build for the shopper, the store, or what happens after checkout. The Challenge Theme Shop for me: agents that find the right gift on a budget, watch prices & buy at the right moment Restock radar: agents that grab sold-out items the second they're back Sell to agents: tools that help stores & brands get found & bought by AI shoppers, not just humans After the buy: agents that track packages, chase refunds, handle returns & claim price-drop credits Trust at checkout: spending limits, approvals & fraud checks so people feel safe handing an agent their card Schedule 9:00 AM: Check-in & breakfast 10:00 AM: Kickoff & partner demos 10:30 AM: Start building 1:00 PM: Lunch 4:00 PM: Teams demo to judges 5:00 PM: Top 5 teams pitch to the room 5:45 PM: Winners announced What to Expect Problem tracks sent out ahead of time, so you can show up with a plan Live product demos from our partners at kickoff Live pitch workshop by a top 50 NSDA speaker About six hours of focused building Teams of up to four, or build solo Team matching if you're coming alone Demos to judges, with the top 5 teams pitching to everyone Prizes Overall Winner: Cash Prizes Best Content: a cash prize for the best LinkedIn or X post about your build that tags our partners Judges TBD Who Should Attend Founders & aspiring founders Anyone who has worked in retail, e-commerce or a DTC brand Engineers (full stack, backend, frontend, AI) Designers & product people Builders who like shipping fast You don't need a finished idea. Just show up ready to build. Sponsors TBD Hosts localhost:nyc: Make NYC the biggest startup ecosystem in the world."
-    },
-    "gary_2026_12_13_the_deployment_room_seed_series_b_founders_active_fu": {
-      "title": "The Deployment Room - Seed-Series B Founders & Active Funds",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Sun",
-      "date": "2026-12-13",
-      "time": "1 PM",
-      "sort": 13,
-      "when": "Sun, 12/13 · 1:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/tbb7b9p/The-Deployment-Room-Seed-Series-B-Founders-Active-Funds",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Jay Spindel (INTE Securities), Moshe Neuman (MN Ventures), Triet Leminh (LMT Partners), DJ Patel (Head of Direct Investing, UV), Gonzalo Quincot (Founder, Sinober), David Cunic (UCS)."
-    },
-    "gary_2026_12_13_code_coffee": {
-      "title": "Code & Coffee",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Sun",
-      "date": "2026-12-13",
-      "time": "2 PM",
-      "sort": 14,
-      "when": "Sun, 12/13 · 2:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Fractal Tech, 111 Conselyea St, 2nd Fl, Brooklyn",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/bbcrnql/Code-Coffee",
-      "map": "https://maps.google.com/?q=Fractal%20Tech%2C%20111%20Conselyea%20St%2C%202nd%20Fl%2C%20Brooklyn",
-      "summary": "Gary's Guide: Code & Coffee is an inclusive, informal co-working session. People of all skill levels attend, & we love it that way. Many people (optionally) bring projects to work on, & many other people (optionally) socialize the entire time. It's entirely up to you! The Intro Circle Near the beginning of the event (2:30 pm), we do a standup in a circle: We first share organizer announcements, updates, & logistics Introductions (7 secs max): Your name Tech/coding topic(s) you want to talk about Non-tech topic(s) you want to talk about Job opportunities you're hiring for OR announce that you are looking for one. If none, that's cool. After the introduction circle, everything is self-organized. We sometimes have FEATURES in a nearby room; check out those events on Meetup as well. Doors close at 4:00pm. Please keep us updated in the comments if you're intending to show up late, as we want to ensure our venue hosts are able to clean up in time to get out by 5:00pm & enjoy their weekends. Please note: Attendees must climb 1 flight of stairs to access this space as there is no elevator available. Community Discord - come hang out before & after!: www.codeandcoffee.chat Our Venue & Coffee Sponsor Fractal Tech is a meeting place in the heart of Williamsburg for startup founders & engineers to do their most ambitious work. We offer daily events, a startup engineer accelerator, & 24/7 coworking access. Find out more at http://fractaltechhub.com/."
     },
     "gary_2026_12_14_fintech_run_club_jingle_jog": {
       "title": "Fintech Run Club - Jingle Jog",
@@ -1200,6 +1150,57 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Mahir Laul (Laul Global Ventures), Triet Leminh (LMT Partners), Andrew Antar (AG Venture Capital), Gonzalo Quincot (Sinober), Shilpi Nayak (434 VC), Pranav Jajapur (ZERON Ventures)."
     },
+    "gary_2027_01_11_nyc_b2b_ai_founders_investors_meetup": {
+      "title": "NYC B2B - AI Founders & Investors Meetup",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Mon",
+      "date": "2027-01-11",
+      "time": "7 PM",
+      "sort": 19,
+      "when": "Mon, 01/11 · 7:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/zz7sebw/NYC-B2B-AI-Founders-Investors-Meetup",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: NYC B2B is the premier community for B2B Founders, Operators, & Investors in NYC. NYC B2B often hosts happy hour events for founders, builders, & investors based in NYC. This is an exclusive event for B2B AI founders & investors. Want to sponsor future events? Email: newyorkcityventures@gmail.com This meetup is hosted by NYC B2B. It's a great way to meet other founders, builders, & investors. Whether you're building a company, exploring a side project, or considering a new idea, we would love to have you here. NYC B2B has previously hosted events for thousands of B2B startup founders + operators in NYC across Vertical SaaS, AI, FinTech, Healthcare, DevTools, Infrastructure, & more. By signing up, you are confirming your interest in hearing about more events from NYC B2B in the future via email! NYC B2B also helps connect those who sign up with awesome partners. Note: This is a 21+ event. Please let our team know in advance if you'd like to bring a guest, as unregistered +1s will not be admitted. Attendees who disregard this policy may not be invited to future NYC B2B events. - Hiring or looking for jobs? startupjobs.nyc"
+    },
+    "gary_2027_01_12_nrf_camp_ai_personal_agents": {
+      "title": "[NRF] Camp AI - Personal Agents",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2027-01-12",
+      "time": "5:30 PM",
+      "sort": 17.5,
+      "when": "Tue, 01/12 · 5:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Okta, 920 Broadway",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/2nnultr/-NRF-Camp-AI-Personal-Agents",
+      "map": "https://maps.google.com/?q=Okta%2C%20920%20Broadway",
+      "summary": "Gary's Guide: With Chris Sev (Dir. DevRel, Auth0), Michael Liendo (Dev Advocate, Auth0)."
+    },
+    "gary_2027_01_12_entrepreneurs_roundtable": {
+      "title": "Entrepreneurs Roundtable",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2027-01-12",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Tue, 01/12 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/j11ob66/Entrepreneurs-Roundtable",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Join us for another exciting evening of startup pitches, investor insights, & community networking at Entrepreneurs RoundtableNYCs premier & longest-running monthly event series bringing together founders, investors, & ecosystem leaders.This months featured investor speaker is:TBA Five founders will pitch their startups live & receive direct feedback from the speaker. This is a rare opportunity to sharpen your pitch, gain actionable advice, & connect with the New York venture ecosystem. Apply to pitch here: Pitch Application Form Event ProgramWelcome & IntroductionInvestor Introduction + Q&AStartup Pitches (5 founders) + live feedbackNetworking & Community Connections Why Attend?Learn from top investors: Hear insights from the speaker & discover what VCs look for in early-stage founders.Get real feedback: Watch five founders pitch & learn from the feedback given.Expand your network: Connect with fellow entrepreneurs, mentors, & investors in NYCs thriving startup community.Be part of history: Entrepreneurs Roundtable has been running every month since 2007, helping thousands of founders launch, grow, & fund their businesses. Event DetailsHosted by: Lou Abrams, SVB Please bring a government-issued ID to enter the building. About ERAEntrepreneurs Roundtable Accelerator (ERA) is NYCs leading early-stage VC fund & tech accelerator. Since 2011, ERA has invested in 400+ startups across 30 cohorts, providing $150K investment, mentorship from 1,000+ industry experts, & access to NYCs strongest founder network.Applications now open for Summer 2026 cohort!Initial investment: $150,000 (post-money SAFE, 6%)Program start: June 12, 2026Apply here ERA portfolio companies have raised $2B+ in capital, reached $10B+ in market cap, & include four unicorns (TripleLift, Katapult, Thirty Madison, Glia). Stay ConnectedWebsite: eranyc.comTwitter: @eranyc | @eranycglobal Whether youre an aspiring founder, a seasoned entrepreneur, or simply curious about the NYC startup scene, Entrepreneurs Roundtable is the place to be. Dont miss your chance to learn, connect, & grow with New Yorks most vibrant startup community. About Silicon Valley Bank (SVB):Silicon Valley Bank, a division of First Citizens Bank, is the bank of some of the worlds most innovative companies & investors. SVB provides commercial banking to companies in the technology, life science & healthcare, private equity & venture capital industries, with a dedicated climate tech & sustainability practice since 2008. SVB operates in centers of innovation throughout the United States, serving the unique needs of its dynamic clients with deep sector expertise, insights & connections. SVBs parent company, First Citizens BancShares (NASDAQ: FCNCA ), is a top 20 U.S. financial institution with more than $200 billion in assets. First Citizens Bank, Member FDIC. Learn more at svb.comSVB Events Registration Terms & ConditionsBy registering for this event, you agree to receive communications from SVB about this event. You also agree to receive communications about products, services & insights provided by SVB & our partners & affiliates based on your subscription preferences. Furthermore, you agree that you have read SVBs Privacy Policy, & agree to these Terms & Conditions."
+    },
     "luma_2026_12_14_creative_builders_x_design_engineering_assembly": {
       "title": "Creative Builders x Design Engineering Assembly",
       "type": "tech",
@@ -1226,8 +1227,8 @@
       "time": "11 PM",
       "sort": 23,
       "when": "Mon, 12/14 · 11pm",
-      "price": "$5",
-      "free": false,
+      "price": "Free",
+      "free": true,
       "place": "New York, NY",
       "source": "Luma NYC",
       "link": "https://luma.com/3bywflrl",
@@ -1284,6 +1285,40 @@
       "link": "https://luma.com/fintech-3ofy",
       "map": "https://maps.google.com/?q=Marsha%20P.%20Johnson%20Memorial%20Fountain%20NYC",
       "summary": "Luma NYC: FinTech Run Club, FinTech Run Club, Pedro D'Avila, Rain Events, Connor Griffin, Kendall Warson, Taylor Kim"
+    },
+    "luma_2026_12_16_ai_2027_predictions": {
+      "title": "AI 2027 Predictions",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2026-12-16",
+      "time": "11:30 PM",
+      "sort": 23.5,
+      "when": "Wed, 12/16 · 11:30pm",
+      "price": "$20",
+      "free": false,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/ai-december",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: AI Socratic NY, Federico Ulfo, Ivo Galić, Andrew Hamilton, Matt Rabitsky"
+    },
+    "luma_2026_12_16_nyc_design_holiday_happy_hour": {
+      "title": "NYC Design Holiday Happy Hour",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2026-12-16",
+      "time": "11:30 PM",
+      "sort": 23.5,
+      "when": "Wed, 12/16 · 11:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Brooklyn, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/h3t9h5wg",
+      "map": "https://maps.google.com/?q=Brooklyn%2C%20NY%20NYC",
+      "summary": "Luma NYC: New York Product Design, Brian Hui, Collin Hadley, José Arias"
     },
     "nyu_tandon_2026_12_14_rapid_protein_biomarker_profiling_for_precision_crit": {
       "title": "Rapid Protein Biomarker Profiling for Precision Critical Care: Advances in Microfluidic Biosensing and Digital Immunoassay",
@@ -1404,40 +1439,6 @@
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Lecture / Panel"
     },
-    "jc_culture_44750_2026_12_13_happy_holiday_market_2026": {
-      "title": "Happy Holiday Market 2026",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sun",
-      "date": "2026-12-13",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Sun, 12/13 · 11am",
-      "price": "Free / varies",
-      "free": true,
-      "place": "The Ashford, 145 Newark Avenue, Jersey City, New Jersey",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/happy-holiday-market-2026-4/",
-      "map": "https://maps.google.com/?q=The%20Ashford%2C%20145%20Newark%20Avenue%2C%20Jersey%20City%2C%20New%20Jersey",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Holiday Events Outdoor What's Coming Up?."
-    },
-    "jc_culture_45821_2026_12_13_winter_wonderland_business_expo_2026": {
-      "title": "Winter Wonderland Business Expo 2026",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Sun",
-      "date": "2026-12-13",
-      "time": "12 PM",
-      "sort": 12,
-      "when": "Sun, 12/13 · 12pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "MOOSE LODGE, 60 WEST SIDE AVE., JERSEY CITY, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/winter-wonderland-business-expo-2026/",
-      "map": "https://maps.google.com/?q=MOOSE%20LODGE%2C%2060%20WEST%20SIDE%20AVE.%2C%20JERSEY%20CITY%2C%20NJ",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Community Holiday Events What's Coming Up?."
-    },
     "jc_culture_10003581_2026_12_16_hamilton_park_farmers_market_2026": {
       "title": "Hamilton Park Farmers Market 2026",
       "type": "market",
@@ -1543,6 +1544,10 @@
     "cluster_2026_12_14_11_pm": [
       "luma_2026_12_14_creative_builders_x_design_engineering_assembly",
       "luma_2026_12_14_dream_it_prompt_it_pin_it_2027_ai_vision_board_works"
+    ],
+    "cluster_2026_12_16_11_30_pm": [
+      "luma_2026_12_16_ai_2027_predictions",
+      "luma_2026_12_16_nyc_design_holiday_happy_hour"
     ]
   }
 }
