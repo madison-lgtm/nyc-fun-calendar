@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 14, 2026, 3:42 AM EST",
+    "checked": "Dec 15, 2026, 3:07 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-14",
-        "key": "Mon",
-        "label": "Mon",
-        "date": "Dec 14"
-      },
       {
         "iso": "2026-12-15",
         "key": "Tue",
@@ -45,15 +39,15 @@
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
+      },
+      {
+        "iso": "2026-12-21",
+        "key": "Mon",
+        "label": "Mon",
+        "date": "Dec 21"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-14",
-        "key": "Mon",
-        "label": "Mon",
-        "date": "Dec 14"
-      },
       {
         "iso": "2026-12-15",
         "key": "Tue",
@@ -233,9 +227,15 @@
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 13"
+      },
+      {
+        "iso": "2027-01-14",
+        "key": "Thu",
+        "label": "Thu",
+        "date": "Jan 14"
       }
     ],
-    "todayKey": "Mon",
+    "todayKey": "Tue",
     "times": [
       "7 AM",
       "8 AM",
@@ -1201,40 +1201,6 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Join us for another exciting evening of startup pitches, investor insights, & community networking at Entrepreneurs RoundtableNYCs premier & longest-running monthly event series bringing together founders, investors, & ecosystem leaders.This months featured investor speaker is:TBA Five founders will pitch their startups live & receive direct feedback from the speaker. This is a rare opportunity to sharpen your pitch, gain actionable advice, & connect with the New York venture ecosystem. Apply to pitch here: Pitch Application Form Event ProgramWelcome & IntroductionInvestor Introduction + Q&AStartup Pitches (5 founders) + live feedbackNetworking & Community Connections Why Attend?Learn from top investors: Hear insights from the speaker & discover what VCs look for in early-stage founders.Get real feedback: Watch five founders pitch & learn from the feedback given.Expand your network: Connect with fellow entrepreneurs, mentors, & investors in NYCs thriving startup community.Be part of history: Entrepreneurs Roundtable has been running every month since 2007, helping thousands of founders launch, grow, & fund their businesses. Event DetailsHosted by: Lou Abrams, SVB Please bring a government-issued ID to enter the building. About ERAEntrepreneurs Roundtable Accelerator (ERA) is NYCs leading early-stage VC fund & tech accelerator. Since 2011, ERA has invested in 400+ startups across 30 cohorts, providing $150K investment, mentorship from 1,000+ industry experts, & access to NYCs strongest founder network.Applications now open for Summer 2026 cohort!Initial investment: $150,000 (post-money SAFE, 6%)Program start: June 12, 2026Apply here ERA portfolio companies have raised $2B+ in capital, reached $10B+ in market cap, & include four unicorns (TripleLift, Katapult, Thirty Madison, Glia). Stay ConnectedWebsite: eranyc.comTwitter: @eranyc | @eranycglobal Whether youre an aspiring founder, a seasoned entrepreneur, or simply curious about the NYC startup scene, Entrepreneurs Roundtable is the place to be. Dont miss your chance to learn, connect, & grow with New Yorks most vibrant startup community. About Silicon Valley Bank (SVB):Silicon Valley Bank, a division of First Citizens Bank, is the bank of some of the worlds most innovative companies & investors. SVB provides commercial banking to companies in the technology, life science & healthcare, private equity & venture capital industries, with a dedicated climate tech & sustainability practice since 2008. SVB operates in centers of innovation throughout the United States, serving the unique needs of its dynamic clients with deep sector expertise, insights & connections. SVBs parent company, First Citizens BancShares (NASDAQ: FCNCA ), is a top 20 U.S. financial institution with more than $200 billion in assets. First Citizens Bank, Member FDIC. Learn more at svb.comSVB Events Registration Terms & ConditionsBy registering for this event, you agree to receive communications from SVB about this event. You also agree to receive communications about products, services & insights provided by SVB & our partners & affiliates based on your subscription preferences. Furthermore, you agree that you have read SVBs Privacy Policy, & agree to these Terms & Conditions."
     },
-    "luma_2026_12_14_creative_builders_x_design_engineering_assembly": {
-      "title": "Creative Builders x Design Engineering Assembly",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "11 PM",
-      "sort": 23,
-      "when": "Mon, 12/14 · 11pm",
-      "price": "Free",
-      "free": true,
-      "place": "Datadog",
-      "source": "Luma NYC",
-      "link": "https://luma.com/0noy6xf1",
-      "map": "https://maps.google.com/?q=Datadog%20NYC",
-      "summary": "Luma NYC: Natalya Shelburne, Natalya Shelburne, Doug DeMarco, Datadog"
-    },
-    "luma_2026_12_14_dream_it_prompt_it_pin_it_2027_ai_vision_board_works": {
-      "title": "Dream It, Prompt It, Pin It: 2027 AI Vision Board Workshop",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "11 PM",
-      "sort": 23,
-      "when": "Mon, 12/14 · 11pm",
-      "price": "$5",
-      "free": false,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/3bywflrl",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: New York Coworking Friends, Kimberley Bueno, New York Coworking Friends, Nina Hessell"
-    },
     "luma_2026_12_15_nyc_startup_happy_hour": {
       "title": "NYC Startup Happy Hour",
       "type": "startup",
@@ -1267,7 +1233,7 @@
       "source": "Luma NYC",
       "link": "https://luma.com/n8onl7bl",
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Lattice Partners calendar, Bella Jung, Colin McDonnell"
+      "summary": "Luma NYC: Lattice Partners, Bella Jung, Colin McDonnell"
     },
     "luma_2026_12_15_fintech_run_club_ft_rain_monk": {
       "title": "Fintech Run Club ft. Rain + Monk",
@@ -1286,6 +1252,23 @@
       "map": "https://maps.google.com/?q=Marsha%20P.%20Johnson%20Memorial%20Fountain%20NYC",
       "summary": "Luma NYC: FinTech Run Club, FinTech Run Club, Pedro D'Avila, Rain Events, Connor Griffin, Kendall Warson, Taylor Kim"
     },
+    "luma_2026_12_16_plural_x_kubernetes_december_meetup_with_speakers_na": {
+      "title": "Plural x Kubernetes December Meetup, with speakers Nathaniel Endick (CI/CD Pipeline Design) & Cedric Clyburn (Distributed AI Inference)",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2026-12-16",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Wed, 12/16 · 11pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/sohhwgrt",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Plural, Joy Jing, Aaron Smallberg, Michael Guarino, Paul Ciolino"
+    },
     "luma_2026_12_16_ai_2027_predictions": {
       "title": "AI 2027 Predictions",
       "type": "tech",
@@ -1295,13 +1278,13 @@
       "time": "11:30 PM",
       "sort": 23.5,
       "when": "Wed, 12/16 · 11:30pm",
-      "price": "$20",
+      "price": "$50",
       "free": false,
       "place": "New York, NY",
       "source": "Luma NYC",
       "link": "https://luma.com/ai-december",
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: AI Socratic NY, Federico Ulfo, Ivo Galić, Andrew Hamilton, Matt Rabitsky"
+      "summary": "Luma NYC: AI Socratic NY, Federico Ulfo, Ivo Galić, Andrew Hamilton, Matt Rabitsky, Anissa Felix"
     },
     "luma_2026_12_16_nyc_design_holiday_happy_hour": {
       "title": "NYC Design Holiday Happy Hour",
@@ -1319,23 +1302,6 @@
       "link": "https://luma.com/h3t9h5wg",
       "map": "https://maps.google.com/?q=Brooklyn%2C%20NY%20NYC",
       "summary": "Luma NYC: New York Product Design, Brian Hui, Collin Hadley, José Arias"
-    },
-    "nyu_tandon_2026_12_14_rapid_protein_biomarker_profiling_for_precision_crit": {
-      "title": "Rapid Protein Biomarker Profiling for Precision Critical Care: Advances in Microfluidic Biosensing and Digital Immunoassay",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Mon, 12/14 · 11:00 AM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/14/rapid-protein-biomarker-profiling-precision-critical-care-advances-microfluidic",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
     },
     "nyu_tandon_2026_12_15_ph_d_dissertation_defense_self_sensing_limestone_cal": {
       "title": "Ph.D. Dissertation Defense: Self-Sensing Limestone Calcined Clay Cement (LC3) Mortars for Structural Health Monitoring",
@@ -1411,9 +1377,9 @@
       "label": "Special",
       "day": "Thu",
       "date": "2026-12-17",
-      "time": "1 PM",
-      "sort": 13,
-      "when": "Thu, 12/17 · 1:00 PM",
+      "time": "11 AM",
+      "sort": 11,
+      "when": "Thu, 12/17 · 11:00 AM",
       "price": "Free / varies",
       "free": true,
       "place": "NYU Tandon / Online",
@@ -1540,10 +1506,6 @@
     "cluster_2026_12_18_9_am": [
       "gary_2026_12_18_founder_coffee_meet",
       "gary_2026_12_18_robotax_techwalk"
-    ],
-    "cluster_2026_12_14_11_pm": [
-      "luma_2026_12_14_creative_builders_x_design_engineering_assembly",
-      "luma_2026_12_14_dream_it_prompt_it_pin_it_2027_ai_vision_board_works"
     ],
     "cluster_2026_12_16_11_30_pm": [
       "luma_2026_12_16_ai_2027_predictions",
