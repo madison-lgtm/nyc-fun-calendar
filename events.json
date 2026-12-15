@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked": "Dec 15, 2026, 3:07 AM EST",
+    "checked": "Dec 15, 2026, 9:46 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
@@ -1235,23 +1235,6 @@
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: Lattice Partners, Bella Jung, Colin McDonnell"
     },
-    "luma_2026_12_15_fintech_run_club_ft_rain_monk": {
-      "title": "Fintech Run Club ft. Rain + Monk",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Tue",
-      "date": "2026-12-15",
-      "time": "11 PM",
-      "sort": 23,
-      "when": "Tue, 12/15 · 11pm",
-      "price": "Free",
-      "free": true,
-      "place": "Marsha P. Johnson Memorial Fountain",
-      "source": "Luma NYC",
-      "link": "https://luma.com/fintech-3ofy",
-      "map": "https://maps.google.com/?q=Marsha%20P.%20Johnson%20Memorial%20Fountain%20NYC",
-      "summary": "Luma NYC: FinTech Run Club, FinTech Run Club, Pedro D'Avila, Rain Events, Connor Griffin, Kendall Warson, Taylor Kim"
-    },
     "luma_2026_12_16_plural_x_kubernetes_december_meetup_with_speakers_na": {
       "title": "Plural x Kubernetes December Meetup, with speakers Nathaniel Endick (CI/CD Pipeline Design) & Cedric Clyburn (Distributed AI Inference)",
       "type": "tech",
@@ -1481,10 +1464,6 @@
     "cluster_2026_12_15_6_30_pm": [
       "gary_2026_12_15_trader_tuesday_builders_traders_founders",
       "gary_2026_12_15_is_software_dead"
-    ],
-    "cluster_2026_12_15_11_pm": [
-      "gary_2026_12_15_ai_builders_holiday_party_botopia_finale",
-      "luma_2026_12_15_fintech_run_club_ft_rain_monk"
     ],
     "cluster_2026_12_16_6_pm": [
       "gary_2026_12_16_startup_pitch_mixer",
