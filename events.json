@@ -1,248 +1,247 @@
 {
   "meta": {
-    "checked": "Dec 15, 2026, 11:54 PM EST",
+    "checked": "Dec 16, 2026, 3:58 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
         "iso": "2026-12-16",
-        "key": "Tue",
-        "label": "Tue",
-        "date": "Dec 15"
-      },
-      {
-        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-17",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-19",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-20",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-21",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
+      },
+      {
+        "iso": "2026-12-22",
+        "key": "Tue",
+        "label": "Tue",
+        "date": "Dec 22"
       }
     ],
     "monthDays": [
       {
         "iso": "2026-12-16",
-        "key": "Tue",
-        "label": "Tue",
-        "date": "Dec 15"
-      },
-      {
-        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-17",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-19",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-20",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-21",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-22",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-23",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-24",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-25",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-26",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-27",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-28",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-29",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2026-12-30",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2026-12-31",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-05",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-06",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-07",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-08",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-09",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-10",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-12",
+        "iso": "2027-01-11",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
       },
       {
-        "iso": "2027-01-13",
+        "iso": "2027-01-12",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 12"
       },
       {
-        "iso": "2027-01-14",
+        "iso": "2027-01-13",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 13"
       },
       {
-        "iso": "2027-01-15",
+        "iso": "2027-01-14",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 14"
+      },
+      {
+        "iso": "2027-01-15",
+        "key": "Fri",
+        "label": "Fri",
+        "date": "Jan 15"
       }
     ],
-    "todayKey": "Tue",
+    "todayKey": "Wed",
     "times": [
       "12 AM",
       "8 AM",
       "8:30 AM",
       "9 AM",
       "9:15 AM",
-      "9:30 AM",
       "10 AM",
       "11 AM",
       "11:30 AM",
@@ -1284,57 +1283,6 @@
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: Corgi NYC, Maddie, Max Kuivenhoven, Ore Segal, jamie"
     },
-    "nyu_tandon_2026_12_15_ph_d_dissertation_defense_self_sensing_limestone_cal": {
-      "title": "Ph.D. Dissertation Defense: Self-Sensing Limestone Calcined Clay Cement (LC3) Mortars for Structural Health Monitoring",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Tue",
-      "date": "2026-12-15",
-      "time": "9:30 AM",
-      "sort": 9.5,
-      "when": "Tue, 12/15 · 9:30 AM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/15/phd-dissertation-defense-self-sensing-limestone-calcined-clay-cement-lc3-mortars",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
-    },
-    "nyu_tandon_2026_12_15_civil_engineering_capstone_final_presentations_day_1": {
-      "title": "Civil Engineering Capstone Final Presentations (Day 1)",
-      "type": "tech",
-      "label": "Special",
-      "day": "Tue",
-      "date": "2026-12-15",
-      "time": "1 PM",
-      "sort": 13,
-      "when": "Tue, 12/15 · 1:00 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/15/civil-engineering-capstone-final-presentations-day-1",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Special"
-    },
-    "nyu_tandon_2026_12_15_urban_branch_pub_talks_do_trees_save_cities": {
-      "title": "Urban Branch Pub Talks: Do Trees Save Cities?",
-      "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Tue",
-      "date": "2026-12-15",
-      "time": "4 PM",
-      "sort": 16,
-      "when": "Tue, 12/15 · 4:00 PM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/15/urban-branch-pub-talks-do-trees-save-cities",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
-    },
     "nyu_tandon_2026_12_16_transportation_and_environmental_engineering_capston": {
       "title": "Transportation and Environmental Engineering Capstone Final Presentations",
       "type": "tech",
@@ -1385,6 +1333,23 @@
       "link": "https://engineering.nyu.edu/events/2026/12/18/phd-dissertation-defense-revisiting-hazard-exposure-and-vulnerability-flood-risk",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Lecture / Panel"
+    },
+    "nyu_tandon_2027_01_13_digital_literacy_for_research_professional_developme": {
+      "title": "Digital Literacy for Research Professional Development",
+      "type": "tech",
+      "label": "Workshop / Training",
+      "day": "Wed",
+      "date": "2027-01-13",
+      "time": "10 AM",
+      "sort": 10,
+      "when": "Wed, 01/13 · 10:00 AM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2027/01/13/digital-literacy-research-professional-development",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Workshop / Training"
     },
     "jc_culture_10003581_2026_12_16_hamilton_park_farmers_market_2026": {
       "title": "Hamilton Park Farmers Market 2026",
