@@ -1,47 +1,47 @@
 {
   "meta": {
-    "checked": "Dec 15, 2026, 9:46 AM EST",
+    "checked": "Dec 15, 2026, 11:54 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-19",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-20",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-21",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-22",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
@@ -49,187 +49,187 @@
     ],
     "monthDays": [
       {
-        "iso": "2026-12-15",
+        "iso": "2026-12-16",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 15"
       },
       {
-        "iso": "2026-12-16",
+        "iso": "2026-12-17",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 16"
       },
       {
-        "iso": "2026-12-17",
+        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-18",
+        "iso": "2026-12-19",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-20",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-21",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-22",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-23",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-24",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-25",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-26",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-27",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-28",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-29",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-30",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-31",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2027-01-02",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-03",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-04",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-05",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-06",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-07",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-08",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-09",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-10",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-11",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-12",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
       },
       {
-        "iso": "2027-01-12",
+        "iso": "2027-01-13",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 12"
       },
       {
-        "iso": "2027-01-13",
+        "iso": "2027-01-14",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 13"
       },
       {
-        "iso": "2027-01-14",
+        "iso": "2027-01-15",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 14"
@@ -237,7 +237,7 @@
     ],
     "todayKey": "Tue",
     "times": [
-      "7 AM",
+      "12 AM",
       "8 AM",
       "8:30 AM",
       "9 AM",
@@ -259,8 +259,6 @@
       "6:30 PM",
       "7 PM",
       "7:30 PM",
-      "10 PM",
-      "10:30 PM",
       "11 PM",
       "11:30 PM"
     ]
@@ -452,125 +450,6 @@
       "map": "https://maps.google.com/?q=Bryant+Park+Lawn",
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
-    },
-    "gary_2026_12_14_fintech_run_club_jingle_jog": {
-      "title": "Fintech Run Club - Jingle Jog",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "7 AM",
-      "sort": 7,
-      "when": "Mon, 12/14 · 7:00am",
-      "price": "Free",
-      "free": true,
-      "place": "Columbus Circle, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/7hwq6n0/Fintech-Run-Club-Jingle-Jog",
-      "map": "https://maps.google.com/?q=Columbus%20Circle%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With First Citizens Innovation Banking."
-    },
-    "gary_2026_12_14_venture_finance_summit_navigating_2026_liquidity_cru": {
-      "title": "Venture Finance Summit - Navigating 2026 - Liquidity Crunch",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Mon, 12/14 · 9:00am",
-      "price": "$599",
-      "free": false,
-      "place": "HSBC Bank, 66 Hudson Yards",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/c8k9t2f/Venture-Finance-Summit-Navigating-2026-Liquidity-Crunch",
-      "map": "https://maps.google.com/?q=HSBC%20Bank%2C%2066%20Hudson%20Yards",
-      "summary": "Gary's Guide: With Alex Sharata (NEA), Kareene Lamarche (HSBC), Anikka Villegas (Pitchbook), Bryanna Samuels (NY Ventures), Rehaab Seyani (Innate Capital), Sherrell Dorsey (Build The Good), Octavio Sandoval (Illumen Capital), Katie Cella (Koru Capital), Sergio Marrero (Rebel One)."
-    },
-    "gary_2026_12_14_one_person_unicorn_hackathon": {
-      "title": "One-Person Unicorn Hackathon",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "12 PM",
-      "sort": 12,
-      "when": "Mon, 12/14 · 12:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Nasdaq, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/u4rcmex/One-Person-Unicorn-Hackathon",
-      "map": "https://maps.google.com/?q=Nasdaq%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Supermoon Ventures & Localhost"
-    },
-    "gary_2026_12_14_funded_founder_ip_law_dinner": {
-      "title": "Funded Founder IP Law Dinner",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Mon, 12/14 · 7:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/40uf0cf/Funded-Founder-IP-Law-Dinner",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Join Propel Earth for a private dinner with funded early-stage founders in NYC focused on IP law, patents, AI, ownership, & investor diligence.This is not a webinar.This is an intimate founder dinner for people building real companies who want to better understand how intellectual property affects fundraising, product development, defensibility, & long-term company value.Most founders do not think about IP until it becomes a problem.A competitor files first.An investor flags a gap in diligence.A contractor owns code the company thought it owned.An AI tool creates uncertainty around who actually owns the core product.This dinner is designed to help founders avoid those mistakes early while meeting other high-quality founders in the same stage of building.Over dinner, well discuss the IP decisions that matter in the first few years of a startup, including patents, trademarks, trade secrets, AI-generated work, contractor ownership, fundraising diligence, & what founders should have documented before the stakes get higher.Expect a curated room, real conversation, & a chance to build relationships with other early-stage funded founders in NYC.Dinner is complimentary for approved guests.Who Should AttendFunded foundersTechnical foundersEarly-stage startup operatorsAI, SaaS, software, marketplace, biotech, fintech, & product-led foundersFounders preparing for investor diligenceFounders working with contractors, agencies, developers, or outside contributorsFounders who want to understand what they should protect before it becomes expensiveWhat Well CoverThe most common IP mistakes early-stage tech companies makeHow patents, trademarks, copyrights, & trade secrets fit into startup strategyWhat AI changes around ownership, invention, & confidential informationHow founders accidentally lose ownership of code, designs, inventions, or brand assetsWhat investors may look for during diligenceHow to avoid expensive legal cleanup laterWhen it makes sense to speak with an IP attorneyFormatPrivate founder dinnerCurated conversationShort IP strategy discussionFounder introductionsQ&AOpen networking over dinnerEvent DetailsDate: Thursday, October 15Time: 7:00 PM 10:00 PMLocation: Fushimi Times SquareApproval required. Attendance is limited so we can keep the room intentional.About Propel EarthPropel Earth connects founders, investors, operators, service providers, & changemakers through curated events, marketplace opportunities, & warm introductions.This dinner is part of Propel Earths private founder programming, designed to help serious builders meet trusted experts & other founders who can help them move faster with fewer avoidable mistakes.DisclaimerThis event is for educational & informational purposes only & does not constitute legal advice. Participation does not create an attorney-client relationship."
-    },
-    "gary_2026_12_14_after_hours_at_no_more_investors_operators": {
-      "title": "After Hours At No More - Investors & Operators",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Mon, 12/14 · 7:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/8d9amxi/After-Hours-At-No-More-Investors-Operators",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With TechBrig."
-    },
-    "gary_2026_12_14_founders_club_friends_holiday_party": {
-      "title": "Founders Club + Friends Holiday Party",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Mon, 12/14 · 7:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/0b6dmko/Founders-Club-Friends-Holiday-Party",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Celebrate another year of building, grit, & growth with the people who lived it right alongside you. Join the NYC Founders Club for our annual Holiday Party-an evening to step away from the daily grind, raise a glass, & celebrate the incredible community driving New York tech forward. We're taking over the room for great drinks, festive bites, music, & effortless conversation with fellow founders, operators, & creators across the city. Space is limited to keep the room buzzing yet connected. Reserve your spot & let's toast to the season together!"
-    },
-    "gary_2026_12_14_business_owners_meetup": {
-      "title": "Business Owners Meetup",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2026-12-14",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Mon, 12/14 · 7:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/xjqc34a/Business-Owners-Meetup",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Lova Kremer (CMO, Lightning Media)."
     },
     "gary_2026_12_15_qcon_ai": {
       "title": "QCon AI",
@@ -1201,39 +1080,124 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Join us for another exciting evening of startup pitches, investor insights, & community networking at Entrepreneurs RoundtableNYCs premier & longest-running monthly event series bringing together founders, investors, & ecosystem leaders.This months featured investor speaker is:TBA Five founders will pitch their startups live & receive direct feedback from the speaker. This is a rare opportunity to sharpen your pitch, gain actionable advice, & connect with the New York venture ecosystem. Apply to pitch here: Pitch Application Form Event ProgramWelcome & IntroductionInvestor Introduction + Q&AStartup Pitches (5 founders) + live feedbackNetworking & Community Connections Why Attend?Learn from top investors: Hear insights from the speaker & discover what VCs look for in early-stage founders.Get real feedback: Watch five founders pitch & learn from the feedback given.Expand your network: Connect with fellow entrepreneurs, mentors, & investors in NYCs thriving startup community.Be part of history: Entrepreneurs Roundtable has been running every month since 2007, helping thousands of founders launch, grow, & fund their businesses. Event DetailsHosted by: Lou Abrams, SVB Please bring a government-issued ID to enter the building. About ERAEntrepreneurs Roundtable Accelerator (ERA) is NYCs leading early-stage VC fund & tech accelerator. Since 2011, ERA has invested in 400+ startups across 30 cohorts, providing $150K investment, mentorship from 1,000+ industry experts, & access to NYCs strongest founder network.Applications now open for Summer 2026 cohort!Initial investment: $150,000 (post-money SAFE, 6%)Program start: June 12, 2026Apply here ERA portfolio companies have raised $2B+ in capital, reached $10B+ in market cap, & include four unicorns (TripleLift, Katapult, Thirty Madison, Glia). Stay ConnectedWebsite: eranyc.comTwitter: @eranyc | @eranycglobal Whether youre an aspiring founder, a seasoned entrepreneur, or simply curious about the NYC startup scene, Entrepreneurs Roundtable is the place to be. Dont miss your chance to learn, connect, & grow with New Yorks most vibrant startup community. About Silicon Valley Bank (SVB):Silicon Valley Bank, a division of First Citizens Bank, is the bank of some of the worlds most innovative companies & investors. SVB provides commercial banking to companies in the technology, life science & healthcare, private equity & venture capital industries, with a dedicated climate tech & sustainability practice since 2008. SVB operates in centers of innovation throughout the United States, serving the unique needs of its dynamic clients with deep sector expertise, insights & connections. SVBs parent company, First Citizens BancShares (NASDAQ: FCNCA ), is a top 20 U.S. financial institution with more than $200 billion in assets. First Citizens Bank, Member FDIC. Learn more at svb.comSVB Events Registration Terms & ConditionsBy registering for this event, you agree to receive communications from SVB about this event. You also agree to receive communications about products, services & insights provided by SVB & our partners & affiliates based on your subscription preferences. Furthermore, you agree that you have read SVBs Privacy Policy, & agree to these Terms & Conditions."
     },
-    "luma_2026_12_15_nyc_startup_happy_hour": {
-      "title": "NYC Startup Happy Hour",
+    "gary_2027_01_12_building_100m_company_leveraging_relationships_as_gr": {
+      "title": "Building $100M+ Company - Leveraging Relationships As Growth Capital",
       "type": "startup",
       "label": "Startup / Business",
       "day": "Tue",
-      "date": "2026-12-15",
-      "time": "10 PM",
-      "sort": 22,
-      "when": "Tue, 12/15 · 10pm",
+      "date": "2027-01-12",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Tue, 01/12 · 6:00pm",
       "price": "Free",
       "free": true,
-      "place": "Ace Bar",
-      "source": "Luma NYC",
-      "link": "https://luma.com/7kmim1nv",
-      "map": "https://maps.google.com/?q=Ace%20Bar%20NYC",
-      "summary": "Luma NYC: Tiffany Hendel, Tiffany Hendel, Nick Carroll"
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/qfyn12c/Building-100M-Company-Leveraging-Relationships-As-Growth-Capital",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Akin Opaleye (Founder/CEO, SalesParrot), Dylan Oriundo (Founder, The Builder Series)."
     },
-    "luma_2026_12_15_openai_x_lattice_partners_using_ai_to_do_more_with_l": {
-      "title": "OpenAI x Lattice Partners | Using AI to Do More With Less for NYC Businesses & Nonprofits",
+    "gary_2027_01_13_women_led_companies_founder_showcase": {
+      "title": "Women-Led Companies - Founder Showcase",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2027-01-13",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Wed, 01/13 · 5:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "First Citizens Bank, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/olvx6we/Women-Led-Companies-Founder-Showcase",
+      "map": "https://maps.google.com/?q=First%20Citizens%20Bank%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Demos by Of Known Origin, Art House, Montkai, Fozia Endrias, Angelocal, MelissaBStudios, Rora."
+    },
+    "gary_2027_01_13_founders_investors_soiree": {
+      "title": "Founders & Investors Soiree",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2027-01-13",
+      "time": "5:30 PM",
+      "sort": 17.5,
+      "when": "Wed, 01/13 · 5:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "The Ned NoMad, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/m89s559/Founders-Investors-Soiree",
+      "map": "https://maps.google.com/?q=The%20Ned%20NoMad%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Supermoon."
+    },
+    "gary_2027_01_13_startup_pitch_mixer": {
+      "title": "Startup Pitch Mixer",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2027-01-13",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Wed, 01/13 · 6:00pm",
+      "price": "Varies",
+      "free": false,
+      "place": "Whiskey Cellar, 77 E 7th St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/3jnnebf/Startup-Pitch-Mixer",
+      "map": "https://maps.google.com/?q=Whiskey%20Cellar%2C%2077%20E%207th%20St",
+      "summary": "Gary's Guide: With Startup Valley."
+    },
+    "gary_2027_01_13_ai_socratic_meetup": {
+      "title": "AI Socratic Meetup",
       "type": "tech",
       "label": "Tech / AI",
-      "day": "Tue",
-      "date": "2026-12-15",
-      "time": "10:30 PM",
-      "sort": 22.5,
-      "when": "Tue, 12/15 · 10:30pm",
+      "day": "Wed",
+      "date": "2027-01-13",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Wed, 01/13 · 6:00pm",
       "price": "Free",
       "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/n8onl7bl",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Lattice Partners, Bella Jung, Colin McDonnell"
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/slpse8x/AI-Socratic-Meetup",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With AI enggrs, researchers & founders."
+    },
+    "gary_2027_01_16_shelf_life_the_cpg_hackathon": {
+      "title": "Shelf Life - The CPG Hackathon",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Sat",
+      "date": "2027-01-16",
+      "time": "9 AM",
+      "sort": 9,
+      "when": "Sat, 01/16 · 9:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/zfxzyww/Shelf-Life-The-CPG-Hackathon",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With enggrs, designers, founders & CPG operators."
+    },
+    "gary_2027_01_16_cold_call_the_gtm_hackathon": {
+      "title": "Cold Call - The GTM Hackathon",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Sat",
+      "date": "2027-01-16",
+      "time": "9 AM",
+      "sort": 9,
+      "when": "Sat, 01/16 · 9:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/k08anww/Cold-Call-The-GTM-Hackathon",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Every company runs on pipeline, & most of it is still built by hand: lead lists in spreadsheets, forty LinkedIn tabs, follow-ups that never get sent. This time, the agents do the selling. Cold Call is a one-day, in-person hackathon for founders, engineers & builders who want to build the future of how companies find & win customers. Show up Saturday morning & leave with a working product. Problem Statement Sales & marketing are being rebuilt around agents. AI can now find buyers, research accounts & write the first message, & every GTM team is racing to work this way. Build for the seller, the marketer, or the team that runs the pipeline. The Challenge Theme Find the buyer: agents that spot buying signals & build lead lists worth calling Know the account: research any prospect in minutes, not hours Start the conversation: personalized outreach across email, LinkedIn & voice Watch the market: track competitor pricing, launches & hiring as it happens Run the pipeline: CRM updates, follow-ups & forecasts that keep themselves current Schedule 9:00 AM: Check-in & breakfast 10:00 AM: Kickoff & partner demos 10:30 AM: Start building 1:00 PM: Lunch 4:00 PM: Teams demo to judges 5:00 PM: Top 5 teams pitch to the room 5:45 PM: Winners announced What to Expect Problem tracks sent out ahead of time, so you can show up with a plan Live product demos from our partners at kickoff Live pitch workshop by a top 50 NSDA speaker About six hours of focused building Teams of up to four, or build solo Team matching if you're coming alone Demos to judges, with the top 5 teams pitching to everyone Prizes Overall Winner: Cash Prizes Best Content: a cash prize for the best LinkedIn or X post about your build that tags our partners Judges TBD Who Should Attend Founders & aspiring founders Anyone who has worked in sales, marketing, growth or RevOps Engineers (full stack, backend, frontend, AI) Designers & product people Builders who like shipping fast You don't need a finished idea. Just show up ready to build. Sponsors TBD Hosts localhost:nyc: Make NYC the biggest startup ecosystem in the world. Micro: One API key that connects your agent to 120+ sales, marketing, data & scraping tools. Pay as you go."
     },
     "luma_2026_12_16_plural_x_kubernetes_december_meetup_with_speakers_na": {
       "title": "Plural x Kubernetes December Meetup, with speakers Nathaniel Endick (CI/CD Pipeline Design) & Cedric Clyburn (Distributed AI Inference)",
@@ -1285,6 +1249,40 @@
       "link": "https://luma.com/h3t9h5wg",
       "map": "https://maps.google.com/?q=Brooklyn%2C%20NY%20NYC",
       "summary": "Luma NYC: New York Product Design, Brian Hui, Collin Hadley, José Arias"
+    },
+    "luma_2026_12_17_raid_11_talks_on_research_ai_and_design": {
+      "title": "raid 11: talks on research, ai, and design",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2026-12-17",
+      "time": "11:30 PM",
+      "sort": 23.5,
+      "when": "Thu, 12/17 · 11:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/0dl9vahk",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: raid, Zach Krall, Jessica Garson"
+    },
+    "luma_2026_12_18_nyc_startup_community_leads_mixer": {
+      "title": "NYC Startup Community Leads Mixer",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2026-12-18",
+      "time": "12 AM",
+      "sort": 0,
+      "when": "Thu, 12/18 · 12am",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/corginyc-5p6u",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Corgi NYC, Maddie, Max Kuivenhoven, Ore Segal, jamie"
     },
     "nyu_tandon_2026_12_15_ph_d_dissertation_defense_self_sensing_limestone_cal": {
       "title": "Ph.D. Dissertation Defense: Self-Sensing Limestone Calcined Clay Cement (LC3) Mortars for Structural Health Monitoring",
@@ -1450,12 +1448,6 @@
       "juggling",
       "ted_rosenthal"
     ],
-    "cluster_2026_12_14_7_pm": [
-      "gary_2026_12_14_funded_founder_ip_law_dinner",
-      "gary_2026_12_14_after_hours_at_no_more_investors_operators",
-      "gary_2026_12_14_founders_club_friends_holiday_party",
-      "gary_2026_12_14_business_owners_meetup"
-    ],
     "cluster_2026_12_15_5_30_pm": [
       "gary_2026_12_15_ditch_the_deck_ai_show_not_tell",
       "gary_2026_12_15_cofounder_clinic_cofound_or_go_solo",
@@ -1485,6 +1477,18 @@
     "cluster_2026_12_18_9_am": [
       "gary_2026_12_18_founder_coffee_meet",
       "gary_2026_12_18_robotax_techwalk"
+    ],
+    "cluster_2027_01_12_6_pm": [
+      "gary_2027_01_12_entrepreneurs_roundtable",
+      "gary_2027_01_12_building_100m_company_leveraging_relationships_as_gr"
+    ],
+    "cluster_2027_01_13_6_pm": [
+      "gary_2027_01_13_startup_pitch_mixer",
+      "gary_2027_01_13_ai_socratic_meetup"
+    ],
+    "cluster_2027_01_16_9_am": [
+      "gary_2027_01_16_shelf_life_the_cpg_hackathon",
+      "gary_2027_01_16_cold_call_the_gtm_hackathon"
     ],
     "cluster_2026_12_16_11_30_pm": [
       "luma_2026_12_16_ai_2027_predictions",
