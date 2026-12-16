@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked": "Dec 16, 2026, 3:58 AM EST",
+    "checked": "Dec 16, 2026, 3:06 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
@@ -237,7 +237,6 @@
     ],
     "todayKey": "Wed",
     "times": [
-      "12 AM",
       "8 AM",
       "8:30 AM",
       "9 AM",
@@ -1198,6 +1197,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Every company runs on pipeline, & most of it is still built by hand: lead lists in spreadsheets, forty LinkedIn tabs, follow-ups that never get sent. This time, the agents do the selling. Cold Call is a one-day, in-person hackathon for founders, engineers & builders who want to build the future of how companies find & win customers. Show up Saturday morning & leave with a working product. Problem Statement Sales & marketing are being rebuilt around agents. AI can now find buyers, research accounts & write the first message, & every GTM team is racing to work this way. Build for the seller, the marketer, or the team that runs the pipeline. The Challenge Theme Find the buyer: agents that spot buying signals & build lead lists worth calling Know the account: research any prospect in minutes, not hours Start the conversation: personalized outreach across email, LinkedIn & voice Watch the market: track competitor pricing, launches & hiring as it happens Run the pipeline: CRM updates, follow-ups & forecasts that keep themselves current Schedule 9:00 AM: Check-in & breakfast 10:00 AM: Kickoff & partner demos 10:30 AM: Start building 1:00 PM: Lunch 4:00 PM: Teams demo to judges 5:00 PM: Top 5 teams pitch to the room 5:45 PM: Winners announced What to Expect Problem tracks sent out ahead of time, so you can show up with a plan Live product demos from our partners at kickoff Live pitch workshop by a top 50 NSDA speaker About six hours of focused building Teams of up to four, or build solo Team matching if you're coming alone Demos to judges, with the top 5 teams pitching to everyone Prizes Overall Winner: Cash Prizes Best Content: a cash prize for the best LinkedIn or X post about your build that tags our partners Judges TBD Who Should Attend Founders & aspiring founders Anyone who has worked in sales, marketing, growth or RevOps Engineers (full stack, backend, frontend, AI) Designers & product people Builders who like shipping fast You don't need a finished idea. Just show up ready to build. Sponsors TBD Hosts localhost:nyc: Make NYC the biggest startup ecosystem in the world. Micro: One API key that connects your agent to 120+ sales, marketing, data & scraping tools. Pay as you go."
     },
+    "luma_2026_12_16_nyc_annual_holiday_soiree_with_onesixone": {
+      "title": "NYC Annual Holiday Soiree with OneSixOne",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2026-12-16",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Wed, 12/16 · 11pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/onesixone-lz8j",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: OneSixOne Ventures, CHRISTOPHER KENNAMER, Ore Segal"
+    },
     "luma_2026_12_16_plural_x_kubernetes_december_meetup_with_speakers_na": {
       "title": "Plural x Kubernetes December Meetup, with speakers Nathaniel Endick (CI/CD Pipeline Design) & Cedric Clyburn (Distributed AI Inference)",
       "type": "tech",
@@ -1232,6 +1248,23 @@
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: AI Socratic NY, Federico Ulfo, Ivo Galić, Andrew Hamilton, Matt Rabitsky, Anissa Felix"
     },
+    "luma_2026_12_16_beyond_the_wild_kyle_obermann_the_adventure_society_": {
+      "title": "Beyond the Wild: Kyle Obermann + the Adventure Society 🏕️ Year-End Party",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2026-12-16",
+      "time": "11:30 PM",
+      "sort": 23.5,
+      "when": "Wed, 12/16 · 11:30pm",
+      "price": "$15",
+      "free": false,
+      "place": "Robert F. Wagner Jr. Park",
+      "source": "Luma NYC",
+      "link": "https://luma.com/yd299a92",
+      "map": "https://maps.google.com/?q=Robert%20F.%20Wagner%20Jr.%20Park%20NYC",
+      "summary": "Luma NYC: Adventure Society, Adventure Society, Juan Feeney"
+    },
     "luma_2026_12_16_nyc_design_holiday_happy_hour": {
       "title": "NYC Design Holiday Happy Hour",
       "type": "startup",
@@ -1249,6 +1282,23 @@
       "map": "https://maps.google.com/?q=Brooklyn%2C%20NY%20NYC",
       "summary": "Luma NYC: New York Product Design, Brian Hui, Collin Hadley, José Arias"
     },
+    "luma_2026_12_16_wednesdays_a_watercolor_art_swap_night_for_nyc_s_cre": {
+      "title": "wednesdays: a watercolor + art swap night for nyc's creatives and founders",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2026-12-16",
+      "time": "11:30 PM",
+      "sort": 23.5,
+      "when": "Wed, 12/16 · 11:30pm",
+      "price": "$10",
+      "free": false,
+      "place": "45 E 20th St",
+      "source": "Luma NYC",
+      "link": "https://luma.com/mqj3qvry",
+      "map": "https://maps.google.com/?q=45%20E%2020th%20St%20NYC",
+      "summary": "Luma NYC: Creative Coffee Club, Verci, Natalie Lo"
+    },
     "luma_2026_12_17_raid_11_talks_on_research_ai_and_design": {
       "title": "raid 11: talks on research, ai, and design",
       "type": "tech",
@@ -1265,23 +1315,6 @@
       "link": "https://luma.com/0dl9vahk",
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: raid, Zach Krall, Jessica Garson"
-    },
-    "luma_2026_12_18_nyc_startup_community_leads_mixer": {
-      "title": "NYC Startup Community Leads Mixer",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-18",
-      "time": "12 AM",
-      "sort": 0,
-      "when": "Thu, 12/18 · 12am",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/corginyc-5p6u",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Corgi NYC, Maddie, Max Kuivenhoven, Ore Segal, jamie"
     },
     "nyu_tandon_2026_12_16_transportation_and_environmental_engineering_capston": {
       "title": "Transportation and Environmental Engineering Capstone Final Presentations",
@@ -1455,9 +1488,15 @@
       "gary_2027_01_16_shelf_life_the_cpg_hackathon",
       "gary_2027_01_16_cold_call_the_gtm_hackathon"
     ],
+    "cluster_2026_12_16_11_pm": [
+      "luma_2026_12_16_nyc_annual_holiday_soiree_with_onesixone",
+      "luma_2026_12_16_plural_x_kubernetes_december_meetup_with_speakers_na"
+    ],
     "cluster_2026_12_16_11_30_pm": [
       "luma_2026_12_16_ai_2027_predictions",
-      "luma_2026_12_16_nyc_design_holiday_happy_hour"
+      "luma_2026_12_16_beyond_the_wild_kyle_obermann_the_adventure_society_",
+      "luma_2026_12_16_nyc_design_holiday_happy_hour",
+      "luma_2026_12_16_wednesdays_a_watercolor_art_swap_night_for_nyc_s_cre"
     ]
   }
 }
