@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked": "Dec 17, 2026, 12:00 PM EST",
+    "checked": "Dec 17, 2026, 5:59 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
