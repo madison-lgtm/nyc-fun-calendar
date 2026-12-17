@@ -1,245 +1,245 @@
 {
   "meta": {
-    "checked": "Dec 16, 2026, 7:59 PM EST",
+    "checked": "Dec 17, 2026, 12:00 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
         "iso": "2026-12-17",
-        "key": "Wed",
-        "label": "Wed",
-        "date": "Dec 16"
-      },
-      {
-        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-19",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-20",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-21",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-22",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
+      },
+      {
+        "iso": "2026-12-23",
+        "key": "Wed",
+        "label": "Wed",
+        "date": "Dec 23"
       }
     ],
     "monthDays": [
       {
         "iso": "2026-12-17",
-        "key": "Wed",
-        "label": "Wed",
-        "date": "Dec 16"
-      },
-      {
-        "iso": "2026-12-18",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 17"
       },
       {
-        "iso": "2026-12-19",
+        "iso": "2026-12-18",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 18"
       },
       {
-        "iso": "2026-12-20",
+        "iso": "2026-12-19",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 19"
       },
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-20",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 20"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-21",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-22",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-23",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-24",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-25",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-26",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-27",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-28",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-29",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2026-12-30",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2026-12-31",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-05",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-06",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-07",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-08",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-09",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-10",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-12",
+        "iso": "2027-01-11",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
       },
       {
-        "iso": "2027-01-13",
+        "iso": "2027-01-12",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 12"
       },
       {
-        "iso": "2027-01-14",
+        "iso": "2027-01-13",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 13"
       },
       {
-        "iso": "2027-01-15",
+        "iso": "2027-01-14",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 14"
       },
       {
-        "iso": "2027-01-16",
+        "iso": "2027-01-15",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 15"
+      },
+      {
+        "iso": "2027-01-16",
+        "key": "Sat",
+        "label": "Sat",
+        "date": "Jan 16"
       }
     ],
-    "todayKey": "Wed",
+    "todayKey": "Thu",
     "times": [
+      "12 AM",
       "8:30 AM",
       "9 AM",
-      "9:15 AM",
       "10 AM",
       "11 AM",
       "11:30 AM",
@@ -1195,124 +1195,73 @@
       "map": "https://maps.google.com/?q=Manhattan%20Mirage%2C%20265%20W%2037th%20St",
       "summary": "Gary's Guide: With Barry Marshall (Founder, P5), Jennie Morawetz (CEO, SCOREalytics), Becky Case (CTO, Coventry), Virginia Maloney (Council Member)."
     },
-    "luma_2026_12_16_nyc_annual_holiday_soiree_with_onesixone": {
-      "title": "NYC Annual Holiday Soiree with OneSixOne",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "11 PM",
-      "sort": 23,
-      "when": "Wed, 12/16 · 11pm",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/onesixone-lz8j",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: OneSixOne Ventures, CHRISTOPHER KENNAMER, Ore Segal"
-    },
-    "luma_2026_12_16_plural_x_kubernetes_december_meetup_with_speakers_na": {
-      "title": "Plural x Kubernetes December Meetup, with speakers Nathaniel Endick (CI/CD Pipeline Design) & Cedric Clyburn (Distributed AI Inference)",
+    "luma_2026_12_17_raid_11_talks_on_research_ai_and_design": {
+      "title": "raid 11: talks on research, ai, and design",
       "type": "tech",
       "label": "Tech / AI",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "11 PM",
-      "sort": 23,
-      "when": "Wed, 12/16 · 11pm",
+      "day": "Thu",
+      "date": "2026-12-17",
+      "time": "11:30 PM",
+      "sort": 23.5,
+      "when": "Thu, 12/17 · 11:30pm",
       "price": "Free",
       "free": true,
       "place": "New York, NY",
       "source": "Luma NYC",
-      "link": "https://luma.com/sohhwgrt",
+      "link": "https://luma.com/0dl9vahk",
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Plural, Joy Jing, Aaron Smallberg, Michael Guarino, Paul Ciolino"
+      "summary": "Luma NYC: raid, Zach Krall, Jessica Garson"
     },
-    "luma_2026_12_16_ai_2027_predictions": {
-      "title": "AI 2027 Predictions",
+    "luma_2026_12_18_lace_the_halls_a_holiday_party_w_brex_and_vhs_ventur": {
+      "title": "Lace the Halls: A Holiday Party w/ Brex and VHS Ventures",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2026-12-18",
+      "time": "12 AM",
+      "sort": 0,
+      "when": "Thu, 12/18 · 12am",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/lacethehalls",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Brex Startups Events, Ilias Benabdallah, Sumeet Shah, Laurent Span"
+    },
+    "luma_2026_12_18_nyc_startup_community_leads_mixer": {
+      "title": "NYC Startup Community Leads Mixer",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2026-12-18",
+      "time": "12 AM",
+      "sort": 0,
+      "when": "Thu, 12/18 · 12am",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/corginyc-5p6u",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Corgi NYC, Maddie, Max Kuivenhoven, Ore Segal, jamie"
+    },
+    "luma_2026_12_18_arc_robot_fight_night": {
+      "title": "ARC Robot Fight Night",
       "type": "tech",
       "label": "Tech / AI",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "11:30 PM",
-      "sort": 23.5,
-      "when": "Wed, 12/16 · 11:30pm",
-      "price": "$50",
-      "free": false,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/ai-december",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: AI Socratic NY, Federico Ulfo, Ivo Galić, Andrew Hamilton, Matt Rabitsky, Anissa Felix"
-    },
-    "luma_2026_12_16_beyond_the_wild_kyle_obermann_the_adventure_society_": {
-      "title": "Beyond the Wild: Kyle Obermann + the Adventure Society 🏕️ Year-End Party",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "11:30 PM",
-      "sort": 23.5,
-      "when": "Wed, 12/16 · 11:30pm",
-      "price": "$15",
-      "free": false,
-      "place": "Robert F. Wagner Jr. Park",
-      "source": "Luma NYC",
-      "link": "https://luma.com/yd299a92",
-      "map": "https://maps.google.com/?q=Robert%20F.%20Wagner%20Jr.%20Park%20NYC",
-      "summary": "Luma NYC: Adventure Society, Adventure Society, Juan Feeney"
-    },
-    "luma_2026_12_16_nyc_design_holiday_happy_hour": {
-      "title": "NYC Design Holiday Happy Hour",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "11:30 PM",
-      "sort": 23.5,
-      "when": "Wed, 12/16 · 11:30pm",
+      "day": "Fri",
+      "date": "2026-12-18",
+      "time": "11 PM",
+      "sort": 23,
+      "when": "Fri, 12/18 · 11pm",
       "price": "Free",
       "free": true,
-      "place": "Brooklyn, NY",
+      "place": "KOID Hub",
       "source": "Luma NYC",
-      "link": "https://luma.com/h3t9h5wg",
-      "map": "https://maps.google.com/?q=Brooklyn%2C%20NY%20NYC",
-      "summary": "Luma NYC: New York Product Design, Brian Hui, Collin Hadley, José Arias"
-    },
-    "luma_2026_12_16_wednesdays_a_watercolor_art_swap_night_for_nyc_s_cre": {
-      "title": "wednesdays: a watercolor + art swap night for nyc's creatives and founders",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "11:30 PM",
-      "sort": 23.5,
-      "when": "Wed, 12/16 · 11:30pm",
-      "price": "$10",
-      "free": false,
-      "place": "45 E 20th St",
-      "source": "Luma NYC",
-      "link": "https://luma.com/mqj3qvry",
-      "map": "https://maps.google.com/?q=45%20E%2020th%20St%20NYC",
-      "summary": "Luma NYC: Creative Coffee Club, Verci, Natalie Lo"
-    },
-    "nyu_tandon_2026_12_16_transportation_and_environmental_engineering_capston": {
-      "title": "Transportation and Environmental Engineering Capstone Final Presentations",
-      "type": "tech",
-      "label": "Special",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "9:15 AM",
-      "sort": 9.25,
-      "when": "Wed, 12/16 · 9:15 AM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/16/transportation-and-environmental-engineering-capstone-final-presentations",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Special"
+      "link": "https://luma.com/ARCRobotFightNightNYC",
+      "map": "https://maps.google.com/?q=KOID%20Hub%20NYC",
+      "summary": "Luma NYC: ARC, ARC"
     },
     "nyu_tandon_2026_12_17_civil_engineering_capstone_final_presentations_day_2": {
       "title": "Civil Engineering Capstone Final Presentations (Day 2)",
@@ -1430,15 +1379,9 @@
       "gary_2027_01_28_the_builder_series_founder_investor_operator_nights",
       "gary_2027_01_28_how_does_leadership_need_to_change_in_era_of_ai"
     ],
-    "cluster_2026_12_16_11_pm": [
-      "luma_2026_12_16_nyc_annual_holiday_soiree_with_onesixone",
-      "luma_2026_12_16_plural_x_kubernetes_december_meetup_with_speakers_na"
-    ],
-    "cluster_2026_12_16_11_30_pm": [
-      "luma_2026_12_16_ai_2027_predictions",
-      "luma_2026_12_16_beyond_the_wild_kyle_obermann_the_adventure_society_",
-      "luma_2026_12_16_nyc_design_holiday_happy_hour",
-      "luma_2026_12_16_wednesdays_a_watercolor_art_swap_night_for_nyc_s_cre"
+    "cluster_2026_12_18_12_am": [
+      "luma_2026_12_18_lace_the_halls_a_holiday_party_w_brex_and_vhs_ventur",
+      "luma_2026_12_18_nyc_startup_community_leads_mixer"
     ]
   }
 }
