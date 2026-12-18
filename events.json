@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 17, 2026, 5:59 PM EST",
+    "checked": "Dec 18, 2026, 11:33 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-17",
-        "key": "Thu",
-        "label": "Thu",
-        "date": "Dec 17"
-      },
       {
         "iso": "2026-12-18",
         "key": "Fri",
@@ -45,15 +39,15 @@
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
+      },
+      {
+        "iso": "2026-12-24",
+        "key": "Thu",
+        "label": "Thu",
+        "date": "Dec 24"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-17",
-        "key": "Thu",
-        "label": "Thu",
-        "date": "Dec 17"
-      },
       {
         "iso": "2026-12-18",
         "key": "Fri",
@@ -233,11 +227,16 @@
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 16"
+      },
+      {
+        "iso": "2027-01-17",
+        "key": "Sun",
+        "label": "Sun",
+        "date": "Jan 17"
       }
     ],
-    "todayKey": "Thu",
+    "todayKey": "Fri",
     "times": [
-      "12 AM",
       "8:30 AM",
       "9 AM",
       "10 AM",
@@ -245,7 +244,6 @@
       "11:30 AM",
       "12 PM",
       "1 PM",
-      "1:30 PM",
       "2 PM",
       "2:30 PM",
       "3 PM",
@@ -255,8 +253,7 @@
       "6:30 PM",
       "7 PM",
       "7:30 PM",
-      "11 PM",
-      "11:30 PM"
+      "11 PM"
     ]
   },
   "events": {
@@ -447,141 +444,209 @@
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
     },
-    "gary_2026_12_16_the_capital_summit": {
-      "title": "The Capital Summit",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Wed, 12/16 · 9:00am",
-      "price": "$950",
+    "skint_94794_0_center_for_book_arts_annual_winter_market": {
+      "title": "center for book arts annual winter market",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Fri",
+      "date": "2026-12-18",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Fri, 12/18 · 5-9pm",
+      "price": "Free / cheap",
+      "free": true,
+      "place": "center for book arts (flatiron)",
+      "source": "The Skint",
+      "link": "https://shop.centerforbookarts.org/products/2026-winter-market",
+      "map": "https://maps.google.com/?q=center%20for%20book%20arts%20(flatiron)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: fri 5-9pm: center for book arts annual winter market: center for book arts (flatiron). $5-10 suggested donation."
+    },
+    "skint_94794_1_thrift2death_jersey_city_thrift_market": {
+      "title": "thrift2death jersey city thrift market",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sat",
+      "date": "2026-12-19",
+      "time": "1 PM",
+      "sort": 13,
+      "when": "Sat, 12/19 · 1-5pm",
+      "price": "Free / cheap",
+      "free": true,
+      "place": "olly olly market (chelsea)",
+      "source": "The Skint",
+      "link": "https://www.instagram.com/p/DgqP8Pwkw5Q/?img_index=1",
+      "map": "https://maps.google.com/?q=olly%20olly%20market%20(chelsea)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat 1-5pm: thrift2death jersey city thrift market: olly olly market (chelsea)."
+    },
+    "skint_94794_2_holiday_trans_art_bazaar": {
+      "title": "holiday trans art bazaar",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sat",
+      "date": "2026-12-19",
+      "time": "1 PM",
+      "sort": 13,
+      "when": "Sat, 12/19 · 1-7pm",
+      "price": "$5 suggested",
       "free": false,
-      "place": "The Mezzanine, 55 Broadway",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/8ghcazd/The-Capital-Summit",
-      "map": "https://maps.google.com/?q=The%20Mezzanine%2C%2055%20Broadway",
-      "summary": "Gary's Guide: With David Rose (Founder, Gust), Katie Weiss (ff Venture Capital), Victoria Pettibone (Astia), Alex King (Plain Sight Capital), Meir Rabkin (Blue Vision Capital), Sonny Vo (Nanostar VC), Matt Wolfman (UP Partners), Erica Duignan Minnihan (Reign VC), Zenetta Burger (Giant Ventures)."
+      "place": "brooklyn community pride center (crown heights)",
+      "source": "The Skint",
+      "link": "https://www.lgbtbrooklyn.org/event-details/trans-art-bazaar-3",
+      "map": "https://maps.google.com/?q=brooklyn%20community%20pride%20center%20(crown%20heights)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat 1-7pm: holiday trans art bazaar: brooklyn community pride center (crown heights). $5 suggested donation."
     },
-    "gary_2026_12_16_onesixone_ventures_holiday_soiree": {
-      "title": "OneSixOne Ventures Holiday Soiree",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "1:30 PM",
-      "sort": 13.5,
-      "when": "Wed, 12/16 · 1:30pm",
-      "price": "Free",
+    "skint_94794_3_harlem_night_market_at_marqueta": {
+      "title": "harlem night market at marqueta",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sat",
+      "date": "2026-12-19",
+      "time": "3 PM",
+      "sort": 15,
+      "when": "Sat, 12/19 · 3-7pm (season ends today)",
+      "price": "Free / cheap",
       "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/uzg9kzn/OneSixOne-Ventures-Holiday-Soiree",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Join us in Manhattan on Wednesday, December 16 for OneSixOne Ventures annual Holiday Soire.Every year, we bring together the people who made our year memorable. That includes fund managers weve worked with, founders & speakers who joined us at our events, & LPs, tech executives, & friends from across the OneSixOne community.Come catch up with familiar faces, meet a few new ones, & raise a glass with us before the year wraps up.Wednesday, December 16, 2026 EveningManhattan, NYC Venue to be announced"
+      "place": "la marqueta’s lot 2 (112th st + park ave), la marqueta (115th st + park ave), and urban garden center (111th st + park ave)",
+      "source": "The Skint",
+      "link": "https://www.eventbrite.com/e/harlem-night-market-at-la-marqueta-2026-tickets-2005204944969",
+      "map": "https://maps.google.com/?q=la%20marqueta%E2%80%99s%20lot%202%20(112th%20st%20%2B%20park%20ave)%2C%20la%20marqueta%20(115th%20st%20%2B%20park%20ave)%2C%20and%20urban%20garden%20center%20(111th%20st%20%2B%20park%20ave)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat 3-7pm (season ends today): harlem night market at marqueta: la marqueta’s lot 2 (112th st + park ave), la marqueta (115th st + park ave), and urban garden center (111th st + park ave)."
     },
-    "gary_2026_12_16_co_working_for_social_entrepreneurs": {
-      "title": "Co-Working For Social Entrepreneurs",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "2 PM",
-      "sort": 14,
-      "when": "Wed, 12/16 · 2:00pm",
-      "price": "Free",
+    "skint_94794_4_grand_bazaar_nyc_s_holiday_markets": {
+      "title": "grand bazaar nyc’s holiday markets",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sat",
+      "date": "2026-12-19",
+      "time": "10 AM",
+      "sort": 10,
+      "when": "Sat, 12/19 · + sun (10am-5pm)",
+      "price": "Free / cheap",
       "free": true,
-      "place": "Anew Cafe, 526 Hudson St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/x58t5f0/Co-Working-For-Social-Entrepreneurs",
-      "map": "https://maps.google.com/?q=Anew%20Cafe%2C%20526%20Hudson%20St",
-      "summary": "Gary's Guide: A weekly gathering where you can join fellow social impact entrepreneurs of all stripes & co-work over coffee & pastries at Anew Caf & Goods.We'll reserve space in the caf for the meeting, please order a drink or pastry. Looking forward to seeing you!Anew is a gathering space & discovery center for social transformation located in NYC. We host interactive events & workshops, an accelerator program for nonprofits, & a retail lab featuring ethically-sourced coffee & gifts."
+      "place": "100 w 77th st at columbus ave (indoors + outdoors)",
+      "source": "The Skint",
+      "link": "https://www.instagram.com/p/DgQ6B00DoVT/?img_index=1",
+      "map": "https://maps.google.com/?q=100%20w%2077th%20st%20at%20columbus%20ave%20(indoors%20%2B%20outdoors)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (10am-5pm): grand bazaar nyc’s holiday markets: 100 w 77th st at columbus ave (indoors + outdoors)."
     },
-    "gary_2026_12_16_startup_pitch_mixer": {
-      "title": "Startup Pitch Mixer",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Wed, 12/16 · 6:00pm",
-      "price": "$22",
-      "free": false,
-      "place": "Whiskey Cellar, 77 E 7th St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/70rz8rh/Startup-Pitch-Mixer",
-      "map": "https://maps.google.com/?q=Whiskey%20Cellar%2C%2077%20E%207th%20St",
-      "summary": "Gary's Guide: With Startup Valley."
-    },
-    "gary_2026_12_16_ai_socratic_meetup": {
-      "title": "AI Socratic Meetup",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Wed, 12/16 · 6:00pm",
-      "price": "Free",
+    "skint_94794_5_brooklyn_pop_up_x_made_bush_terminal_holiday_market": {
+      "title": "brooklyn pop-up x made bush terminal holiday market",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sat",
+      "date": "2026-12-19",
+      "time": "11 AM",
+      "sort": 11,
+      "when": "Sat, 12/19 · + sun (11am-6pm)",
+      "price": "Free / cheap",
       "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/lztykvu/AI-Socratic-Meetup",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Socratic dialogues with top AI engineers, researchers, & founders discussing new models, coding agents, harnesses, AI orchestrators, research papers, & more.Topics:Blog post: TBDParticipation is highly selective, conversations are high-signal & low-noise.Agenda6:30 PM Welcome food, & drinks7:00 PM Socratic Dialogues8:00 PM Presentations9:00 PM Networking at a bar nearbySocratic DialoguesWe begin this session with a quick 5-seconds each intro round to get to know each other.Then we dive into the topics, reading the last article in aisocratic.org/blog experts on the current topic are encouraged to share anything they know on it.PresentationsLet's focus this event on sharing dev environments, AI tools, open source orchestrators.Add yourself here to present: https://docs.google.com/document/d/1pJ93aZQBCevLpCS0VVUPlFfmQ_xDmyYmdw3LK_zbwSA/edit?tab=t.0SponsorsContact fed@aisocratic.org.We're an exclusive community of of top-tier engineers, researchers, & founders working frontier AI. We meet monthly to discuss new models, papers, frameworks, & more.Sign up on aisocratic.org to receive updates on new events & blog posts."
+      "place": "made bush terminal (sunset park)",
+      "source": "The Skint",
+      "link": "https://www.brooklynpop-up.com/market-details/red-hook-artisan-market/r/recj93ENUZnSrlFeA",
+      "map": "https://maps.google.com/?q=made%20bush%20terminal%20(sunset%20park)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (11am-6pm): brooklyn pop-up x made bush terminal holiday market: made bush terminal (sunset park)."
     },
-    "gary_2026_12_16_pitch_roast_live_dune": {
-      "title": "Pitch Roast Live Dune",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "6:30 PM",
-      "sort": 18.5,
-      "when": "Wed, 12/16 · 6:30pm",
-      "price": "Free",
+    "skint_94794_6_fad_fashion_art_design_pop_up_market": {
+      "title": "fad (fashion art design) pop-up market",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sat",
+      "date": "2026-12-19",
+      "time": "11 AM",
+      "sort": 11,
+      "when": "Sat, 12/19 · + sun (11am-6pm)",
+      "price": "Free / cheap",
       "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/y0nzw1o/Pitch-Roast-Live-Dune",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: 4 founders, 3 comedians, 2 VC investors, 1 winner."
+      "place": "st",
+      "source": "The Skint",
+      "link": "https://fadmarket.co/cobble-hill-holiday-market",
+      "map": "https://maps.google.com/?q=st%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (11am-6pm): fad (fashion art design) pop-up market: st. paul’s church (cobble hill)."
     },
-    "gary_2026_12_16_foundersboost_demo_day": {
-      "title": "FoundersBoost Demo Day",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "6:30 PM",
-      "sort": 18.5,
-      "when": "Wed, 12/16 · 6:30pm",
-      "price": "Free",
+    "skint_94794_7_uncle_marty_s_books_pop_up": {
+      "title": "uncle marty’s books pop-up",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sat",
+      "date": "2026-12-19",
+      "time": "11 AM",
+      "sort": 11,
+      "when": "Sat, 12/19 · + sun (sat 11am-8pm, sun 11am-6pm)",
+      "price": "Free / cheap",
       "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/qbwtkwh/FoundersBoost-Demo-Day",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Demos by 20xwork, DUKE Analytics, Sapphi, Second Seat AI, SparkLift, Vester."
+      "place": "315 meserole st, room 309 (east williamsburg)",
+      "source": "The Skint",
+      "link": "https://unclemartysbooks.com/",
+      "map": "https://maps.google.com/?q=315%20meserole%20st%2C%20room%20309%20(east%20williamsburg)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (sat 11am-8pm, sun 11am-6pm): uncle marty’s books pop-up: 315 meserole st, room 309 (east williamsburg)."
     },
-    "gary_2026_12_16_sweater_weather_gtm": {
-      "title": "Sweater Weather GTM",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2026-12-16",
-      "time": "6:30 PM",
-      "sort": 18.5,
-      "when": "Wed, 12/16 · 6:30pm",
-      "price": "Free",
+    "skint_94794_8_the_annual_fly_0_art_carla_holiday_art_market_at_mor": {
+      "title": "the annual fly-0-art + carla holiday art market at morus",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sat",
+      "date": "2026-12-19",
+      "time": "12 PM",
+      "sort": 12,
+      "when": "Sat, 12/19 · + sun (12-6pm)",
+      "price": "Free / cheap",
       "free": true,
-      "place": "Interlude Rooftop Lounge, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/pq1kteu/Sweater-Weather-GTM",
-      "map": "https://maps.google.com/?q=Interlude%20Rooftop%20Lounge%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Invite-only evening for GTM leaders."
+      "place": "museum of reclaimed urban space (alphabet city)",
+      "source": "The Skint",
+      "link": "https://morusnyc.org/2026-annual-holiday-market/",
+      "map": "https://maps.google.com/?q=museum%20of%20reclaimed%20urban%20space%20(alphabet%20city)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (12-6pm): the annual fly-0-art + carla holiday art market at morus: museum of reclaimed urban space (alphabet city)."
+    },
+    "skint_94794_9_lavender_market_winter_solstice_lesbian_marketplace": {
+      "title": "lavender market: winter solstice lesbian marketplace",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sun",
+      "date": "2026-12-20",
+      "time": "12 PM",
+      "sort": 12,
+      "when": "Sun, 12/20 · 12-6pm",
+      "price": "Free / cheap",
+      "free": true,
+      "place": "boyfriend co-op café + bar (bed-stuy/bushwick)",
+      "source": "The Skint",
+      "link": "https://www.instagram.com/lavendermarketnyc/",
+      "map": "https://maps.google.com/?q=boyfriend%20co-op%20caf%C3%A9%20%2B%20bar%20(bed-stuy%2Fbushwick)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 12-6pm: lavender market: winter solstice lesbian marketplace: boyfriend co-op café + bar (bed-stuy/bushwick)."
+    },
+    "skint_94794_10_red_hook_holiday_market": {
+      "title": "red hook holiday market",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sun",
+      "date": "2026-12-20",
+      "time": "12 PM",
+      "sort": 12,
+      "when": "Sun, 12/20 · 12-6pm",
+      "price": "Free / cheap",
+      "free": true,
+      "place": "strong rope brewery (red hook)",
+      "source": "The Skint",
+      "link": "https://www.strongropebrewery.com/events-calendar/red-hook-holiday-market-2026-day-2",
+      "map": "https://maps.google.com/?q=strong%20rope%20brewery%20(red%20hook)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 12-6pm: red hook holiday market: strong rope brewery (red hook)."
+    },
+    "skint_94794_11_brooklyn_nerdy_holiday_market": {
+      "title": "brooklyn nerdy holiday market",
+      "type": "market",
+      "label": "Festival / Market",
+      "day": "Sun",
+      "date": "2026-12-20",
+      "time": "1 PM",
+      "sort": 13,
+      "when": "Sun, 12/20 · 1-8pm",
+      "price": "Free / cheap",
+      "free": true,
+      "place": "the makers’ space (williamsburg)",
+      "source": "The Skint",
+      "link": "https://www.eventbrite.com/e/brooklyn-nerdy-holiday-market-holiday-crafts-ornament-painting-and-more-tickets-2004831207109",
+      "map": "https://maps.google.com/?q=the%20makers%E2%80%99%20space%20(williamsburg)%20NYC",
+      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 1-8pm: brooklyn nerdy holiday market: the makers’ space (williamsburg). optional craft workshops + activities are available for purchase"
     },
     "gary_2026_12_17_claude_on_cacao_salon_for_founders": {
       "title": "Claude On Cacao - Salon For Founders",
@@ -1195,56 +1260,22 @@
       "map": "https://maps.google.com/?q=Manhattan%20Mirage%2C%20265%20W%2037th%20St",
       "summary": "Gary's Guide: With Barry Marshall (Founder, P5), Jennie Morawetz (CEO, SCOREalytics), Becky Case (CTO, Coventry), Virginia Maloney (Council Member)."
     },
-    "luma_2026_12_17_raid_11_talks_on_research_ai_and_design": {
-      "title": "raid 11: talks on research, ai, and design",
+    "gary_2027_01_30_back_to_school_the_high_school_hackathon": {
+      "title": "Back To School - The High School Hackathon",
       "type": "tech",
       "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "11:30 PM",
-      "sort": 23.5,
-      "when": "Thu, 12/17 · 11:30pm",
+      "day": "Sat",
+      "date": "2027-01-30",
+      "time": "9 AM",
+      "sort": 9,
+      "when": "Sat, 01/30 · 9:00am",
       "price": "Free",
       "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/0dl9vahk",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: raid, Zach Krall, Jessica Garson"
-    },
-    "luma_2026_12_18_lace_the_halls_a_holiday_party_w_brex_and_vhs_ventur": {
-      "title": "Lace the Halls: A Holiday Party w/ Brex and VHS Ventures",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-18",
-      "time": "12 AM",
-      "sort": 0,
-      "when": "Thu, 12/18 · 12am",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/lacethehalls",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Brex Startups Events, Ilias Benabdallah, Sumeet Shah, Laurent Span"
-    },
-    "luma_2026_12_18_nyc_startup_community_leads_mixer": {
-      "title": "NYC Startup Community Leads Mixer",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-18",
-      "time": "12 AM",
-      "sort": 0,
-      "when": "Thu, 12/18 · 12am",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/corginyc-5p6u",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Corgi NYC, Maddie, Max Kuivenhoven, Ore Segal, jamie"
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/cl51ase/Back-To-School-The-High-School-Hackathon",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Come build something real with us at Hall Pass, a one-day hackathon for high school builders, hosted by localhost:nyc & TKS (The Knowledge Society). This isn't a school project. You'll pick a problem you deal with yourself, talk to the people who have it, & build a company around it in one day. Problem Statement Teenagers live with problems that most adult founders never notice: at school, with their health & with money. You know them better than anyone. At Hall Pass, you build the fix. The Challenge Tracks School: fix one thing about school Health: teen health & wellbeing Money: teens & their first dollar What to Expect The tracks go out a week early as homework, so you show up knowing your user Short demos from our partners at kickoff, showing the tools you can build with A full day of building, with lunch on us Teams of up to 4, or come solo & we'll match you with a team Engineers & founders on hand as mentors Every team demos to a pair of judges, & the top 5 pitch on stage Schedule Saturday, January 30, 9 AM to 6 PM 9:00 AM: Doors open, breakfast & team matching 10:00 AM: Kickoff & partner demos 10:30 AM: Hacking starts (lunch at 12:30) 4:00 PM: Submissions close, judging begins 5:30 PM: Top 5 teams pitch, then winners are announced Prizes Cash Prizes Judges TBD Who Should Attend High school students Sponsors TBD Hosts localhost:nyc: Making NYC the biggest startup ecosystem in the world. TKS (The Knowledge Society): A global innovation program for ambitious teens, ages 13 to 17."
     },
     "luma_2026_12_18_arc_robot_fight_night": {
       "title": "ARC Robot Fight Night",
@@ -1262,23 +1293,6 @@
       "link": "https://luma.com/ARCRobotFightNightNYC",
       "map": "https://maps.google.com/?q=KOID%20Hub%20NYC",
       "summary": "Luma NYC: ARC, ARC"
-    },
-    "nyu_tandon_2026_12_17_civil_engineering_capstone_final_presentations_day_2": {
-      "title": "Civil Engineering Capstone Final Presentations (Day 2)",
-      "type": "tech",
-      "label": "Special",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Thu, 12/17 · 11:00 AM",
-      "price": "Free / varies",
-      "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/17/civil-engineering-capstone-final-presentations",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Special"
     },
     "nyu_tandon_2026_12_18_ph_d_dissertation_defense_revisiting_hazard_exposure": {
       "title": "Ph.D. Dissertation Defense: Revisiting Hazard, Exposure, and Vulnerability in Flood Risk Analysis",
@@ -1342,14 +1356,22 @@
       "juggling",
       "ted_rosenthal"
     ],
-    "cluster_2026_12_16_6_pm": [
-      "gary_2026_12_16_startup_pitch_mixer",
-      "gary_2026_12_16_ai_socratic_meetup"
+    "cluster_2026_12_18_5_pm": [
+      "skint_94794_0_center_for_book_arts_annual_winter_market",
+      "gary_2026_12_18_holiday_tech_happy_hour"
     ],
-    "cluster_2026_12_16_6_30_pm": [
-      "gary_2026_12_16_pitch_roast_live_dune",
-      "gary_2026_12_16_foundersboost_demo_day",
-      "gary_2026_12_16_sweater_weather_gtm"
+    "cluster_2026_12_19_1_pm": [
+      "skint_94794_1_thrift2death_jersey_city_thrift_market",
+      "skint_94794_2_holiday_trans_art_bazaar"
+    ],
+    "cluster_2026_12_19_11_am": [
+      "skint_94794_5_brooklyn_pop_up_x_made_bush_terminal_holiday_market",
+      "skint_94794_6_fad_fashion_art_design_pop_up_market",
+      "skint_94794_7_uncle_marty_s_books_pop_up"
+    ],
+    "cluster_2026_12_20_12_pm": [
+      "skint_94794_9_lavender_market_winter_solstice_lesbian_marketplace",
+      "skint_94794_10_red_hook_holiday_market"
     ],
     "cluster_2026_12_17_5_30_pm": [
       "gary_2026_12_17_numeraxial_ai_investment_platform_launch",
@@ -1378,10 +1400,6 @@
     "cluster_2027_01_28_6_pm": [
       "gary_2027_01_28_the_builder_series_founder_investor_operator_nights",
       "gary_2027_01_28_how_does_leadership_need_to_change_in_era_of_ai"
-    ],
-    "cluster_2026_12_18_12_am": [
-      "luma_2026_12_18_lace_the_halls_a_holiday_party_w_brex_and_vhs_ventur",
-      "luma_2026_12_18_nyc_startup_community_leads_mixer"
     ]
   }
 }
