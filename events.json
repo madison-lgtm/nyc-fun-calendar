@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 18, 2026, 5:59 PM EST",
+    "checked": "Dec 19, 2026, 10:38 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-18",
-        "key": "Fri",
-        "label": "Fri",
-        "date": "Dec 18"
-      },
       {
         "iso": "2026-12-19",
         "key": "Sat",
@@ -45,15 +39,15 @@
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
+      },
+      {
+        "iso": "2026-12-25",
+        "key": "Fri",
+        "label": "Fri",
+        "date": "Dec 25"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-18",
-        "key": "Fri",
-        "label": "Fri",
-        "date": "Dec 18"
-      },
       {
         "iso": "2026-12-19",
         "key": "Sat",
@@ -233,10 +227,17 @@
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 17"
+      },
+      {
+        "iso": "2027-01-18",
+        "key": "Mon",
+        "label": "Mon",
+        "date": "Jan 18"
       }
     ],
-    "todayKey": "Fri",
+    "todayKey": "Sat",
     "times": [
+      "12 AM",
       "8:30 AM",
       "9 AM",
       "10 AM",
@@ -252,7 +253,7 @@
       "6 PM",
       "6:30 PM",
       "7 PM",
-      "7:30 PM",
+      "10:30 PM",
       "11 PM"
     ]
   },
@@ -647,142 +648,6 @@
       "link": "https://www.eventbrite.com/e/brooklyn-nerdy-holiday-market-holiday-crafts-ornament-painting-and-more-tickets-2004831207109",
       "map": "https://maps.google.com/?q=the%20makers%E2%80%99%20space%20(williamsburg)%20NYC",
       "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 1-8pm: brooklyn nerdy holiday market: the makers’ space (williamsburg). optional craft workshops + activities are available for purchase"
-    },
-    "gary_2026_12_17_claude_on_cacao_salon_for_founders": {
-      "title": "Claude On Cacao - Salon For Founders",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "10 AM",
-      "sort": 10,
-      "when": "Thu, 12/17 · 10:00am",
-      "price": "$45",
-      "free": false,
-      "place": "Fabrik Tribeca, 12-16 Vestry St, 4th Fl",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/br4qudr/Claude-On-Cacao-Salon-For-Founders",
-      "map": "https://maps.google.com/?q=Fabrik%20Tribeca%2C%2012-16%20Vestry%20St%2C%204th%20Fl",
-      "summary": "Gary's Guide: With Sasha Sakhar (Founder, SUGARHAUS), Geoff Scott (Founder, KindnessFlywheel), Diamando Stratakos (AI creative dir.)."
-    },
-    "gary_2026_12_17_numeraxial_ai_investment_platform_launch": {
-      "title": "Numeraxial AI Investment Platform Launch",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "5:30 PM",
-      "sort": 17.5,
-      "when": "Thu, 12/17 · 5:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/za6ykav/Numeraxial-AI-Investment-Platform-Launch",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Joshua Cheng (Quantitative Analyst, Numeraxial)."
-    },
-    "gary_2026_12_17_the_startup_pitch_demo_showcase": {
-      "title": "The Startup Pitch - Demo Showcase",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "5:30 PM",
-      "sort": 17.5,
-      "when": "Thu, 12/17 · 5:30pm",
-      "price": "$5",
-      "free": false,
-      "place": "Civic Hall, 124 E 14th St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/vocaf7g/The-Startup-Pitch-Demo-Showcase",
-      "map": "https://maps.google.com/?q=Civic%20Hall%2C%20124%20E%2014th%20St",
-      "summary": "Gary's Guide: With Startup Grind."
-    },
-    "gary_2026_12_17_international_top_talent_mixer": {
-      "title": "International Top Talent Mixer",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Thu, 12/17 · 6:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "La Caverna, 122 Rivington St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/qgsq9dv/International-Top-Talent-Mixer",
-      "map": "https://maps.google.com/?q=La%20Caverna%2C%20122%20Rivington%20St",
-      "summary": "Gary's Guide: With NY Business Fellowship & Nova."
-    },
-    "gary_2026_12_17_data_salon_agents_stakeholders": {
-      "title": "Data Salon - Agents & Stakeholders",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "6:30 PM",
-      "sort": 18.5,
-      "when": "Thu, 12/17 · 6:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/jqm8t7n/Data-Salon-Agents-Stakeholders",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: An event series for fostering thought leadership across data disciplines & those who work closely with data practitioners, hosted by Newtown Analytics at Fractal Tech.MC'd by Akpanoluo Etteh, Sr. Director of Data Engineering at Arcspan (fmr: Anthropic, Bandcamp) & founder of The Soundshop music salon series, & co-hosted by Michael Bartoli, Founder of Newtown Analytics (fmr: ob Fitness)Our featured presenter is Danielle Leong, who will lead us in discussing the new possibilities for collaboration between AI agents & stakeholders, facilitated by stakeholder access to LLMs"
-    },
-    "gary_2026_12_17_lace_the_halls_holiday_party": {
-      "title": "Lace The Halls Holiday Party",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Thu, 12/17 · 7:00pm",
-      "price": "Varies",
-      "free": false,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/pccdpoy/Lace-The-Halls-Holiday-Party",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Brex & VHS Ventures."
-    },
-    "gary_2026_12_17_ny_hardware_meetup_holiday_party": {
-      "title": "NY Hardware Meetup Holiday Party",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Thu, 12/17 · 7:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/on8mkq5/NY-Hardware-Meetup-Holiday-Party",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Food, drinks, live jazz band, hardware demos, holiday market & more w/ founders, enggrs, designers & hardware enthusiasts."
-    },
-    "gary_2026_12_17_avengers_doomsday_private_screening_for_founders": {
-      "title": "Avengers Doomsday Private Screening For Founders",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2026-12-17",
-      "time": "7:30 PM",
-      "sort": 19.5,
-      "when": "Thu, 12/17 · 7:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/g3yt24q/Avengers-Doomsday-Private-Screening-For-Founders",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Niural Screening Club."
     },
     "gary_2026_12_18_founder_coffee_meet": {
       "title": "Founder Coffee Meet",
@@ -1277,39 +1142,56 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Come build something real with us at Hall Pass, a one-day hackathon for high school builders, hosted by localhost:nyc & TKS (The Knowledge Society). This isn't a school project. You'll pick a problem you deal with yourself, talk to the people who have it, & build a company around it in one day. Problem Statement Teenagers live with problems that most adult founders never notice: at school, with their health & with money. You know them better than anyone. At Hall Pass, you build the fix. The Challenge Tracks School: fix one thing about school Health: teen health & wellbeing Money: teens & their first dollar What to Expect The tracks go out a week early as homework, so you show up knowing your user Short demos from our partners at kickoff, showing the tools you can build with A full day of building, with lunch on us Teams of up to 4, or come solo & we'll match you with a team Engineers & founders on hand as mentors Every team demos to a pair of judges, & the top 5 pitch on stage Schedule Saturday, January 30, 9 AM to 6 PM 9:00 AM: Doors open, breakfast & team matching 10:00 AM: Kickoff & partner demos 10:30 AM: Hacking starts (lunch at 12:30) 4:00 PM: Submissions close, judging begins 5:30 PM: Top 5 teams pitch, then winners are announced Prizes Cash Prizes Judges TBD Who Should Attend High school students Sponsors TBD Hosts localhost:nyc: Making NYC the biggest startup ecosystem in the world. TKS (The Knowledge Society): A global innovation program for ambitious teens, ages 13 to 17."
     },
-    "luma_2026_12_18_arc_robot_fight_night": {
-      "title": "ARC Robot Fight Night",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Fri",
-      "date": "2026-12-18",
+    "luma_2027_01_11_brits_in_tech_startups_happy_hour": {
+      "title": "Brits in Tech & Startups - Happy Hour",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Mon",
+      "date": "2027-01-11",
       "time": "11 PM",
       "sort": 23,
-      "when": "Fri, 12/18 · 11pm",
+      "when": "Mon, 01/11 · 11pm",
       "price": "Free",
       "free": true,
-      "place": "KOID Hub",
+      "place": "New York, NY",
       "source": "Luma NYC",
-      "link": "https://luma.com/ARCRobotFightNightNYC",
-      "map": "https://maps.google.com/?q=KOID%20Hub%20NYC",
-      "summary": "Luma NYC: ARC, ARC"
+      "link": "https://luma.com/74djfp8p",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Brits in Tech, Tori Hanson"
     },
-    "nyu_tandon_2026_12_18_ph_d_dissertation_defense_revisiting_hazard_exposure": {
-      "title": "Ph.D. Dissertation Defense: Revisiting Hazard, Exposure, and Vulnerability in Flood Risk Analysis",
+    "luma_2027_01_12_b2b_ai_mixer": {
+      "title": "B2B AI Mixer",
       "type": "tech",
-      "label": "Lecture / Panel",
-      "day": "Fri",
-      "date": "2026-12-18",
-      "time": "10 AM",
-      "sort": 10,
-      "when": "Fri, 12/18 · 10:00 AM",
-      "price": "Free / varies",
+      "label": "Tech / AI",
+      "day": "Mon",
+      "date": "2027-01-12",
+      "time": "12 AM",
+      "sort": 0,
+      "when": "Mon, 01/12 · 12am",
+      "price": "Free",
       "free": true,
-      "place": "NYU Tandon / Online",
-      "source": "NYU Tandon",
-      "link": "https://engineering.nyu.edu/events/2026/12/18/phd-dissertation-defense-revisiting-hazard-exposure-and-vulnerability-flood-risk",
-      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
-      "summary": "NYU Tandon: Lecture / Panel"
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/tmnqykb5",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: NYC B2B: Startup Events, NYC B2B"
+    },
+    "luma_2027_01_13_founders_investors_soiree_nyc_supermoon_multiplier": {
+      "title": "Founders & Investors Soiree | NYC | Supermoon & Multiplier",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2027-01-13",
+      "time": "10:30 PM",
+      "sort": 22.5,
+      "when": "Wed, 01/13 · 10:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/f7jls2s2",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Supermoon Events, Supermoon, Elena Obukhova, Chris Michael"
     },
     "nyu_tandon_2027_01_05_instructional_tech_consultation_appointments": {
       "title": "Instructional Tech Consultation Appointments",
@@ -1413,6 +1295,23 @@
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Workshop / Training"
     },
+    "nyu_tandon_2027_01_14_instructional_tech_consultation_appointments": {
+      "title": "Instructional Tech Consultation Appointments",
+      "type": "tech",
+      "label": "Workshop / Training",
+      "day": "Thu",
+      "date": "2027-01-14",
+      "time": "12 PM",
+      "sort": 12,
+      "when": "Thu, 01/14 · 12:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2027/01/14/instructional-tech-consultation-appointments",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Workshop / Training"
+    },
     "jc_culture_45721_2026_12_19_the_gift_that_remains_a_free_gospel_christmas_musica": {
       "title": "The Gift That Remains: A Free Gospel Christmas Musical",
       "type": "entertainment",
@@ -1457,14 +1356,6 @@
     "cluster_2026_12_20_12_pm": [
       "skint_94794_9_lavender_market_winter_solstice_lesbian_marketplace",
       "skint_94794_10_red_hook_holiday_market"
-    ],
-    "cluster_2026_12_17_5_30_pm": [
-      "gary_2026_12_17_numeraxial_ai_investment_platform_launch",
-      "gary_2026_12_17_the_startup_pitch_demo_showcase"
-    ],
-    "cluster_2026_12_17_7_pm": [
-      "gary_2026_12_17_lace_the_halls_holiday_party",
-      "gary_2026_12_17_ny_hardware_meetup_holiday_party"
     ],
     "cluster_2026_12_18_9_am": [
       "gary_2026_12_18_founder_coffee_meet",
