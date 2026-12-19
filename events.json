@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked": "Dec 19, 2026, 10:38 AM EST",
+    "checked": "Dec 19, 2026, 5:28 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
@@ -237,7 +237,6 @@
     ],
     "todayKey": "Sat",
     "times": [
-      "12 AM",
       "8:30 AM",
       "9 AM",
       "10 AM",
@@ -253,8 +252,7 @@
       "6 PM",
       "6:30 PM",
       "7 PM",
-      "10:30 PM",
-      "11 PM"
+      "8 PM"
     ]
   },
   "events": {
@@ -1142,56 +1140,22 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Come build something real with us at Hall Pass, a one-day hackathon for high school builders, hosted by localhost:nyc & TKS (The Knowledge Society). This isn't a school project. You'll pick a problem you deal with yourself, talk to the people who have it, & build a company around it in one day. Problem Statement Teenagers live with problems that most adult founders never notice: at school, with their health & with money. You know them better than anyone. At Hall Pass, you build the fix. The Challenge Tracks School: fix one thing about school Health: teen health & wellbeing Money: teens & their first dollar What to Expect The tracks go out a week early as homework, so you show up knowing your user Short demos from our partners at kickoff, showing the tools you can build with A full day of building, with lunch on us Teams of up to 4, or come solo & we'll match you with a team Engineers & founders on hand as mentors Every team demos to a pair of judges, & the top 5 pitch on stage Schedule Saturday, January 30, 9 AM to 6 PM 9:00 AM: Doors open, breakfast & team matching 10:00 AM: Kickoff & partner demos 10:30 AM: Hacking starts (lunch at 12:30) 4:00 PM: Submissions close, judging begins 5:30 PM: Top 5 teams pitch, then winners are announced Prizes Cash Prizes Judges TBD Who Should Attend High school students Sponsors TBD Hosts localhost:nyc: Making NYC the biggest startup ecosystem in the world. TKS (The Knowledge Society): A global innovation program for ambitious teens, ages 13 to 17."
     },
-    "luma_2027_01_11_brits_in_tech_startups_happy_hour": {
-      "title": "Brits in Tech & Startups - Happy Hour",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2027-01-11",
-      "time": "11 PM",
-      "sort": 23,
-      "when": "Mon, 01/11 · 11pm",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/74djfp8p",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Brits in Tech, Tori Hanson"
-    },
-    "luma_2027_01_12_b2b_ai_mixer": {
-      "title": "B2B AI Mixer",
+    "luma_2026_12_27_informationbanker_fintech_ai_networking_walk": {
+      "title": "Informationbanker Fintech & AI networking walk",
       "type": "tech",
       "label": "Tech / AI",
-      "day": "Mon",
-      "date": "2027-01-12",
-      "time": "12 AM",
-      "sort": 0,
-      "when": "Mon, 01/12 · 12am",
+      "day": "Sun",
+      "date": "2026-12-27",
+      "time": "8 PM",
+      "sort": 20,
+      "when": "Sun, 12/27 · 8pm",
       "price": "Free",
       "free": true,
-      "place": "New York, NY",
+      "place": "15 Broad St",
       "source": "Luma NYC",
-      "link": "https://luma.com/tmnqykb5",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: NYC B2B: Startup Events, NYC B2B"
-    },
-    "luma_2027_01_13_founders_investors_soiree_nyc_supermoon_multiplier": {
-      "title": "Founders & Investors Soiree | NYC | Supermoon & Multiplier",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2027-01-13",
-      "time": "10:30 PM",
-      "sort": 22.5,
-      "when": "Wed, 01/13 · 10:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/f7jls2s2",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Supermoon Events, Supermoon, Elena Obukhova, Chris Michael"
+      "link": "https://luma.com/attqk9dy",
+      "map": "https://maps.google.com/?q=15%20Broad%20St%20NYC",
+      "summary": "Luma NYC: Informationbanker FinTech & AI Networking Walks, Rutger van Faassen, Benji Schwartz"
     },
     "nyu_tandon_2027_01_05_instructional_tech_consultation_appointments": {
       "title": "Instructional Tech Consultation Appointments",
