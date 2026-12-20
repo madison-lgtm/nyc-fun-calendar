@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked": "Dec 20, 2026, 10:54 AM EST",
+    "checked": "Dec 20, 2026, 5:41 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
@@ -237,6 +237,7 @@
     ],
     "todayKey": "Sun",
     "times": [
+      "12 AM",
       "7 AM",
       "8:30 AM",
       "9 AM",
@@ -1124,6 +1125,23 @@
       "link": "https://luma.com/74djfp8p",
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: Brits in Tech, Tori Hanson"
+    },
+    "luma_2027_01_12_b2b_ai_mixer": {
+      "title": "B2B AI Mixer",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Mon",
+      "date": "2027-01-12",
+      "time": "12 AM",
+      "sort": 0,
+      "when": "Mon, 01/12 · 12am",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/tmnqykb5",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: NYC B2B: Startup Events, NYC B2B"
     },
     "nyu_tandon_2027_01_05_instructional_tech_consultation_appointments": {
       "title": "Instructional Tech Consultation Appointments",
