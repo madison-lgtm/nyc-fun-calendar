@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 20, 2026, 5:41 PM EST",
+    "checked": "Dec 21, 2026, 3:00 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-20",
-        "key": "Sun",
-        "label": "Sun",
-        "date": "Dec 20"
-      },
       {
         "iso": "2026-12-21",
         "key": "Mon",
@@ -45,15 +39,15 @@
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
+      },
+      {
+        "iso": "2026-12-27",
+        "key": "Sun",
+        "label": "Sun",
+        "date": "Dec 27"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-20",
-        "key": "Sun",
-        "label": "Sun",
-        "date": "Dec 20"
-      },
       {
         "iso": "2026-12-21",
         "key": "Mon",
@@ -233,12 +227,19 @@
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 19"
+      },
+      {
+        "iso": "2027-01-20",
+        "key": "Wed",
+        "label": "Wed",
+        "date": "Jan 20"
       }
     ],
-    "todayKey": "Sun",
+    "todayKey": "Mon",
     "times": [
       "12 AM",
       "7 AM",
+      "8 AM",
       "8:30 AM",
       "9 AM",
       "10 AM",
@@ -446,143 +447,7 @@
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
     },
-    "skint_94794_0_thrift2death_jersey_city_thrift_market": {
-      "title": "thrift2death jersey city thrift market",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sat",
-      "date": "2026-12-19",
-      "time": "1 PM",
-      "sort": 13,
-      "when": "Sat, 12/19 · 1-5pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "olly olly market (chelsea)",
-      "source": "The Skint",
-      "link": "https://www.instagram.com/p/DgqP8Pwkw5Q/?img_index=1",
-      "map": "https://maps.google.com/?q=olly%20olly%20market%20(chelsea)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat 1-5pm: thrift2death jersey city thrift market: olly olly market (chelsea)."
-    },
-    "skint_94794_1_holiday_trans_art_bazaar": {
-      "title": "holiday trans art bazaar",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sat",
-      "date": "2026-12-19",
-      "time": "1 PM",
-      "sort": 13,
-      "when": "Sat, 12/19 · 1-7pm",
-      "price": "$5 suggested",
-      "free": false,
-      "place": "brooklyn community pride center (crown heights)",
-      "source": "The Skint",
-      "link": "https://www.lgbtbrooklyn.org/event-details/trans-art-bazaar-3",
-      "map": "https://maps.google.com/?q=brooklyn%20community%20pride%20center%20(crown%20heights)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat 1-7pm: holiday trans art bazaar: brooklyn community pride center (crown heights). $5 suggested donation."
-    },
-    "skint_94794_2_harlem_night_market_at_marqueta": {
-      "title": "harlem night market at marqueta",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sat",
-      "date": "2026-12-19",
-      "time": "3 PM",
-      "sort": 15,
-      "when": "Sat, 12/19 · 3-7pm (season ends today)",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "la marqueta’s lot 2 (112th st + park ave), la marqueta (115th st + park ave), and urban garden center (111th st + park ave)",
-      "source": "The Skint",
-      "link": "https://www.eventbrite.com/e/harlem-night-market-at-la-marqueta-2026-tickets-2005204944969",
-      "map": "https://maps.google.com/?q=la%20marqueta%E2%80%99s%20lot%202%20(112th%20st%20%2B%20park%20ave)%2C%20la%20marqueta%20(115th%20st%20%2B%20park%20ave)%2C%20and%20urban%20garden%20center%20(111th%20st%20%2B%20park%20ave)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat 3-7pm (season ends today): harlem night market at marqueta: la marqueta’s lot 2 (112th st + park ave), la marqueta (115th st + park ave), and urban garden center (111th st + park ave)."
-    },
-    "skint_94794_3_grand_bazaar_nyc_s_holiday_markets": {
-      "title": "grand bazaar nyc’s holiday markets",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sat",
-      "date": "2026-12-19",
-      "time": "10 AM",
-      "sort": 10,
-      "when": "Sat, 12/19 · + sun (10am-5pm)",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "100 w 77th st at columbus ave (indoors + outdoors)",
-      "source": "The Skint",
-      "link": "https://www.instagram.com/p/DgQ6B00DoVT/?img_index=1",
-      "map": "https://maps.google.com/?q=100%20w%2077th%20st%20at%20columbus%20ave%20(indoors%20%2B%20outdoors)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (10am-5pm): grand bazaar nyc’s holiday markets: 100 w 77th st at columbus ave (indoors + outdoors)."
-    },
-    "skint_94794_4_brooklyn_pop_up_x_made_bush_terminal_holiday_market": {
-      "title": "brooklyn pop-up x made bush terminal holiday market",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sat",
-      "date": "2026-12-19",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Sat, 12/19 · + sun (11am-6pm)",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "made bush terminal (sunset park)",
-      "source": "The Skint",
-      "link": "https://www.brooklynpop-up.com/market-details/red-hook-artisan-market/r/recj93ENUZnSrlFeA",
-      "map": "https://maps.google.com/?q=made%20bush%20terminal%20(sunset%20park)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (11am-6pm): brooklyn pop-up x made bush terminal holiday market: made bush terminal (sunset park)."
-    },
-    "skint_94794_5_fad_fashion_art_design_pop_up_market": {
-      "title": "fad (fashion art design) pop-up market",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sat",
-      "date": "2026-12-19",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Sat, 12/19 · + sun (11am-6pm)",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "st",
-      "source": "The Skint",
-      "link": "https://fadmarket.co/cobble-hill-holiday-market",
-      "map": "https://maps.google.com/?q=st%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (11am-6pm): fad (fashion art design) pop-up market: st. paul’s church (cobble hill)."
-    },
-    "skint_94794_6_uncle_marty_s_books_pop_up": {
-      "title": "uncle marty’s books pop-up",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sat",
-      "date": "2026-12-19",
-      "time": "11 AM",
-      "sort": 11,
-      "when": "Sat, 12/19 · + sun (sat 11am-8pm, sun 11am-6pm)",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "315 meserole st, room 309 (east williamsburg)",
-      "source": "The Skint",
-      "link": "https://unclemartysbooks.com/",
-      "map": "https://maps.google.com/?q=315%20meserole%20st%2C%20room%20309%20(east%20williamsburg)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (sat 11am-8pm, sun 11am-6pm): uncle marty’s books pop-up: 315 meserole st, room 309 (east williamsburg)."
-    },
-    "skint_94794_7_the_annual_fly_0_art_carla_holiday_art_market_at_mor": {
-      "title": "the annual fly-0-art + carla holiday art market at morus",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sat",
-      "date": "2026-12-19",
-      "time": "12 PM",
-      "sort": 12,
-      "when": "Sat, 12/19 · + sun (12-6pm)",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "museum of reclaimed urban space (alphabet city)",
-      "source": "The Skint",
-      "link": "https://morusnyc.org/2026-annual-holiday-market/",
-      "map": "https://maps.google.com/?q=museum%20of%20reclaimed%20urban%20space%20(alphabet%20city)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sat + sun (12-6pm): the annual fly-0-art + carla holiday art market at morus: museum of reclaimed urban space (alphabet city)."
-    },
-    "skint_94794_8_lavender_market_winter_solstice_lesbian_marketplace": {
+    "skint_94794_0_lavender_market_winter_solstice_lesbian_marketplace": {
       "title": "lavender market: winter solstice lesbian marketplace",
       "type": "market",
       "label": "Festival / Market",
@@ -599,7 +464,7 @@
       "map": "https://maps.google.com/?q=boyfriend%20co-op%20caf%C3%A9%20%2B%20bar%20(bed-stuy%2Fbushwick)%20NYC",
       "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 12-6pm: lavender market: winter solstice lesbian marketplace: boyfriend co-op café + bar (bed-stuy/bushwick)."
     },
-    "skint_94794_9_red_hook_holiday_market": {
+    "skint_94794_1_red_hook_holiday_market": {
       "title": "red hook holiday market",
       "type": "market",
       "label": "Festival / Market",
@@ -616,7 +481,7 @@
       "map": "https://maps.google.com/?q=strong%20rope%20brewery%20(red%20hook)%20NYC",
       "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 12-6pm: red hook holiday market: strong rope brewery (red hook)."
     },
-    "skint_94794_10_brooklyn_nerdy_holiday_market": {
+    "skint_94794_2_brooklyn_nerdy_holiday_market": {
       "title": "brooklyn nerdy holiday market",
       "type": "market",
       "label": "Festival / Market",
@@ -632,6 +497,74 @@
       "link": "https://www.eventbrite.com/e/brooklyn-nerdy-holiday-market-holiday-crafts-ornament-painting-and-more-tickets-2004831207109",
       "map": "https://maps.google.com/?q=the%20makers%E2%80%99%20space%20(williamsburg)%20NYC",
       "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 1-8pm: brooklyn nerdy holiday market: the makers’ space (williamsburg). optional craft workshops + activities are available for purchase"
+    },
+    "gary_2026_12_22_founders_holiday_mixer": {
+      "title": "Founders Holiday Mixer",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2026-12-22",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Tue, 12/22 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/o71jlb9/Founders-Holiday-Mixer",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With AI Collective."
+    },
+    "gary_2026_12_22_ai_native_founders_holiday_party": {
+      "title": "AI Native Founders Holiday Party",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2026-12-22",
+      "time": "7 PM",
+      "sort": 19,
+      "when": "Tue, 12/22 · 7:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "The Winslow, 243 E 14th St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/nw0clf8/AI-Native-Founders-Holiday-Party",
+      "map": "https://maps.google.com/?q=The%20Winslow%2C%20243%20E%2014th%20St",
+      "summary": "Gary's Guide: No corporate holiday party? Were throwing our own. Its freezing in New York, & a lot of founders are working day & night without a company holiday party to look forward to. So were putting together a communal one.Come hang out with fellow AI-native founders, grab a drink, & celebrate making it through the year. Your unofficial company partyno HR, no speeches.Join us at The Winslow, right by the Third Avenue L stop."
+    },
+    "gary_2026_12_23_chrismas_ai_demo_night": {
+      "title": "Chrismas AI Demo Night",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2026-12-23",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Wed, 12/23 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Corgi Cafe, 121 E 27th St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/sq25cjb/Chrismas-AI-Demo-Night",
+      "map": "https://maps.google.com/?q=Corgi%20Cafe%2C%20121%20E%2027th%20St",
+      "summary": "Gary's Guide: With Wave AI."
+    },
+    "gary_2026_12_29_founder_funder_or_just_finder": {
+      "title": "Founder, Funder, Or Just Finder",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2026-12-29",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Tue, 12/29 · 5:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Union Pool, 484 Union Ave",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/54rath4/Founder-Funder-Or-Just-Finder",
+      "map": "https://maps.google.com/?q=Union%20Pool%2C%20484%20Union%20Ave",
+      "summary": "Gary's Guide: One more room before 2027.Come with the one thing you want done in January: a hire, a raise, a first customer. Say it out loud to the people you meet. That's what this room is for.Founder, Funder, Or Just Finder is a casual mixer for NYC founders, investors & operators. This is the sixth room this year, & the last five drew 120 to 290 RSVPs each. No panels, no pitches, no lanyards.Tuesday, Dec 29, 5 to 8 PM at Union Pool in Williamsburg. Free, approval required."
     },
     "gary_2027_01_06_co_working_for_social_entrepreneurs": {
       "title": "Co-Working For Social Entrepreneurs",
@@ -700,6 +633,40 @@
       "link": "https://www.garysguide.com/events/ckam3np/The-Builder-Series",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With founders, operators, investors & others."
+    },
+    "gary_2027_01_07_product_management_in_the_age_of_ai": {
+      "title": "Product Management in the Age of AI",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2027-01-07",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Thu, 01/07 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/mwf34eu/Product-Management-in-the-Age-of-AI",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Doors open at 6 p.m.; programming starts at 6:30 p.m. Join Aboard for a conversation with Camille Fournier, Matt LeMay, & Hilary Mason about how AI is changing the work of making products. We'll talk about what happens when it's easier to generate a product spec than to decide what should go in it, why so many (too many!) AI products start with a chat box, & how engineering leaders decide where to use AI across an organization. Aboard CEO Rich Ziade will moderate the discussion, followed by an audience Q&A. Afterward, stay for food, drinks, & conversation with the speakers & fellow attendees. About the speakers: Camille Fournier is VP of Engineering at CoreWeave. She was previously CTO of Rent the Runway & led platform engineering at Two Sigma. She wrote The Manager's Path, co-wrote Platform Engineering with Ian Nowland, & edited 97 Things Every Engineering Manager Should Know. Matt LeMay is a product leader, consultant, & author of Impact-first Product Teams, Product Management in Practice, & Agile for Everybody. He helps product teams connect their day-to-day decisions to customer needs & business goals. He previously led consumer product at Bitly, worked as a senior product manager at Songza, & advised companies including Spotify. Hilary Mason is the co-founder & CEO of Hidden Door, a game technology studio that created a narrative world model for interactive storytelling experiences. She founded the applied machine learning research company Fast Forward Labs in 2014 & went on to lead Cloudera's machine learning & AI business after it acquired the company in 2017. She was previously chief scientist at Bitly & co-founded hackNY, which connects student engineers with New York City startups."
+    },
+    "gary_2027_01_08_the_ai_briefing_measuring_enterprise_ai_roi": {
+      "title": "The AI Briefing - Measuring Enterprise AI ROI",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Fri",
+      "date": "2027-01-08",
+      "time": "10 AM",
+      "sort": 10,
+      "when": "Fri, 01/08 · 10:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/g89flcz/The-AI-Briefing-Measuring-Enterprise-AI-ROI",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Startup Grind."
     },
     "gary_2027_01_10_nrf_2027": {
       "title": "NRF 2027",
@@ -784,7 +751,7 @@
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/j11ob66/Entrepreneurs-Roundtable",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Join us for another exciting evening of startup pitches, investor insights, & community networking at Entrepreneurs RoundtableNYCs premier & longest-running monthly event series bringing together founders, investors, & ecosystem leaders.This months featured investor speaker is:TBA Five founders will pitch their startups live & receive direct feedback from the speaker. This is a rare opportunity to sharpen your pitch, gain actionable advice, & connect with the New York venture ecosystem. Apply to pitch here: Pitch Application Form Event ProgramWelcome & IntroductionInvestor Introduction + Q&AStartup Pitches (5 founders) + live feedbackNetworking & Community Connections Why Attend?Learn from top investors: Hear insights from the speaker & discover what VCs look for in early-stage founders.Get real feedback: Watch five founders pitch & learn from the feedback given.Expand your network: Connect with fellow entrepreneurs, mentors, & investors in NYCs thriving startup community.Be part of history: Entrepreneurs Roundtable has been running every month since 2007, helping thousands of founders launch, grow, & fund their businesses. Event DetailsHosted by: Lou Abrams, SVB Please bring a government-issued ID to enter the building. About ERAEntrepreneurs Roundtable Accelerator (ERA) is NYCs leading early-stage VC fund & tech accelerator. Since 2011, ERA has invested in 400+ startups across 30 cohorts, providing $150K investment, mentorship from 1,000+ industry experts, & access to NYCs strongest founder network.Applications now open for Summer 2026 cohort!Initial investment: $150,000 (post-money SAFE, 6%)Program start: June 12, 2026Apply here ERA portfolio companies have raised $2B+ in capital, reached $10B+ in market cap, & include four unicorns (TripleLift, Katapult, Thirty Madison, Glia). Stay ConnectedWebsite: eranyc.comTwitter: @eranyc | @eranycglobal Whether youre an aspiring founder, a seasoned entrepreneur, or simply curious about the NYC startup scene, Entrepreneurs Roundtable is the place to be. Dont miss your chance to learn, connect, & grow with New Yorks most vibrant startup community. About Silicon Valley Bank (SVB):Silicon Valley Bank, a division of First Citizens Bank, is the bank of some of the worlds most innovative companies & investors. SVB provides commercial banking to companies in the technology, life science & healthcare, private equity & venture capital industries, with a dedicated climate tech & sustainability practice since 2008. SVB operates in centers of innovation throughout the United States, serving the unique needs of its dynamic clients with deep sector expertise, insights & connections. SVBs parent company, First Citizens BancShares (NASDAQ: FCNCA ), is a top 20 U.S. financial institution with more than $200 billion in assets. First Citizens Bank, Member FDIC. Learn more at svb.comSVB Events Registration Terms & ConditionsBy registering for this event, you agree to receive communications from SVB about this event. You also agree to receive communications about products, services & insights provided by SVB & our partners & affiliates based on your subscription preferences. Furthermore, you agree that you have read SVBs Privacy Policy, & agree to these Terms & Conditions."
+      "summary": "Gary's Guide: With Jeffrey Silverman (Laconia Ventures)."
     },
     "gary_2027_01_12_building_100m_company_leveraging_relationships_as_gr": {
       "title": "Building $100M+ Company - Leveraging Relationships As Growth Capital",
@@ -837,6 +804,23 @@
       "map": "https://maps.google.com/?q=The%20Ned%20NoMad%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Supermoon."
     },
+    "gary_2027_01_13_vc_late_night_no_slop_some_ai": {
+      "title": "VC Late Night: No Slop. Some AI.",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2027-01-13",
+      "time": "5:30 PM",
+      "sort": 17.5,
+      "when": "Wed, 01/13 · 5:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/v9dw9de/VC-Late-Night-No-Slop-Some-AI",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: A live comedy show about venture capital, for the people who fund it, build it & quietly suffer through it. VC Late Night is back for 2027. Matt Hooper & Cheryl Campos are behind the desk for a live night of comedy about venture capital. Expect three sketches, two interviews & more honesty about the industry than you'll find in a pitch deck. On the bill The desk: Matt & Cheryl on the month in venture - as it happened & as everyone pretended it happened. Three sketches: written & shot for the room, debuting live. Special Guests TBD December's show had 400+ registrants & a room full of investors laughing at themselves. As Cindy Gallop put it, nobody \"laughed as much as we all did, at VCs, with VCs & about VCs.\" Casa Komos, New York City Wednesday, January 13th. Doors 5:30. Show 6:30. Drinks & mingling after the show Space is limited to about 100 investors & founders, & every registration is approved by hand. Register early, & tell us who you are. Presented by Brex."
+    },
     "gary_2027_01_13_startup_pitch_mixer": {
       "title": "Startup Pitch Mixer",
       "type": "startup",
@@ -870,6 +854,23 @@
       "link": "https://www.garysguide.com/events/slpse8x/AI-Socratic-Meetup",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With AI enggrs, researchers & founders."
+    },
+    "gary_2027_01_14_daytona_ai_builders_nyc_january_2027": {
+      "title": "Daytona AI Builders - NYC, January 2027",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2027-01-14",
+      "time": "5:30 PM",
+      "sort": 17.5,
+      "when": "Thu, 01/14 · 5:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/voucx8r/Daytona-AI-Builders-NYC-January-2027",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: An event dedicated to exploring all things AI Engineering! Event partner: Datadog & 1Password Agenda 5:30 pm - 6:00 pm Welcome Gathering & Opening Remarks Marijan Cipcic, Principal Events Manager at Daytona 6:00 pm - 6:10 pm Talk \"Give the Model a Computer: The One Thing Every AI Agent Framework Agrees On\" Mislav Ivanda, DeEx Engineer at Daytona Outline: Building an agent is easy. Deciding where its code runs is the part that follows you to production. This talk comes from a year of building Daytona integrations across the agent ecosystem: LangChain, CrewAI, Google ADK, Mastra, Pydantic AI, the OpenAI Agents SDK, & a long tail behind them. Integration after integration, the same pattern kept surfacing. Frameworks that agree on nothing, not even the language, not the mental model, not who controls the flow, all converge on one identical primitive: give the model a computer. We'll trace why. Every framework ends up facing the same question: where does the model's code actually run? Only three answers exist, & two of them stop holding once real users show up. That's why the past year went the way it did, with frameworks deleting their own code interpreters rather than defending defaults they couldn't. And that's why the computer keeps growing: first a tool call, then the place the agent lives, then a thousand machines at once. You'll leave with one rule: pick the boundary before the framework. Frameworks are opinions. The boundary is a commitment. 6:10 pm - 6:20 pm Talk \"TBA\" Speaker from Datadog Outline: TBA 6:20 pm - 6:30 pm Talk \"TBA\" Mariane Bekker, Director of Developer Relations at 1Password Outline: TBA 6:30 pm - 6:40 pm Talk \"TBA\" Speaker TBA Outline: TBA 6:40 pm - 6:50 pm Talk \"TBA\" Speaker TBA Outline: TBA 6:50 pm - 8:30 pm Networking About event This is dynamic gathering for AI enthusiasts, innovators, & professionals to collaborate, share ideas, & explore the latest advancements in artificial intelligence. Whether you're building AI products, researching cutting-edge algorithms, or simply passionate about the field, join us to connect, learn, & drive the future of AI forward."
     },
     "gary_2027_01_16_shelf_life_the_cpg_hackathon": {
       "title": "Shelf Life - The CPG Hackathon",
@@ -905,6 +906,57 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Every company runs on pipeline, & most of it is still built by hand: lead lists in spreadsheets, forty LinkedIn tabs, follow-ups that never get sent. This time, the agents do the selling. Cold Call is a one-day, in-person hackathon for founders, engineers & builders who want to build the future of how companies find & win customers. Show up Saturday morning & leave with a working product. Problem Statement Sales & marketing are being rebuilt around agents. AI can now find buyers, research accounts & write the first message, & every GTM team is racing to work this way. Build for the seller, the marketer, or the team that runs the pipeline. The Challenge Theme Find the buyer: agents that spot buying signals & build lead lists worth calling Know the account: research any prospect in minutes, not hours Start the conversation: personalized outreach across email, LinkedIn & voice Watch the market: track competitor pricing, launches & hiring as it happens Run the pipeline: CRM updates, follow-ups & forecasts that keep themselves current Schedule 9:00 AM: Check-in & breakfast 10:00 AM: Kickoff & partner demos 10:30 AM: Start building 1:00 PM: Lunch 4:00 PM: Teams demo to judges 5:00 PM: Top 5 teams pitch to the room 5:45 PM: Winners announced What to Expect Problem tracks sent out ahead of time, so you can show up with a plan Live product demos from our partners at kickoff Live pitch workshop by a top 50 NSDA speaker About six hours of focused building Teams of up to four, or build solo Team matching if you're coming alone Demos to judges, with the top 5 teams pitching to everyone Prizes Overall Winner: Cash Prizes Best Content: a cash prize for the best LinkedIn or X post about your build that tags our partners Judges TBD Who Should Attend Founders & aspiring founders Anyone who has worked in sales, marketing, growth or RevOps Engineers (full stack, backend, frontend, AI) Designers & product people Builders who like shipping fast You don't need a finished idea. Just show up ready to build. Sponsors TBD Hosts localhost:nyc: Make NYC the biggest startup ecosystem in the world. Micro: One API key that connects your agent to 120+ sales, marketing, data & scraping tools. Pay as you go."
     },
+    "gary_2027_01_20_startup_pitch_night_5k_cash_prize_by_1pb_org": {
+      "title": "Startup Pitch Night: $5K Cash Prize by 1PB.org",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2027-01-20",
+      "time": "5:30 PM",
+      "sort": 17.5,
+      "when": "Wed, 01/20 · 5:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/y7y0kq8/Startup-Pitch-Night-5K-Cash-Prize-by-1PB-org",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Founders take the stage for $5K Apply to pitch! Applications close Friday, Jan 15. Special surprise guest We're opening the night with a fireside chat with a founder special guest. Announcing very soon Then, founders pitch LIVE. 6-8 founders get 3 minutes on stage plus 2 minutes of Q&A. The crowd votes, & one founder walks out with $5,000 cash. We encourage real demos. How it works: Apply to pitch Fill out the form Registering on Luma doesn't enter you to pitch. Get selected Our selection committee picks the final lineup. Not every applicant gets a slot. Selected founders are notified by email. Pitch live 3 minutes on stage at The Grisly Pear Midtown, 243 W 54th St (NOT THE NYU ONE) Audience votes Real-time votes Winner walks out with $5,000 cash, same night You should pitch if you: Are building a startup, no matter how early Have something you've been waiting to show a room full of builders Want honest feedback from real founders, not yes-men Are ready to get on stage & make your case We especially want to hear from founders from underrepresented backgrounds. Who should attend: Founders & operators Side-hustlers shipping nights & weekends Developers & technical builders Anyone curious what's actually getting built in NYC right now Free admission 21+ venue, bring ID What to expect: 5:30 PM - Doors open, mingle with the crowd 6:00 PM - Fireside chat with our surprise guest 6:30 PM - Startup pitches 7:15 PM - Live voting + winner announced, $5K handed out 7:20 PM - Networking until 8:30 PM Funded by 1PB.org (One Percent Back) Helping entrepreneurs succeed through mentorship, investment, & support. You pay it forward by donating 1% of your equity to a 501(c)(3) nonprofit dedicated to helping more entrepreneurs. In partnership with Bond AI The largest in-person AI events community. By registering, you may receive event updates & other communications from Bond AI."
+    },
+    "gary_2027_01_21_box_content_ai_summit": {
+      "title": "Box Content & AI Summit",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2027-01-21",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Thu, 01/21 · 5:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/5s8bm2a/Box-Content-AI-Summit",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Aaron Levie (Co-Founder/CEO, Box), Rand Wacker (VP Product Mgmt, Box), Gaetan Barthelemy (Andreesen Horowitz)."
+    },
+    "gary_2027_01_21_the_startup_pitch_demo_showcase": {
+      "title": "The Startup Pitch - Demo Showcase",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2027-01-21",
+      "time": "5:30 PM",
+      "sort": 17.5,
+      "when": "Thu, 01/21 · 5:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/1vwy56o/The-Startup-Pitch-Demo-Showcase",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Startup Grind."
+    },
     "gary_2027_01_21_data_salon": {
       "title": "Data Salon",
       "type": "tech",
@@ -939,6 +991,40 @@
       "map": "https://maps.google.com/?q=Central%20Park%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: We'll share the exact meetup location with all registered participants before the event. About TechWalk We're building a different sort of networking event for members of the Tech & SaaS communities to get outside, meet new people, & enjoy some fresh air, while practicing mindful movement. Every week, we'll gather at an easy-to-find meeting spot & then take a leisurely stroll through the park, appreciating the scenery & forging new connections in a friendly & inclusive setting. This is a chance to network, share ideas, & build relationships in a healthy & refreshing alternative to the average happy hour. Whether you're looking for a new role or just need a break from the daily grind, all are welcome. We look forward to seeing you there! For real-time updates on special events & new Co-Hosts follow us sign up for our newsletter www.techwalk.co Welcome to the TechWalk community. Every journey begins with a first step, & we're genuinely delighted to get acquainted. By registering for TechWalk events, you agree to our Terms of Participation, which include our media & marketing consent, newsletter consent, assumption of risk, & community guidelines. You may unsubscribe from TechWalk communications at any time. By registering, you also agree that TechWalk may share your information with the sponsors & partners of this event, who may contact you about their products & events. You can opt out at any time by contacting us through our community channels. Check our Code of Conduct, Community Guidelines, & Privacy Policy. We're thrilled to have you with us."
     },
+    "gary_2027_01_22_nyc_coffee_club_early_stage_b2b_founders_funders": {
+      "title": "NYC Coffee Club - Early-Stage B2B Founders & Funders",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Fri",
+      "date": "2027-01-22",
+      "time": "10 AM",
+      "sort": 10,
+      "when": "Fri, 01/22 · 10:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/jjiz0d8/NYC-Coffee-Club-Early-Stage-B2B-Founders-Funders",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Naomi Goez & Lauren Roberts (Forum Ventures)."
+    },
+    "gary_2027_01_23_build_the_ai_harness_ai_agent_hackathon_for_regulate": {
+      "title": "Build the AI Harness: AI Agent Hackathon for Regulated Industries",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Sat",
+      "date": "2027-01-23",
+      "time": "9 AM",
+      "sort": 9,
+      "when": "Sat, 01/23 · 9:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/r5i2ohe/Build-the-AI-Harness-AI-Agent-Hackathon-for-Regulated-Industries",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: A one-day AI agent hackathon in New York for people building in finance, insurance & healthcare. Pick one real workflow. Build the agent. Then build the harness around it: what the agent may do, when it stops & asks a human, what it records, & the tests that prove it. That is what lets a regulated team ship it. WHAT YOU BUILD One agent for one workflow, plus its four-part harness. Permissions. What the agent may do, on which data, up to what limit. Sign-off. The point where it stops & asks a human. Record. What it did & why, so a reviewer can replay it. Tests. Proof that the first three hold. Every team tests on PRISM by Block Convey. TRACKS Finance. Think payment disputes, KYC review, loan pre-qualification. Insurance. Think claims intake, submission triage. Healthcare. Think patient intake, prior authorization. Full problem statements go to approved builders before the event. THE DAY 9:00 doors. 9:45 kickoff. 10:30 build. 12:30 lunch. 4:15 submissions. 4:30 pitches. 5:45 awards. GOOD TO KNOW Free, by application. Teams of 2 to 4. Come solo & we will help you find a team. Lunch included. $1,000 in cash prizes. Use public or synthetic data. No real customer or patient data. Bring a laptop. Your registration details & what you build are shared with event partners & used to train AI. Full terms on the registration form. WHO SHOULD APPLY Engineers, AI builders, founders & product people. And anyone who works in finance, insurance or healthcare & knows where these workflows break. WHERE New York City. Approved builders get the address by email. Judges & partners are announced in January. Want your product in the harness? Message Arun in LinkedIn or arunprasad@blockconvey.com In partnership with Bond AI, the largest in-person AI events community. By registering, you may receive event updates & other communications from Bond AI."
+    },
     "gary_2027_01_24_nyc_founder_reset": {
       "title": "NYC Founder Reset",
       "type": "startup",
@@ -955,6 +1041,40 @@
       "link": "https://www.garysguide.com/events/719vvul/NYC-Founder-Reset",
       "map": "https://maps.google.com/?q=Othership%20Flatiron%2C%2023%20W%2020th%20St",
       "summary": "Gary's Guide: A curated wellness experience exclusively for Series A+ Founders to connect with their peers, let their guard down, & spend time together without the pressure to perform. Sunday, January 24th | 6 PM Othership Flatiron | 23 W 20th St, New York About the Event Join us at Othership Flatiron for an exclusive Sunday evening designed to reset, recharge, & connect before another busy week in NYC. This invite-only experience brings together a highly curated group of Series A+ Founders for an evening of restorative wellness, meaningful conversations, & genuine connection - away from the usual conference rooms, pitch decks, & networking happy hours. We'll move through the Othership experience featuring: Guided sauna & heat therapy to relax & recharge Ice baths & cold plunges for an energizing state shift. We may ask you to do an elevator pitch for your company in the cold plunge. Guided breathwork & mindfulness to reset body & mind Social Commons for relaxed founder-to-founder conversations Time to connect, recharge, & end Sunday feeling refreshed. Food & other refreshments will be provided. The atmosphere is intentionally curated for authentic conversations between founders who understand the challenges of building & scaling companies. No pitch decks. No panels. Just wellness, connection, & a chance to reset. Who Should Attend Series A+ Founders No VCs allowed. This is a founder-only space to connect, recharge, & have open, honest conversations with peers-without pitching, fundraising, or feeling like you need to be on.\" This is a highly curated, invite-only experience. Application & approval are required for entry. Location Othership Flatiron 23 W 20th St New York, NY 10011"
+    },
+    "gary_2027_01_25_the_shortlist_founder_showcase": {
+      "title": "The Shortlist Founder Showcase",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Mon",
+      "date": "2027-01-25",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Mon, 01/25 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/mmah69g/The-Shortlist-Founder-Showcase",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: The Shortlist NYC January Founder Showcase (#13)The Shortlist is back for our monthly Founder Showcase & the room keeps getting better.This is a monthly curated, application-only evening connecting early-stage founders with exceptional operators across New York. No panels. No pitches to VCs. Just six founders building breakout companies, a room full of people who've built things themselves, & the kind of candid conversation you don't get at most events.Each founder will share what they're building, why it matters, & the specific roles they're actively hiring for right now followed by a mixer.What to expect: Founders presenting at the seed through Series B stage. Operators, builders, & executives who've seen what good looks like. An intentionally small room designed for real connection.Who this is for: Exceptional operators whether you're actively exploring your next role, casually curious, or simply want to stay close to what's being built in NYC right now.Founders will be announced in the days leading up to the event.Attendance is intentionally limited. Apply to be considered.More information on The Shortlist can be found here.Founded by Andrew Yeung & Ivor Straford."
+    },
+    "gary_2027_01_25_founder_dinner": {
+      "title": "Founder Dinner",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Mon",
+      "date": "2027-01-25",
+      "time": "6:30 PM",
+      "sort": 18.5,
+      "when": "Mon, 01/25 · 6:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/rfsmiwi/Founder-Dinner",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Brderless & MongoDB."
     },
     "gary_2027_01_26_ai_founders_supper_club": {
       "title": "AI Founders Supper Club",
@@ -1007,6 +1127,23 @@
       "map": "https://maps.google.com/?q=Whiskey%20Cellar%2C%2077%20E%207th%20St",
       "summary": "Gary's Guide: With Startup Valley."
     },
+    "gary_2027_01_28_sosv_j_starx_industrial_bio_biomanufacturing_day": {
+      "title": "SOSV J-Starx Industrial Bio & Biomanufacturing Day",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2027-01-28",
+      "time": "2 PM",
+      "sort": 14,
+      "when": "Thu, 01/28 · 2:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/jb94r92/SOSV-J-Starx-Industrial-Bio-Biomanufacturing-Day",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Coppelia Marincovic (Syensqo Ventures) & Alex Hall-Daniels (SOSV NY) + demos by Atierra, BioPhenolics, bitBiome, Fermelanta, Miibio, Teraform."
+    },
     "gary_2027_01_28_ny_data_engg_meetup": {
       "title": "NY Data Engg Meetup",
       "type": "tech",
@@ -1058,6 +1195,23 @@
       "map": "https://maps.google.com/?q=Manhattan%20Mirage%2C%20265%20W%2037th%20St",
       "summary": "Gary's Guide: With Barry Marshall (Founder, P5), Jennie Morawetz (CEO, SCOREalytics), Becky Case (CTO, Coventry), Virginia Maloney (Council Member)."
     },
+    "gary_2027_01_29_tech_happy_hour": {
+      "title": "Tech Happy Hour",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Fri",
+      "date": "2027-01-29",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Fri, 01/29 · 5:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/5k52v8o/Tech-Happy-Hour",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Startup Grind."
+    },
     "gary_2027_01_30_back_to_school_the_high_school_hackathon": {
       "title": "Back To School - The High School Hackathon",
       "type": "tech",
@@ -1091,6 +1245,23 @@
       "link": "https://www.garysguide.com/events/lqiet4u/NY-SKI-Founder-Friends-Ski-Retreat-Vol-3",
       "map": "https://maps.google.com/?q=Catskills%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Private mountain buyout & entire mountain to ourselves w/ no lift-lines. Open to all skill levels, & essons & rentals available."
+    },
+    "gary_2027_02_02_designcon": {
+      "title": "DesignCon",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2027-02-02",
+      "time": "8 AM",
+      "sort": 8,
+      "when": "Tue, 02/02 · 8:00am",
+      "price": "Varies",
+      "free": false,
+      "place": "Santa Clara Convention Center, 5001 Great America Pkwy, Santa Clara",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/hmwqyf9/DesignCon",
+      "map": "https://maps.google.com/?q=Santa%20Clara%20Convention%20Center%2C%205001%20Great%20America%20Pkwy%2C%20Santa%20Clara",
+      "summary": "Gary's Guide: With Abdul Karim (Lead ADAS Platform Hardware System Enggr, Ford Motor Company), Mamand Abdullah Mr. (R&D Enggr, Keysight), Tanvi Agrawal (R&D/Product Development Enggr, TE CONNECTIVITY), Shahid Ahmed (Principal Enggr, TE Connectivity), Hyunjun An (Ph.D Candidate, Korea Advanced Institute of Science & Tech), Richard Allred (Principal S/w Enggr, MathWorks), Pegah Alavi (Master Solns Enggr at Keysight), Seungyoung Ahn (Prof., Korea Advanced Institute of Science & Tech (KAIST)), Reza Asadi (Ph.D. Student, Missouri Univ. of Science & Tech), Ito Atsushi (Enggr, Socionext America Inc)."
     },
     "luma_2026_12_27_informationbanker_fintech_ai_networking_walk": {
       "title": "Informationbanker Fintech & AI networking walk",
@@ -1273,22 +1444,21 @@
       "juggling",
       "ted_rosenthal"
     ],
-    "cluster_2026_12_19_1_pm": [
-      "skint_94794_0_thrift2death_jersey_city_thrift_market",
-      "skint_94794_1_holiday_trans_art_bazaar"
-    ],
-    "cluster_2026_12_19_11_am": [
-      "skint_94794_4_brooklyn_pop_up_x_made_bush_terminal_holiday_market",
-      "skint_94794_5_fad_fashion_art_design_pop_up_market",
-      "skint_94794_6_uncle_marty_s_books_pop_up"
-    ],
     "cluster_2026_12_20_12_pm": [
-      "skint_94794_8_lavender_market_winter_solstice_lesbian_marketplace",
-      "skint_94794_9_red_hook_holiday_market"
+      "skint_94794_0_lavender_market_winter_solstice_lesbian_marketplace",
+      "skint_94794_1_red_hook_holiday_market"
+    ],
+    "cluster_2027_01_07_6_pm": [
+      "gary_2027_01_07_the_builder_series",
+      "gary_2027_01_07_product_management_in_the_age_of_ai"
     ],
     "cluster_2027_01_12_6_pm": [
       "gary_2027_01_12_entrepreneurs_roundtable",
       "gary_2027_01_12_building_100m_company_leveraging_relationships_as_gr"
+    ],
+    "cluster_2027_01_13_5_30_pm": [
+      "gary_2027_01_13_founders_investors_soiree",
+      "gary_2027_01_13_vc_late_night_no_slop_some_ai"
     ],
     "cluster_2027_01_13_6_pm": [
       "gary_2027_01_13_startup_pitch_mixer",
