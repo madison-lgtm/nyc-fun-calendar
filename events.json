@@ -1,47 +1,47 @@
 {
   "meta": {
-    "checked": "Dec 21, 2026, 3:00 PM EST",
+    "checked": "Dec 21, 2026, 8:45 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-22",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-23",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-24",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-25",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-26",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-27",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-28",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
@@ -49,187 +49,187 @@
     ],
     "monthDays": [
       {
-        "iso": "2026-12-21",
+        "iso": "2026-12-22",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 21"
       },
       {
-        "iso": "2026-12-22",
+        "iso": "2026-12-23",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 22"
       },
       {
-        "iso": "2026-12-23",
+        "iso": "2026-12-24",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 23"
       },
       {
-        "iso": "2026-12-24",
+        "iso": "2026-12-25",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 24"
       },
       {
-        "iso": "2026-12-25",
+        "iso": "2026-12-26",
         "key": "Fri",
         "label": "Fri",
         "date": "Dec 25"
       },
       {
-        "iso": "2026-12-26",
+        "iso": "2026-12-27",
         "key": "Sat",
         "label": "Sat",
         "date": "Dec 26"
       },
       {
-        "iso": "2026-12-27",
+        "iso": "2026-12-28",
         "key": "Sun",
         "label": "Sun",
         "date": "Dec 27"
       },
       {
-        "iso": "2026-12-28",
+        "iso": "2026-12-29",
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
       },
       {
-        "iso": "2026-12-29",
+        "iso": "2026-12-30",
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
       },
       {
-        "iso": "2026-12-30",
+        "iso": "2026-12-31",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2026-12-31",
+        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2027-01-02",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-03",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-04",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-05",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-06",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-07",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-08",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-09",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-10",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-11",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-12",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
       },
       {
-        "iso": "2027-01-12",
+        "iso": "2027-01-13",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 12"
       },
       {
-        "iso": "2027-01-13",
+        "iso": "2027-01-14",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 13"
       },
       {
-        "iso": "2027-01-14",
+        "iso": "2027-01-15",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 14"
       },
       {
-        "iso": "2027-01-15",
+        "iso": "2027-01-16",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 15"
       },
       {
-        "iso": "2027-01-16",
+        "iso": "2027-01-17",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 16"
       },
       {
-        "iso": "2027-01-17",
+        "iso": "2027-01-18",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 17"
       },
       {
-        "iso": "2027-01-18",
+        "iso": "2027-01-19",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 18"
       },
       {
-        "iso": "2027-01-19",
+        "iso": "2027-01-20",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 19"
       },
       {
-        "iso": "2027-01-20",
+        "iso": "2027-01-21",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 20"
@@ -446,57 +446,6 @@
       "map": "https://maps.google.com/?q=Bryant+Park+Lawn",
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
-    },
-    "skint_94794_0_lavender_market_winter_solstice_lesbian_marketplace": {
-      "title": "lavender market: winter solstice lesbian marketplace",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sun",
-      "date": "2026-12-20",
-      "time": "12 PM",
-      "sort": 12,
-      "when": "Sun, 12/20 · 12-6pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "boyfriend co-op café + bar (bed-stuy/bushwick)",
-      "source": "The Skint",
-      "link": "https://www.instagram.com/lavendermarketnyc/",
-      "map": "https://maps.google.com/?q=boyfriend%20co-op%20caf%C3%A9%20%2B%20bar%20(bed-stuy%2Fbushwick)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 12-6pm: lavender market: winter solstice lesbian marketplace: boyfriend co-op café + bar (bed-stuy/bushwick)."
-    },
-    "skint_94794_1_red_hook_holiday_market": {
-      "title": "red hook holiday market",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sun",
-      "date": "2026-12-20",
-      "time": "12 PM",
-      "sort": 12,
-      "when": "Sun, 12/20 · 12-6pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "strong rope brewery (red hook)",
-      "source": "The Skint",
-      "link": "https://www.strongropebrewery.com/events-calendar/red-hook-holiday-market-2026-day-2",
-      "map": "https://maps.google.com/?q=strong%20rope%20brewery%20(red%20hook)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 12-6pm: red hook holiday market: strong rope brewery (red hook)."
-    },
-    "skint_94794_2_brooklyn_nerdy_holiday_market": {
-      "title": "brooklyn nerdy holiday market",
-      "type": "market",
-      "label": "Festival / Market",
-      "day": "Sun",
-      "date": "2026-12-20",
-      "time": "1 PM",
-      "sort": 13,
-      "when": "Sun, 12/20 · 1-8pm",
-      "price": "Free / cheap",
-      "free": true,
-      "place": "the makers’ space (williamsburg)",
-      "source": "The Skint",
-      "link": "https://www.eventbrite.com/e/brooklyn-nerdy-holiday-market-holiday-crafts-ornament-painting-and-more-tickets-2004831207109",
-      "map": "https://maps.google.com/?q=the%20makers%E2%80%99%20space%20(williamsburg)%20NYC",
-      "summary": "holiday markets, pop-ups, and shopping events: free admission, unless noted otherwise.. Pulled from The Skint's public article feed: sun 1-8pm: brooklyn nerdy holiday market: the makers’ space (williamsburg). optional craft workshops + activities are available for purchase"
     },
     "gary_2026_12_22_founders_holiday_mixer": {
       "title": "Founders Holiday Mixer",
@@ -1443,10 +1392,6 @@
     "cluster_2026_06_11_12_pm": [
       "juggling",
       "ted_rosenthal"
-    ],
-    "cluster_2026_12_20_12_pm": [
-      "skint_94794_0_lavender_market_winter_solstice_lesbian_marketplace",
-      "skint_94794_1_red_hook_holiday_market"
     ],
     "cluster_2027_01_07_6_pm": [
       "gary_2027_01_07_the_builder_series",
