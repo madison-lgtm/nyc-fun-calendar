@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked": "Dec 23, 2026, 12:40 PM EST",
+    "checked": "Dec 23, 2026, 6:49 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
@@ -238,8 +238,6 @@
     "todayKey": "Wed",
     "times": [
       "12 AM",
-      "7 AM",
-      "8 AM",
       "8:30 AM",
       "9 AM",
       "9:30 AM",
@@ -568,6 +566,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20215%20Park%20Ave%20S%2C%20Ste%202001",
       "summary": "Gary's Guide: With Camille Fournier (VP of Engineering, CoreWeave), Matt LeMay (Senior Product Manager, Songza), Hilary Mason (CEO, Hidden Door)."
     },
+    "gary_2027_01_07_building_an_ai_native_startup": {
+      "title": "Building An AI-native startup",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2027-01-07",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Thu, 01/07 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/6t576go/Building-An-AI-native-startup",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With ​Jared (Founder, Othello), ​Owen (Founding Member, Plnty), Victoria Yang (Driving Private Equity Partnerships, Clay)."
+    },
     "gary_2027_01_08_the_ai_briefing_measuring_enterprise_ai_roi": {
       "title": "The AI Briefing - Measuring Enterprise AI ROI",
       "type": "tech",
@@ -618,6 +633,23 @@
       "link": "https://www.garysguide.com/events/bz4ceru/The-Deployment-Room-w-6-Active-Funds",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Mahir Laul (Laul Global Ventures), Triet Leminh (LMT Partners), Andrew Antar (AG Venture Capital), Gonzalo Quincot (Sinober), Shilpi Nayak (434 VC), Pranav Jajapur (ZERON Ventures)."
+    },
+    "gary_2027_01_10_ai_agents_behind_the_counter": {
+      "title": "AI Agents Behind The Counter",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Sun",
+      "date": "2027-01-10",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Sun, 01/10 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "The Brazen Tavern Irish Bar & Restaurant, 356 W 44th St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/pequxtt/AI-Agents-Behind-The-Counter",
+      "map": "https://maps.google.com/?q=The%20Brazen%20Tavern%20Irish%20Bar%20%26%20Restaurant%2C%20356%20W%2044th%20St",
+      "summary": "Gary's Guide: With ​Damian Legawiec (Spree Commerce Tech Lead), ​Mike Faber (Spree Commerce Advocate)."
     },
     "gary_2027_01_11_nyc_b2b_ai_founders_investors_meetup": {
       "title": "NYC B2B - AI Founders & Investors Meetup",
@@ -772,6 +804,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With AI enggrs, researchers & founders."
     },
+    "gary_2027_01_13_selling_in_the_ai_era_private_dinner_for_new_york_go": {
+      "title": "Selling In The AI Era Private Dinner for New York Go-to-Market Leaders",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2027-01-13",
+      "time": "6:30 PM",
+      "sort": 18.5,
+      "when": "Wed, 01/13 · 6:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/58jo5zc/Selling-In-The-AI-Era-Private-Dinner-for-New-York-Go-to-Market-Leaders",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Join Reevo, backed by Khosla Ventures & Kleiner Perkins, for an exclusive dinner in the private dining room at Bazaar Meat by Jos Andrs. We're bringing together a select group of New York City go-to-market leaders for an evening of candid conversations, shared experiences, & fresh perspectives on what's working across today's top teams. It's an opportunity to exchange ideas & connect with the people shaping the future of go-to-market. Reception & cocktail hour start at 6:30pm, followed by a seated dinner at 7:00pm. It's invite-only, & seats are limited. RSVP to secure yours."
+    },
     "gary_2027_01_14_generative_writing_workshop_with_community_word_proj": {
       "title": "Generative Writing Workshop with Community-Word Project",
       "type": "startup",
@@ -788,6 +837,23 @@
       "link": "https://www.garysguide.com/events/vtbfih1/Generative-Writing-Workshop-with-Community-Word-Project",
       "map": "https://maps.google.com/?q=Venue%2C%20526%20Hudson%20St",
       "summary": "Gary's Guide: With Michele Kotler (Founder, CWP), Katie Manderfield (Founder, Anew)."
+    },
+    "gary_2027_01_14_ai_ml_lecture_networking": {
+      "title": "AI/ML Lecture & Networking",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2027-01-14",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Thu, 01/14 · 5:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Intuit Inc, 51 Astor Pl",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/9wrl6d4/AI-ML-Lecture-Networking",
+      "map": "https://maps.google.com/?q=Intuit%20Inc%2C%2051%20Astor%20Pl",
+      "summary": "Gary's Guide: With ​Xinhao Liu (Computer Science PhD Candidate, NYU)."
     },
     "gary_2027_01_14_daytona_ai_builders": {
       "title": "Daytona AI Builders",
@@ -976,6 +1042,23 @@
       "map": "https://maps.google.com/?q=Othership%20Flatiron%2C%2023%20W%2020th%20St",
       "summary": "Gary's Guide: A curated wellness experience exclusively for Series A+ Founders to connect with their peers, let their guard down, & spend time together without the pressure to perform. Sunday, January 24th | 6 PM Othership Flatiron | 23 W 20th St, New York About the Event Join us at Othership Flatiron for an exclusive Sunday evening designed to reset, recharge, & connect before another busy week in NYC. This invite-only experience brings together a highly curated group of Series A+ Founders for an evening of restorative wellness, meaningful conversations, & genuine connection - away from the usual conference rooms, pitch decks, & networking happy hours. We'll move through the Othership experience featuring: Guided sauna & heat therapy to relax & recharge Ice baths & cold plunges for an energizing state shift. We may ask you to do an elevator pitch for your company in the cold plunge. Guided breathwork & mindfulness to reset body & mind Social Commons for relaxed founder-to-founder conversations Time to connect, recharge, & end Sunday feeling refreshed. Food & other refreshments will be provided. The atmosphere is intentionally curated for authentic conversations between founders who understand the challenges of building & scaling companies. No pitch decks. No panels. Just wellness, connection, & a chance to reset. Who Should Attend Series A+ Founders No VCs allowed. This is a founder-only space to connect, recharge, & have open, honest conversations with peers-without pitching, fundraising, or feeling like you need to be on.\" This is a highly curated, invite-only experience. Application & approval are required for entry. Location Othership Flatiron 23 W 20th St New York, NY 10011"
     },
+    "gary_2027_01_24_founder_reset_othership_series_a_founders_only": {
+      "title": "Founder Reset @ Othership  Series A+ Founders Only",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Sun",
+      "date": "2027-01-24",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Sun, 01/24 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Othership Flatiron, 23 W 20th St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/jp6xq7r/Founder-Reset-Othership-Series-A-Founders-Only",
+      "map": "https://maps.google.com/?q=Othership%20Flatiron%2C%2023%20W%2020th%20St",
+      "summary": "Gary's Guide: A curated wellness experience exclusively for Series A+ Founders to connect with their peers, let their guard down, & spend time together without the pressure to perform. Sunday, January 24th | 6 PM Othership Flatiron | 23 W 20th St, New York About the Event Join us at Othership Flatiron for an exclusive Sunday evening designed to reset, recharge, & connect before another busy week in NYC. This invite-only experience brings together a highly curated group of Series A+ Founders for an evening of restorative wellness, meaningful conversations, & genuine connection - away from the usual conference rooms, pitch decks, & networking happy hours. We'll move through the Othership experience featuring: Guided sauna & heat therapy to relax & recharge Ice baths & cold plunges for an energizing state shift. We may ask you to do an elevator pitch for your company in the cold plunge. Guided breathwork & mindfulness to reset body & mind Social Commons for relaxed founder-to-founder conversations Time to connect, recharge, & end Sunday feeling refreshed. Food & other refreshments will be provided. The atmosphere is intentionally curated for authentic conversations between founders who understand the challenges of building & scaling companies. No pitch decks. No panels. Just wellness, connection, & a chance to reset. Who Should Attend Series A+ Founders No VCs allowed. This is a founder-only space to connect, recharge, & have open, honest conversations with peers-without pitching, fundraising, or feeling like you need to be on.\" This is a highly curated, invite-only experience. Application & approval are required for entry."
+    },
     "gary_2027_01_25_the_shortlist_founder_showcase": {
       "title": "The Shortlist Founder Showcase",
       "type": "startup",
@@ -1129,74 +1212,6 @@
       "map": "https://maps.google.com/?q=Manhattan%20Mirage%2C%20265%20W%2037th%20St",
       "summary": "Gary's Guide: With Barry Marshall (Founder, P5), Jennie Morawetz (CEO, SCOREalytics), Becky Case (CTO, Coventry), Virginia Maloney (Council Member)."
     },
-    "gary_2027_01_29_tech_happy_hour": {
-      "title": "Tech Happy Hour",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Fri",
-      "date": "2027-01-29",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Fri, 01/29 · 5:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/5k52v8o/Tech-Happy-Hour",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Startup Grind."
-    },
-    "gary_2027_01_30_back_to_school_the_high_school_hackathon": {
-      "title": "Back To School - The High School Hackathon",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Sat",
-      "date": "2027-01-30",
-      "time": "9 AM",
-      "sort": 9,
-      "when": "Sat, 01/30 · 9:00am",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/cl51ase/Back-To-School-The-High-School-Hackathon",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Come build something real with us at Hall Pass, a one-day hackathon for high school builders, hosted by localhost:nyc & TKS (The Knowledge Society). This isn't a school project. You'll pick a problem you deal with yourself, talk to the people who have it, & build a company around it in one day. Problem Statement Teenagers live with problems that most adult founders never notice: at school, with their health & with money. You know them better than anyone. At Hall Pass, you build the fix. The Challenge Tracks School: fix one thing about school Health: teen health & wellbeing Money: teens & their first dollar What to Expect The tracks go out a week early as homework, so you show up knowing your user Short demos from our partners at kickoff, showing the tools you can build with A full day of building, with lunch on us Teams of up to 4, or come solo & we'll match you with a team Engineers & founders on hand as mentors Every team demos to a pair of judges, & the top 5 pitch on stage Schedule Saturday, January 30, 9 AM to 6 PM 9:00 AM: Doors open, breakfast & team matching 10:00 AM: Kickoff & partner demos 10:30 AM: Hacking starts (lunch at 12:30) 4:00 PM: Submissions close, judging begins 5:30 PM: Top 5 teams pitch, then winners are announced Prizes Cash Prizes Judges TBD Who Should Attend High school students Sponsors TBD Hosts localhost:nyc: Making NYC the biggest startup ecosystem in the world. TKS (The Knowledge Society): A global innovation program for ambitious teens, ages 13 to 17."
-    },
-    "gary_2027_02_01_ny_ski_founder_friends_ski_retreat_vol_3": {
-      "title": "NY(SKI) - Founder & Friends Ski Retreat (Vol. 3)",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2027-02-01",
-      "time": "7 AM",
-      "sort": 7,
-      "when": "Mon, 02/01 · 7:00am",
-      "price": "$225",
-      "free": false,
-      "place": "Catskills, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/lqiet4u/NY-SKI-Founder-Friends-Ski-Retreat-Vol-3",
-      "map": "https://maps.google.com/?q=Catskills%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Private mountain buyout & entire mountain to ourselves w/ no lift-lines. Open to all skill levels, & essons & rentals available."
-    },
-    "gary_2027_02_02_designcon": {
-      "title": "DesignCon",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Tue",
-      "date": "2027-02-02",
-      "time": "8 AM",
-      "sort": 8,
-      "when": "Tue, 02/02 · 8:00am",
-      "price": "Varies",
-      "free": false,
-      "place": "Santa Clara Convention Center, 5001 Great America Pkwy, Santa Clara",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/hmwqyf9/DesignCon",
-      "map": "https://maps.google.com/?q=Santa%20Clara%20Convention%20Center%2C%205001%20Great%20America%20Pkwy%2C%20Santa%20Clara",
-      "summary": "Gary's Guide: With Abdul Karim (Lead ADAS Platform Hardware System Enggr, Ford Motor Company), Mamand Abdullah Mr. (R&D Enggr, Keysight), Tanvi Agrawal (R&D/Product Development Enggr, TE CONNECTIVITY), Shahid Ahmed (Principal Enggr, TE Connectivity), Hyunjun An (Ph.D Candidate, Korea Advanced Institute of Science & Tech), Richard Allred (Principal S/w Enggr, MathWorks), Pegah Alavi (Master Solns Enggr at Keysight), Seungyoung Ahn (Prof., Korea Advanced Institute of Science & Tech (KAIST)), Reza Asadi (Ph.D. Student, Missouri Univ. of Science & Tech), Ito Atsushi (Enggr, Socionext America Inc)."
-    },
     "luma_2026_12_27_informationbanker_fintech_ai_networking_walk": {
       "title": "Informationbanker Fintech & AI networking walk",
       "type": "tech",
@@ -1213,6 +1228,23 @@
       "link": "https://luma.com/attqk9dy",
       "map": "https://maps.google.com/?q=15%20Broad%20St%20NYC",
       "summary": "Luma NYC: Informationbanker FinTech & AI Networking Walks, Rutger van Faassen, Benji Schwartz"
+    },
+    "luma_2027_01_05_build_conversational_ai_agents_in_minutes_hands_on_w": {
+      "title": "Build Conversational AI Agents In Minutes: Hands-On Workshop - NYC",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2027-01-05",
+      "time": "10:30 PM",
+      "sort": 22.5,
+      "when": "Tue, 01/05 · 10:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/agora-nyc-voice-ai-workshop-jan5",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Agora, Agora, Hermes"
     },
     "luma_2027_01_11_brits_in_tech_startups_happy_hour": {
       "title": "Brits in Tech & Startups - Happy Hour",
@@ -1247,23 +1279,6 @@
       "link": "https://luma.com/tmnqykb5",
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: NYC B2B: Startup Events, NYC B2B"
-    },
-    "luma_2027_01_13_founders_investors_soiree_nyc_supermoon_multiplier": {
-      "title": "Founders & Investors Soiree | NYC | Supermoon & Multiplier",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2027-01-13",
-      "time": "10:30 PM",
-      "sort": 22.5,
-      "when": "Wed, 01/13 · 10:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/f7jls2s2",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Supermoon Events, Supermoon, Elena Obukhova, Chris Michael"
     },
     "nyu_tandon_2027_01_05_instructional_tech_consultation_appointments": {
       "title": "Instructional Tech Consultation Appointments",
@@ -1448,7 +1463,8 @@
     ],
     "cluster_2027_01_07_6_pm": [
       "gary_2027_01_07_the_builder_series",
-      "gary_2027_01_07_product_management_in_the_age_of_ai"
+      "gary_2027_01_07_product_management_in_the_age_of_ai",
+      "gary_2027_01_07_building_an_ai_native_startup"
     ],
     "cluster_2027_01_12_6_pm": [
       "gary_2027_01_12_entrepreneurs_roundtable",
@@ -1465,6 +1481,10 @@
     "cluster_2027_01_16_9_am": [
       "gary_2027_01_16_shelf_life_the_cpg_hackathon",
       "gary_2027_01_16_cold_call_the_gtm_hackathon"
+    ],
+    "cluster_2027_01_24_6_pm": [
+      "gary_2027_01_24_nyc_founder_reset",
+      "gary_2027_01_24_founder_reset_othership_series_a_founders_only"
     ],
     "cluster_2027_01_28_6_pm": [
       "gary_2027_01_28_the_builder_series_founder_investor_operator_nights",
