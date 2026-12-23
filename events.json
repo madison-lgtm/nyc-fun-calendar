@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 22, 2026, 6:55 PM EST",
+    "checked": "Dec 23, 2026, 12:40 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-22",
-        "key": "Tue",
-        "label": "Tue",
-        "date": "Dec 22"
-      },
       {
         "iso": "2026-12-23",
         "key": "Wed",
@@ -45,15 +39,15 @@
         "key": "Mon",
         "label": "Mon",
         "date": "Dec 28"
+      },
+      {
+        "iso": "2026-12-29",
+        "key": "Tue",
+        "label": "Tue",
+        "date": "Dec 29"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-22",
-        "key": "Tue",
-        "label": "Tue",
-        "date": "Dec 22"
-      },
       {
         "iso": "2026-12-23",
         "key": "Wed",
@@ -233,15 +227,22 @@
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 21"
+      },
+      {
+        "iso": "2027-01-22",
+        "key": "Fri",
+        "label": "Fri",
+        "date": "Jan 22"
       }
     ],
-    "todayKey": "Tue",
+    "todayKey": "Wed",
     "times": [
       "12 AM",
       "7 AM",
       "8 AM",
       "8:30 AM",
       "9 AM",
+      "9:30 AM",
       "10 AM",
       "11 AM",
       "11:30 AM",
@@ -256,6 +257,7 @@
       "6:30 PM",
       "7 PM",
       "8 PM",
+      "10:30 PM",
       "11 PM"
     ]
   },
@@ -447,40 +449,6 @@
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
     },
-    "gary_2026_12_22_founders_holiday_mixer": {
-      "title": "Founders Holiday Mixer",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Tue",
-      "date": "2026-12-22",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Tue, 12/22 · 6:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/o71jlb9/Founders-Holiday-Mixer",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With AI Collective."
-    },
-    "gary_2026_12_22_ai_native_founders_holiday_party": {
-      "title": "AI Native Founders Holiday Party",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Tue",
-      "date": "2026-12-22",
-      "time": "7 PM",
-      "sort": 19,
-      "when": "Tue, 12/22 · 7:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "The Winslow, 243 E 14th St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/nw0clf8/AI-Native-Founders-Holiday-Party",
-      "map": "https://maps.google.com/?q=The%20Winslow%2C%20243%20E%2014th%20St",
-      "summary": "Gary's Guide: No corporate holiday party? Were throwing our own. Its freezing in New York, & a lot of founders are working day & night without a company holiday party to look forward to. So were putting together a communal one.Come hang out with fellow AI-native founders, grab a drink, & celebrate making it through the year. Your unofficial company partyno HR, no speeches.Join us at The Winslow, right by the Third Avenue L stop."
-    },
     "gary_2026_12_23_chrismas_ai_demo_night": {
       "title": "Chrismas AI Demo Night",
       "type": "tech",
@@ -584,7 +552,7 @@
       "summary": "Gary's Guide: With founders, operators, investors & others."
     },
     "gary_2027_01_07_product_management_in_the_age_of_ai": {
-      "title": "Product Management in the Age of AI",
+      "title": "Product Management In The Age Of AI",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Thu",
@@ -594,11 +562,11 @@
       "when": "Thu, 01/07 · 6:00pm",
       "price": "Free",
       "free": true,
-      "place": "Venue, To Be Announced",
+      "place": "Venue, 215 Park Ave S, Ste 2001",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/mwf34eu/Product-Management-in-the-Age-of-AI",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: Doors open at 6 p.m.; programming starts at 6:30 p.m. Join Aboard for a conversation with Camille Fournier, Matt LeMay, & Hilary Mason about how AI is changing the work of making products. We'll talk about what happens when it's easier to generate a product spec than to decide what should go in it, why so many (too many!) AI products start with a chat box, & how engineering leaders decide where to use AI across an organization. Aboard CEO Rich Ziade will moderate the discussion, followed by an audience Q&A. Afterward, stay for food, drinks, & conversation with the speakers & fellow attendees. About the speakers: Camille Fournier is VP of Engineering at CoreWeave. She was previously CTO of Rent the Runway & led platform engineering at Two Sigma. She wrote The Manager's Path, co-wrote Platform Engineering with Ian Nowland, & edited 97 Things Every Engineering Manager Should Know. Matt LeMay is a product leader, consultant, & author of Impact-first Product Teams, Product Management in Practice, & Agile for Everybody. He helps product teams connect their day-to-day decisions to customer needs & business goals. He previously led consumer product at Bitly, worked as a senior product manager at Songza, & advised companies including Spotify. Hilary Mason is the co-founder & CEO of Hidden Door, a game technology studio that created a narrative world model for interactive storytelling experiences. She founded the applied machine learning research company Fast Forward Labs in 2014 & went on to lead Cloudera's machine learning & AI business after it acquired the company in 2017. She was previously chief scientist at Bitly & co-founded hackNY, which connects student engineers with New York City startups."
+      "link": "https://www.garysguide.com/events/mwf34eu/Product-Management-In-The-Age-Of-AI",
+      "map": "https://maps.google.com/?q=Venue%2C%20215%20Park%20Ave%20S%2C%20Ste%202001",
+      "summary": "Gary's Guide: With Camille Fournier (VP of Engineering, CoreWeave), Matt LeMay (Senior Product Manager, Songza), Hilary Mason (CEO, Hidden Door)."
     },
     "gary_2027_01_08_the_ai_briefing_measuring_enterprise_ai_roi": {
       "title": "The AI Briefing - Measuring Enterprise AI ROI",
@@ -764,10 +732,10 @@
       "when": "Wed, 01/13 · 5:30pm",
       "price": "Free",
       "free": true,
-      "place": "Venue, To Be Announced",
+      "place": "Casa Komos, 853 Broadway 2nd Floor",
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/v9dw9de/VC-Late-Night-No-Slop-Some-AI",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "map": "https://maps.google.com/?q=Casa%20Komos%2C%20853%20Broadway%202nd%20Floor",
       "summary": "Gary's Guide: A live comedy show about venture capital, for the people who fund it, build it & quietly suffer through it. VC Late Night is back for 2027. Matt Hooper & Cheryl Campos are behind the desk for a live night of comedy about venture capital. Expect three sketches, two interviews & more honesty about the industry than you'll find in a pitch deck. On the bill The desk: Matt & Cheryl on the month in venture - as it happened & as everyone pretended it happened. Three sketches: written & shot for the room, debuting live. Special Guests TBD December's show had 400+ registrants & a room full of investors laughing at themselves. As Cindy Gallop put it, nobody \"laughed as much as we all did, at VCs, with VCs & about VCs.\" Casa Komos, New York City Wednesday, January 13th. Doors 5:30. Show 6:30. Drinks & mingling after the show Space is limited to about 100 investors & founders, & every registration is approved by hand. Register early, & tell us who you are. Presented by Brex."
     },
     "gary_2027_01_13_startup_pitch_mixer": {
@@ -804,8 +772,25 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With AI enggrs, researchers & founders."
     },
-    "gary_2027_01_14_daytona_ai_builders_nyc_january_2027": {
-      "title": "Daytona AI Builders - NYC, January 2027",
+    "gary_2027_01_14_generative_writing_workshop_with_community_word_proj": {
+      "title": "Generative Writing Workshop with Community-Word Project",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Thu",
+      "date": "2027-01-14",
+      "time": "9:30 AM",
+      "sort": 9.5,
+      "when": "Thu, 01/14 · 9:30am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, 526 Hudson St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/vtbfih1/Generative-Writing-Workshop-with-Community-Word-Project",
+      "map": "https://maps.google.com/?q=Venue%2C%20526%20Hudson%20St",
+      "summary": "Gary's Guide: With Michele Kotler (Founder, CWP), Katie Manderfield (Founder, Anew)."
+    },
+    "gary_2027_01_14_daytona_ai_builders": {
+      "title": "Daytona AI Builders",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Thu",
@@ -817,9 +802,9 @@
       "free": true,
       "place": "Venue, To Be Announced",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/voucx8r/Daytona-AI-Builders-NYC-January-2027",
+      "link": "https://www.garysguide.com/events/voucx8r/Daytona-AI-Builders",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: An event dedicated to exploring all things AI Engineering! Event partner: Datadog & 1Password Agenda 5:30 pm - 6:00 pm Welcome Gathering & Opening Remarks Marijan Cipcic, Principal Events Manager at Daytona 6:00 pm - 6:10 pm Talk \"Give the Model a Computer: The One Thing Every AI Agent Framework Agrees On\" Mislav Ivanda, DeEx Engineer at Daytona Outline: Building an agent is easy. Deciding where its code runs is the part that follows you to production. This talk comes from a year of building Daytona integrations across the agent ecosystem: LangChain, CrewAI, Google ADK, Mastra, Pydantic AI, the OpenAI Agents SDK, & a long tail behind them. Integration after integration, the same pattern kept surfacing. Frameworks that agree on nothing, not even the language, not the mental model, not who controls the flow, all converge on one identical primitive: give the model a computer. We'll trace why. Every framework ends up facing the same question: where does the model's code actually run? Only three answers exist, & two of them stop holding once real users show up. That's why the past year went the way it did, with frameworks deleting their own code interpreters rather than defending defaults they couldn't. And that's why the computer keeps growing: first a tool call, then the place the agent lives, then a thousand machines at once. You'll leave with one rule: pick the boundary before the framework. Frameworks are opinions. The boundary is a commitment. 6:10 pm - 6:20 pm Talk \"TBA\" Speaker from Datadog Outline: TBA 6:20 pm - 6:30 pm Talk \"TBA\" Mariane Bekker, Director of Developer Relations at 1Password Outline: TBA 6:30 pm - 6:40 pm Talk \"TBA\" Speaker TBA Outline: TBA 6:40 pm - 6:50 pm Talk \"TBA\" Speaker TBA Outline: TBA 6:50 pm - 8:30 pm Networking About event This is dynamic gathering for AI enthusiasts, innovators, & professionals to collaborate, share ideas, & explore the latest advancements in artificial intelligence. Whether you're building AI products, researching cutting-edge algorithms, or simply passionate about the field, join us to connect, learn, & drive the future of AI forward."
+      "summary": "Gary's Guide: With Marijan Cipcic (Principal Events Manager, Daytona), Mislav Ivanda (DeEx Engineer, Daytona), Mariane Bekker (Director of Developer Relations, 1Password)."
     },
     "gary_2027_01_16_shelf_life_the_cpg_hackathon": {
       "title": "Shelf Life - The CPG Hackathon",
@@ -856,7 +841,7 @@
       "summary": "Gary's Guide: Every company runs on pipeline, & most of it is still built by hand: lead lists in spreadsheets, forty LinkedIn tabs, follow-ups that never get sent. This time, the agents do the selling. Cold Call is a one-day, in-person hackathon for founders, engineers & builders who want to build the future of how companies find & win customers. Show up Saturday morning & leave with a working product. Problem Statement Sales & marketing are being rebuilt around agents. AI can now find buyers, research accounts & write the first message, & every GTM team is racing to work this way. Build for the seller, the marketer, or the team that runs the pipeline. The Challenge Theme Find the buyer: agents that spot buying signals & build lead lists worth calling Know the account: research any prospect in minutes, not hours Start the conversation: personalized outreach across email, LinkedIn & voice Watch the market: track competitor pricing, launches & hiring as it happens Run the pipeline: CRM updates, follow-ups & forecasts that keep themselves current Schedule 9:00 AM: Check-in & breakfast 10:00 AM: Kickoff & partner demos 10:30 AM: Start building 1:00 PM: Lunch 4:00 PM: Teams demo to judges 5:00 PM: Top 5 teams pitch to the room 5:45 PM: Winners announced What to Expect Problem tracks sent out ahead of time, so you can show up with a plan Live product demos from our partners at kickoff Live pitch workshop by a top 50 NSDA speaker About six hours of focused building Teams of up to four, or build solo Team matching if you're coming alone Demos to judges, with the top 5 teams pitching to everyone Prizes Overall Winner: Cash Prizes Best Content: a cash prize for the best LinkedIn or X post about your build that tags our partners Judges TBD Who Should Attend Founders & aspiring founders Anyone who has worked in sales, marketing, growth or RevOps Engineers (full stack, backend, frontend, AI) Designers & product people Builders who like shipping fast You don't need a finished idea. Just show up ready to build. Sponsors TBD Hosts localhost:nyc: Make NYC the biggest startup ecosystem in the world. Micro: One API key that connects your agent to 120+ sales, marketing, data & scraping tools. Pay as you go."
     },
     "gary_2027_01_20_startup_pitch_night_5k_cash_prize_by_1pb_org": {
-      "title": "Startup Pitch Night: $5K Cash Prize by 1PB.org",
+      "title": "Startup Pitch Night: $5K Cash Prize By 1PB.org",
       "type": "startup",
       "label": "Startup / Business",
       "day": "Wed",
@@ -866,10 +851,10 @@
       "when": "Wed, 01/20 · 5:30pm",
       "price": "Free",
       "free": true,
-      "place": "Venue, To Be Announced",
+      "place": "The Grisly Pear - Midtown, 243 W 54th St",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/y7y0kq8/Startup-Pitch-Night-5K-Cash-Prize-by-1PB-org",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "link": "https://www.garysguide.com/events/y7y0kq8/Startup-Pitch-Night-5K-Cash-Prize-By-1PB-org",
+      "map": "https://maps.google.com/?q=The%20Grisly%20Pear%20-%20Midtown%2C%20243%20W%2054th%20St",
       "summary": "Gary's Guide: Founders take the stage for $5K Apply to pitch! Applications close Friday, Jan 15. Special surprise guest We're opening the night with a fireside chat with a founder special guest. Announcing very soon Then, founders pitch LIVE. 6-8 founders get 3 minutes on stage plus 2 minutes of Q&A. The crowd votes, & one founder walks out with $5,000 cash. We encourage real demos. How it works: Apply to pitch Fill out the form Registering on Luma doesn't enter you to pitch. Get selected Our selection committee picks the final lineup. Not every applicant gets a slot. Selected founders are notified by email. Pitch live 3 minutes on stage at The Grisly Pear Midtown, 243 W 54th St (NOT THE NYU ONE) Audience votes Real-time votes Winner walks out with $5,000 cash, same night You should pitch if you: Are building a startup, no matter how early Have something you've been waiting to show a room full of builders Want honest feedback from real founders, not yes-men Are ready to get on stage & make your case We especially want to hear from founders from underrepresented backgrounds. Who should attend: Founders & operators Side-hustlers shipping nights & weekends Developers & technical builders Anyone curious what's actually getting built in NYC right now Free admission 21+ venue, bring ID What to expect: 5:30 PM - Doors open, mingle with the crowd 6:00 PM - Fireside chat with our surprise guest 6:30 PM - Startup pitches 7:15 PM - Live voting + winner announced, $5K handed out 7:20 PM - Networking until 8:30 PM Funded by 1PB.org (One Percent Back) Helping entrepreneurs succeed through mentorship, investment, & support. You pay it forward by donating 1% of your equity to a 501(c)(3) nonprofit dedicated to helping more entrepreneurs. In partnership with Bond AI The largest in-person AI events community. By registering, you may receive event updates & other communications from Bond AI."
     },
     "gary_2027_01_21_box_content_ai_summit": {
@@ -958,7 +943,7 @@
       "summary": "Gary's Guide: With Naomi Goez & Lauren Roberts (Forum Ventures)."
     },
     "gary_2027_01_23_build_the_ai_harness_ai_agent_hackathon_for_regulate": {
-      "title": "Build the AI Harness: AI Agent Hackathon for Regulated Industries",
+      "title": "Build The AI Harness: AI Agent Hackathon For Regulated Industries",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Sat",
@@ -970,7 +955,7 @@
       "free": true,
       "place": "Venue, To Be Announced",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/r5i2ohe/Build-the-AI-Harness-AI-Agent-Hackathon-for-Regulated-Industries",
+      "link": "https://www.garysguide.com/events/r5i2ohe/Build-The-AI-Harness-AI-Agent-Hackathon-For-Regulated-Industries",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: A one-day AI agent hackathon in New York for people building in finance, insurance & healthcare. Pick one real workflow. Build the agent. Then build the harness around it: what the agent may do, when it stops & asks a human, what it records, & the tests that prove it. That is what lets a regulated team ship it. WHAT YOU BUILD One agent for one workflow, plus its four-part harness. Permissions. What the agent may do, on which data, up to what limit. Sign-off. The point where it stops & asks a human. Record. What it did & why, so a reviewer can replay it. Tests. Proof that the first three hold. Every team tests on PRISM by Block Convey. TRACKS Finance. Think payment disputes, KYC review, loan pre-qualification. Insurance. Think claims intake, submission triage. Healthcare. Think patient intake, prior authorization. Full problem statements go to approved builders before the event. THE DAY 9:00 doors. 9:45 kickoff. 10:30 build. 12:30 lunch. 4:15 submissions. 4:30 pitches. 5:45 awards. GOOD TO KNOW Free, by application. Teams of 2 to 4. Come solo & we will help you find a team. Lunch included. $1,000 in cash prizes. Use public or synthetic data. No real customer or patient data. Bring a laptop. Your registration details & what you build are shared with event partners & used to train AI. Full terms on the registration form. WHO SHOULD APPLY Engineers, AI builders, founders & product people. And anyone who works in finance, insurance or healthcare & knows where these workflows break. WHERE New York City. Approved builders get the address by email. Judges & partners are announced in January. Want your product in the harness? Message Arun in LinkedIn or arunprasad@blockconvey.com In partnership with Bond AI, the largest in-person AI events community. By registering, you may receive event updates & other communications from Bond AI."
     },
@@ -1263,6 +1248,23 @@
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: NYC B2B: Startup Events, NYC B2B"
     },
+    "luma_2027_01_13_founders_investors_soiree_nyc_supermoon_multiplier": {
+      "title": "Founders & Investors Soiree | NYC | Supermoon & Multiplier",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Wed",
+      "date": "2027-01-13",
+      "time": "10:30 PM",
+      "sort": 22.5,
+      "when": "Wed, 01/13 · 10:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/f7jls2s2",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Supermoon Events, Supermoon, Elena Obukhova, Chris Michael"
+    },
     "nyu_tandon_2027_01_05_instructional_tech_consultation_appointments": {
       "title": "Instructional Tech Consultation Appointments",
       "type": "tech",
@@ -1381,6 +1383,57 @@
       "link": "https://engineering.nyu.edu/events/2027/01/14/instructional-tech-consultation-appointments",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Workshop / Training"
+    },
+    "nyu_tandon_2027_01_19_instructional_tech_consultation_appointments": {
+      "title": "Instructional Tech Consultation Appointments",
+      "type": "tech",
+      "label": "Workshop / Training",
+      "day": "Tue",
+      "date": "2027-01-19",
+      "time": "11 AM",
+      "sort": 11,
+      "when": "Tue, 01/19 · 11:00 AM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2027/01/19/instructional-tech-consultation-appointments",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Workshop / Training"
+    },
+    "nyu_tandon_2027_01_20_instructional_tech_consultation_appointments": {
+      "title": "Instructional Tech Consultation Appointments",
+      "type": "tech",
+      "label": "Workshop / Training",
+      "day": "Wed",
+      "date": "2027-01-20",
+      "time": "11 AM",
+      "sort": 11,
+      "when": "Wed, 01/20 · 11:00 AM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2027/01/20/instructional-tech-consultation-appointments",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Workshop / Training"
+    },
+    "jc_culture_45927_2027_01_15_loew_s_theatre_opening_gala_2027_at_mjch": {
+      "title": "Loew’s Theatre Opening Gala 2027 at MJCH",
+      "type": "art",
+      "label": "Art / Culture",
+      "day": "Fri",
+      "date": "2027-01-15",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Fri, 01/15 · 6pm",
+      "price": "Free / varies",
+      "free": true,
+      "place": "Museum of Jersey City History, 298 Academy St., Jersey City, NJ",
+      "source": "Jersey City Cultural Affairs",
+      "link": "https://jerseycityculture.org/event/loews-theatre-opening-gala-2027-at-mjch/",
+      "map": "https://maps.google.com/?q=Museum%20of%20Jersey%20City%20History%2C%20298%20Academy%20St.%2C%20Jersey%20City%2C%20NJ",
+      "summary": "Official Jersey City Cultural Affairs listing. Categories: Apple Tree House Community History What's Coming Up?."
     }
   },
   "clusters": {
