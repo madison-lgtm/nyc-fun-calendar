@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 23, 2026, 6:49 PM EST",
+    "checked": "Dec 24, 2026, 12:29 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-23",
-        "key": "Wed",
-        "label": "Wed",
-        "date": "Dec 23"
-      },
       {
         "iso": "2026-12-24",
         "key": "Thu",
@@ -45,15 +39,15 @@
         "key": "Tue",
         "label": "Tue",
         "date": "Dec 29"
+      },
+      {
+        "iso": "2026-12-30",
+        "key": "Wed",
+        "label": "Wed",
+        "date": "Dec 30"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-23",
-        "key": "Wed",
-        "label": "Wed",
-        "date": "Dec 23"
-      },
       {
         "iso": "2026-12-24",
         "key": "Thu",
@@ -233,9 +227,15 @@
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 22"
+      },
+      {
+        "iso": "2027-01-23",
+        "key": "Sat",
+        "label": "Sat",
+        "date": "Jan 23"
       }
     ],
-    "todayKey": "Wed",
+    "todayKey": "Thu",
     "times": [
       "12 AM",
       "8:30 AM",
@@ -255,6 +255,7 @@
       "6:30 PM",
       "7 PM",
       "8 PM",
+      "10 PM",
       "10:30 PM",
       "11 PM"
     ]
@@ -1245,6 +1246,23 @@
       "link": "https://luma.com/agora-nyc-voice-ai-workshop-jan5",
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: Agora, Agora, Hermes"
+    },
+    "luma_2027_01_07_beyond_the_backtest_ai_trading_strategies_the_resear": {
+      "title": "Beyond the Backtest: AI, Trading Strategies & the Research Behind Them",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2027-01-07",
+      "time": "10 PM",
+      "sort": 22,
+      "when": "Thu, 01/07 · 10pm",
+      "price": "Free",
+      "free": true,
+      "place": "Community Classrooms at Pier 57",
+      "source": "Luma NYC",
+      "link": "https://luma.com/2ad2xzcw",
+      "map": "https://maps.google.com/?q=Community%20Classrooms%20at%20Pier%2057%20NYC",
+      "summary": "Luma NYC: AI Velocity Trading, AI Velocity Trading"
     },
     "luma_2027_01_11_brits_in_tech_startups_happy_hour": {
       "title": "Brits in Tech & Startups - Happy Hour",
