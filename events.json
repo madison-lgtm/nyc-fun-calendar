@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked": "Dec 24, 2026, 12:29 PM EST",
+    "checked": "Dec 24, 2026, 6:42 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
@@ -237,7 +237,6 @@
     ],
     "todayKey": "Thu",
     "times": [
-      "12 AM",
       "8:30 AM",
       "9 AM",
       "9:30 AM",
@@ -448,23 +447,6 @@
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
     },
-    "gary_2026_12_23_chrismas_ai_demo_night": {
-      "title": "Chrismas AI Demo Night",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Wed",
-      "date": "2026-12-23",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Wed, 12/23 · 6:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Corgi Cafe, 121 E 27th St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/sq25cjb/Chrismas-AI-Demo-Night",
-      "map": "https://maps.google.com/?q=Corgi%20Cafe%2C%20121%20E%2027th%20St",
-      "summary": "Gary's Guide: With Wave AI."
-    },
     "gary_2026_12_29_founder_funder_or_just_finder": {
       "title": "Founder, Funder, Or Just Finder",
       "type": "startup",
@@ -481,6 +463,23 @@
       "link": "https://www.garysguide.com/events/54rath4/Founder-Funder-Or-Just-Finder",
       "map": "https://maps.google.com/?q=Union%20Pool%2C%20484%20Union%20Ave",
       "summary": "Gary's Guide: One more room before 2027.Come with the one thing you want done in January: a hire, a raise, a first customer. Say it out loud to the people you meet. That's what this room is for.Founder, Funder, Or Just Finder is a casual mixer for NYC founders, investors & operators. This is the sixth room this year, & the last five drew 120 to 290 RSVPs each. No panels, no pitches, no lanyards.Tuesday, Dec 29, 5 to 8 PM at Union Pool in Williamsburg. Free, approval required."
+    },
+    "gary_2027_01_03_fintech_run_coffee": {
+      "title": "Fintech Run & Coffee",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Sun",
+      "date": "2027-01-03",
+      "time": "9 AM",
+      "sort": 9,
+      "when": "Sun, 01/03 · 9:00am",
+      "price": "Free",
+      "free": true,
+      "place": "TBA, TBA",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/7kwh687/Fintech-Run-Coffee",
+      "map": "https://maps.google.com/?q=TBA%2C%20TBA",
+      "summary": "Gary's Guide: WARM YOURSELVES UP THIS JANUARY This time, we're starting our new year by bringing NYC's business, tech, & creative communities together on a morning jog, with tea & coffee served on the spot. If you're not a runner, skip straight away to the refreshments at our host venue. Whether you're building, networking, or just fulfilling your new year's resolution, we'd love to see you there! About the Organizers: MPR NYC - MPR NYC was founded to get talented folks who'd normally never cross paths with each other into the same room. Through interactive events, our vision is to create spaces where unlikely acquaintances can lead to great new opportunities for all involved. Parallel Worlds - Parallel Worlds is a connected intelligence platform that links data, space, time, & decision-making, enabling individuals & organizations to operate across every layer of their world with greater clarity & context. Through multimodal data ingestion, geospatial intelligence, & natural-language interfaces, we unify live feeds, documents, databases, & connected devices into a single, coherent intelligence layer that transforms fragmented information into actionable understanding."
     },
     "gary_2027_01_06_co_working_for_social_entrepreneurs": {
       "title": "Co-Working For Social Entrepreneurs",
@@ -582,7 +581,7 @@
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/6t576go/Building-An-AI-native-startup",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With ​Jared (Founder, Othello), ​Owen (Founding Member, Plnty), Victoria Yang (Driving Private Equity Partnerships, Clay)."
+      "summary": "Gary's Guide: With Jared (Founder, Othello), Owen (Founding Member, Plnty), Victoria Yang (Driving Private Equity Partnerships, Clay)."
     },
     "gary_2027_01_08_the_ai_briefing_measuring_enterprise_ai_roi": {
       "title": "The AI Briefing - Measuring Enterprise AI ROI",
@@ -650,7 +649,7 @@
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/pequxtt/AI-Agents-Behind-The-Counter",
       "map": "https://maps.google.com/?q=The%20Brazen%20Tavern%20Irish%20Bar%20%26%20Restaurant%2C%20356%20W%2044th%20St",
-      "summary": "Gary's Guide: With ​Damian Legawiec (Spree Commerce Tech Lead), ​Mike Faber (Spree Commerce Advocate)."
+      "summary": "Gary's Guide: With Damian Legawiec (Spree Commerce Tech Lead), Mike Faber (Spree Commerce Advocate)."
     },
     "gary_2027_01_11_nyc_b2b_ai_founders_investors_meetup": {
       "title": "NYC B2B - AI Founders & Investors Meetup",
@@ -854,7 +853,7 @@
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/9wrl6d4/AI-ML-Lecture-Networking",
       "map": "https://maps.google.com/?q=Intuit%20Inc%2C%2051%20Astor%20Pl",
-      "summary": "Gary's Guide: With ​Xinhao Liu (Computer Science PhD Candidate, NYU)."
+      "summary": "Gary's Guide: With Xinhao Liu (Computer Science PhD Candidate, NYU)."
     },
     "gary_2027_01_14_daytona_ai_builders": {
       "title": "Daytona AI Builders",
@@ -1008,6 +1007,23 @@
       "link": "https://www.garysguide.com/events/jjiz0d8/NYC-Coffee-Club-Early-Stage-B2B-Founders-Funders",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Naomi Goez & Lauren Roberts (Forum Ventures)."
+    },
+    "gary_2027_01_22_base44_for_startups_launch_hack_your_startup_pitches": {
+      "title": "Base44 For Startups Launch: Hack Your Startup + Pitches",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Fri",
+      "date": "2027-01-22",
+      "time": "10 AM",
+      "sort": 10,
+      "when": "Fri, 01/22 · 10:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/gdfj1z5/Base44-For-Startups-Launch-Hack-Your-Startup-Pitches",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Join Supermoon Ventures & localhost:nyc at the MongoDB offices for the Base44 for Startups Launch: Hack Your Startup. Spend the afternoon building & demo what you built to investors. Problem Statement AI means one person can now build what used to take a whole team. How can we enable founders to build a one-person unicorn? Build anything that helps a solo founder build, sell, operate, grow, or raise. Use Base44 to ship it & MongoDB Atlas to power it. The Challenge Theme Agents that do the work of a team Tools that help founders build & ship faster Memory & context for a founder's agents Finding customers & growing without a growth team Fundraising & running the business side solo Schedule 12:00 PM: Check-in, kickoff, & sponsor walkthroughs 12:30 PM: Hacking begins 4:00 PM: Judging & fireside chat 5:00 PM: Demos & winner announcement 6:00 PM: Close What to Expect Walkthroughs of Base44 & MongoDB Atlas Teams of up to 4, or build solo Team matching at kickoff A fireside chat Live demos in front of investors & judges Prizes Cash Prizes & Perks Judges Investor Judges Who Should Attend Founders Sponsors Base44 is an AI platform that helps founders build working products & tailored internal tools by describing what they need in plain language. From launching a product & testing it with customers to creating workflows & dashboards, founders can build the software their company needs, all in one place. With batteries included (hosting, databases, user authentication, payments, a Superagent & more), \"can't\" is officially dead. Building a startup on Base44? Applications for the Base44 Accelerator are now open. The program offers $75,000 in cash prizes & up to $1M in various vendor credits to accepted teams, alongside 1:1 mentorship from exited founders, exclusive Base44 resources & Demo Days judged by investors. Apply today. MongoDB Hosts Supermoon Ventures localhost:nyc: Making NYC the biggest startup ecosystem in the world."
     },
     "gary_2027_01_23_build_the_ai_harness_ai_agent_hackathon_for_regulate": {
       "title": "Build The AI Harness: AI Agent Hackathon For Regulated Industries",
@@ -1196,23 +1212,6 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: The easiest way into The Builder Series. One night with founders, investors & operators from a 60,000+ member community, any stage, any sector. You leave with 1-3 warm intros, new photos, & a few new people in your corner. Thursday, January 28, 2027 6:00 PM to 9:00 PM ET Midtown Manhattan (address shared after registration) No pitch pressure: grab a ticket, come say hi. Who's coming Our events average 119 RSVPs, & 1,198 people have been to two or more. That's the stat we're proudest of: people come back. Community snapshot: 7,200+ RSVPs 5,000+ unique people 119 avg RSVPs per event 1,198 people have been to two or more Who's in the room: Founders ~52% Operators, engineers, creatives & senior professionals ~29% Investors & advisors ~19% Founder stage: ~16% idea/pre-product ~17% MVP/early product ~36% pre-seed ~20% seed ~7% Series A ~4% Series B+ Industries: 27% AI/Deep Tech 26% SaaS/B2B 16% Consumer 14% Fintech 13% Health 8% Media Investor check sizes: ~8% Who this is for Everyone. Idea-stage founders, Series B founders, angels, VCs, operators, engineers, creatives & senior professionals. If you're building something or want to be around people who are, you're in the right place. What you'll miss: Register ahead. Each night we pick just 1-2 members for the Spotlight. What you get when you sign up Small bites served mid-way through event (pictured below) Concierge check-in: A member of our team greets you, fits your wristband, & walks you through the event 1-3 warm intros to people of value, through The Builder Series network & your own intro system Photographer: Headshots, group photos, candid moments & shots at our branded backdrop Videographer: Recap footage + our founder interview Founder Spotlight (Series): Share who you are & what you're building, for reuse across all our socials An NFC digital business card upon entry, thanks to SmartCard A chance to be a booked guest on The Builder Series podcast & talk about what you're building Access to The Builder Series network & support from our network & our connections Schedule 6:00 to 7:00 PM: Arrival + Concierge Check-In 7:00 PM: Food Served 7:15 to 7:30 PM: Group Photo + Announcements 7:30 to 8:30 PM: Founder Spotlights + Interviews 7:30 to 9:00 PM: Open Networking Want the mic? Each event, we select 1-2 members to step on stage & share what they're building & how the room can support them. Grab the Spotlight Pass for up to 2 minutes on stage, professional photos & video, an interview feature, & a shout-out in our IG & LinkedIn recap. Events Partner: SmartCard. A subscription-free digital business card made from aerospace-grade titanium that instantly shares your contact info & social media with just a tap while also capturing the contact details of the person you're speaking with. More Details Every attendee needs a ticket, +1s included. Sponsorship inquiries: see contact info below. The Builder Series: A 60,000+ member community redefining what networking looks like - curating founders, operators, investors & more into intentional rooms built for experiences people remember & relationships that last. It's a direct line to the most ambitious builders, with a community that actually shows up. We've hosted 140+ events, including: Rooftop mixer series: Our signature event, 20 editions Founder & investor-led panels, curated by sector Intimate lunch & dinner events for Seed-Series B founders & investors in our network Notable events: Cliqk Launch Party w/ Ilias Anwar & Rohan Gurram (2,000+ RSVPs) $1.5M Pitch Competition with FounderSquare Find us here: Instagram LinkedIn TikTok Facebook X Website WhatsApp Broadcast Channel (Not a GC) Join The Builder Series network: Apply here or by email dylan@thebuilderseries.co For more info please message me: dylan@thebuilderseries.co, partnerships@thebuilderseries.co 917-242-2821 / Business WhatsApp Connect with Me: Join 60,000+ people shaping the future Join the Newsletter Follow the Builder Series Find me here The Builder Series: Event Disclaimer, Media Consent & Code of Conduct: Click to view By registering or attending The Builder Series event, you acknowledge that you have read, understood, & agree to abide by all policies, rules, & community standards set by The Builder Series. PLEASE NOTE: Tickets are non-refundable unless the event is canceled & not rescheduled. Refund & Transfer Policy Transfers. If you can no longer attend, you may transfer your ticket to someone else by providing the new attendee's name to the organizers. No refunds. Tickets are non-refundable. No monetary exchanges will be issued by the organizers. Event credit. If you miss an event, you may receive credit toward a future event. Credit expires 30 days after the missed event's date. Weather cancellations. If an event has to be rescheduled due to weather, you will be re-registered for the new date. Spotlight tickets. Spotlight tickets are fully non-refundable. If you can't attend, you may speak at a future event instead. Out-of-state purchases. The only refundable tickets are those purchased from outside New York, for example from Toronto, California, or Austin."
     },
-    "gary_2027_01_28_how_does_leadership_need_to_change_in_era_of_ai": {
-      "title": "How Does Leadership Need To Change In Era Of AI",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2027-01-28",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Thu, 01/28 · 6:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Manhattan Mirage, 265 W 37th St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/6hnc63v/How-Does-Leadership-Need-To-Change-In-Era-Of-AI",
-      "map": "https://maps.google.com/?q=Manhattan%20Mirage%2C%20265%20W%2037th%20St",
-      "summary": "Gary's Guide: With Barry Marshall (Founder, P5), Jennie Morawetz (CEO, SCOREalytics), Becky Case (CTO, Coventry), Virginia Maloney (Council Member)."
-    },
     "luma_2026_12_27_informationbanker_fintech_ai_networking_walk": {
       "title": "Informationbanker Fintech & AI networking walk",
       "type": "tech",
@@ -1229,6 +1228,23 @@
       "link": "https://luma.com/attqk9dy",
       "map": "https://maps.google.com/?q=15%20Broad%20St%20NYC",
       "summary": "Luma NYC: Informationbanker FinTech & AI Networking Walks, Rutger van Faassen, Benji Schwartz"
+    },
+    "luma_2027_01_03_fintech_run_coffee_with_mpr_nyc": {
+      "title": "Fintech Run & Coffee With MPR NYC!",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Sun",
+      "date": "2027-01-03",
+      "time": "2 PM",
+      "sort": 14,
+      "when": "Sun, 01/03 · 2pm",
+      "price": "Free",
+      "free": true,
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/peeryknt",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: MPR NYC, Itay Efrati, Brian Yurachek, Joseph Fleishman, Nico Lee, Lily Primamore"
     },
     "luma_2027_01_05_build_conversational_ai_agents_in_minutes_hands_on_w": {
       "title": "Build Conversational AI Agents In Minutes: Hands-On Workshop - NYC",
@@ -1280,23 +1296,6 @@
       "link": "https://luma.com/74djfp8p",
       "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
       "summary": "Luma NYC: Brits in Tech, Tori Hanson"
-    },
-    "luma_2027_01_12_b2b_ai_mixer": {
-      "title": "B2B AI Mixer",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Mon",
-      "date": "2027-01-12",
-      "time": "12 AM",
-      "sort": 0,
-      "when": "Mon, 01/12 · 12am",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/tmnqykb5",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: NYC B2B: Startup Events, NYC B2B"
     },
     "nyu_tandon_2027_01_05_instructional_tech_consultation_appointments": {
       "title": "Instructional Tech Consultation Appointments",
@@ -1500,13 +1499,13 @@
       "gary_2027_01_16_shelf_life_the_cpg_hackathon",
       "gary_2027_01_16_cold_call_the_gtm_hackathon"
     ],
+    "cluster_2027_01_22_10_am": [
+      "gary_2027_01_22_nyc_coffee_club_early_stage_b2b_founders_funders",
+      "gary_2027_01_22_base44_for_startups_launch_hack_your_startup_pitches"
+    ],
     "cluster_2027_01_24_6_pm": [
       "gary_2027_01_24_nyc_founder_reset",
       "gary_2027_01_24_founder_reset_othership_series_a_founders_only"
-    ],
-    "cluster_2027_01_28_6_pm": [
-      "gary_2027_01_28_the_builder_series_founder_investor_operator_nights",
-      "gary_2027_01_28_how_does_leadership_need_to_change_in_era_of_ai"
     ]
   }
 }
