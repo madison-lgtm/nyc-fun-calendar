@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 24, 2026, 6:42 PM EST",
+    "checked": "Dec 25, 2026, 12:27 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-24",
-        "key": "Thu",
-        "label": "Thu",
-        "date": "Dec 24"
-      },
       {
         "iso": "2026-12-25",
         "key": "Fri",
@@ -45,15 +39,15 @@
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
+      },
+      {
+        "iso": "2026-12-31",
+        "key": "Thu",
+        "label": "Thu",
+        "date": "Dec 31"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-24",
-        "key": "Thu",
-        "label": "Thu",
-        "date": "Dec 24"
-      },
       {
         "iso": "2026-12-25",
         "key": "Fri",
@@ -233,9 +227,15 @@
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 23"
+      },
+      {
+        "iso": "2027-01-24",
+        "key": "Sun",
+        "label": "Sun",
+        "date": "Jan 24"
       }
     ],
-    "todayKey": "Thu",
+    "todayKey": "Fri",
     "times": [
       "8:30 AM",
       "9 AM",
@@ -1447,6 +1447,23 @@
       "place": "NYU Tandon / Online",
       "source": "NYU Tandon",
       "link": "https://engineering.nyu.edu/events/2027/01/20/instructional-tech-consultation-appointments",
+      "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
+      "summary": "NYU Tandon: Workshop / Training"
+    },
+    "nyu_tandon_2027_01_21_instructional_tech_consultation_appointments": {
+      "title": "Instructional Tech Consultation Appointments",
+      "type": "tech",
+      "label": "Workshop / Training",
+      "day": "Thu",
+      "date": "2027-01-21",
+      "time": "12 PM",
+      "sort": 12,
+      "when": "Thu, 01/21 · 12:00 PM",
+      "price": "Free / varies",
+      "free": true,
+      "place": "NYU Tandon / Online",
+      "source": "NYU Tandon",
+      "link": "https://engineering.nyu.edu/events/2027/01/21/instructional-tech-consultation-appointments",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Workshop / Training"
     },
