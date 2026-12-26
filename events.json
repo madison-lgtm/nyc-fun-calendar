@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 25, 2026, 6:30 PM EST",
+    "checked": "Dec 26, 2026, 11:43 AM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-25",
-        "key": "Fri",
-        "label": "Fri",
-        "date": "Dec 25"
-      },
       {
         "iso": "2026-12-26",
         "key": "Sat",
@@ -45,15 +39,15 @@
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
+      },
+      {
+        "iso": "2027-01-01",
+        "key": "Fri",
+        "label": "Fri",
+        "date": "Jan 1"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-25",
-        "key": "Fri",
-        "label": "Fri",
-        "date": "Dec 25"
-      },
       {
         "iso": "2026-12-26",
         "key": "Sat",
@@ -233,9 +227,15 @@
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 24"
+      },
+      {
+        "iso": "2027-01-25",
+        "key": "Mon",
+        "label": "Mon",
+        "date": "Jan 25"
       }
     ],
-    "todayKey": "Fri",
+    "todayKey": "Sat",
     "times": [
       "8:30 AM",
       "9 AM",
@@ -248,6 +248,7 @@
       "2 PM",
       "2:30 PM",
       "3 PM",
+      "3:30 PM",
       "5 PM",
       "5:30 PM",
       "6 PM",
@@ -255,8 +256,7 @@
       "7 PM",
       "8 PM",
       "10 PM",
-      "10:30 PM",
-      "11 PM"
+      "10:30 PM"
     ]
   },
   "events": {
@@ -480,6 +480,23 @@
       "link": "https://www.garysguide.com/events/7kwh687/Fintech-Run-Coffee",
       "map": "https://maps.google.com/?q=TBA%2C%20TBA",
       "summary": "Gary's Guide: WARM YOURSELVES UP THIS JANUARY This time, we're starting our new year by bringing NYC's business, tech, & creative communities together on a morning jog, with tea & coffee served on the spot. If you're not a runner, skip straight away to the refreshments at our host venue. Whether you're building, networking, or just fulfilling your new year's resolution, we'd love to see you there! About the Organizers: MPR NYC - MPR NYC was founded to get talented folks who'd normally never cross paths with each other into the same room. Through interactive events, our vision is to create spaces where unlikely acquaintances can lead to great new opportunities for all involved. Parallel Worlds - Parallel Worlds is a connected intelligence platform that links data, space, time, & decision-making, enabling individuals & organizations to operate across every layer of their world with greater clarity & context. Through multimodal data ingestion, geospatial intelligence, & natural-language interfaces, we unify live feeds, documents, databases, & connected devices into a single, coherent intelligence layer that transforms fragmented information into actionable understanding."
+    },
+    "gary_2027_01_03_fintech_run_coffee_with_mpr_nyc": {
+      "title": "Fintech Run & Coffee With MPR NYC!",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Sun",
+      "date": "2027-01-03",
+      "time": "9 AM",
+      "sort": 9,
+      "when": "Sun, 01/03 · 9:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, The exact address shared after registration",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/5wpzge3/Fintech-Run-Coffee-With-MPR-NYC",
+      "map": "https://maps.google.com/?q=Venue%2C%20The%20exact%20address%20shared%20after%20registration",
+      "summary": "Gary's Guide: This time, we're starting our new year by bringing NYC's business, tech, & creative communities together on a morning jog, with tea & coffee served on the spot. If you're not a runner, skip straight away to the refreshments at our host venue. Whether you're building, networking, or just fulfilling your new year's resolution, we'd love to see you there!"
     },
     "gary_2027_01_06_co_working_for_social_entrepreneurs": {
       "title": "Co-Working For Social Entrepreneurs",
@@ -872,6 +889,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Marijan Cipcic (Principal Events Manager, Daytona), Mislav Ivanda (DeEx Engineer, Daytona), Mariane Bekker (Director of Developer Relations, 1Password)."
     },
+    "gary_2027_01_14_chief_of_staff_to_ai_founder_mixer_thur_jan_14": {
+      "title": "Chief of Staff to AI Founder Mixer (Thur Jan 14)",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2027-01-14",
+      "time": "6:30 PM",
+      "sort": 18.5,
+      "when": "Thu, 01/14 · 6:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/d7pq639/Chief-of-Staff-to-AI-Founder-Mixer-Thur-Jan-14",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: 2026 was a big year for the Chief of Staff role, right? Chiefs of Staff are often behind-the-scenes superstars. That is starting to change.... Cher Murphy left her Chief of Staff role this Fall to cofound All Purpose. The AI startup was recently featured in the Wall Street Journal for its $1B valuation fundraising announcement and launch. Come learn the story from Cher and connect with other CoS! Join this A Chief of Staff Mixer cohosted by David Nebinski, and Sheena Gohil and Jen Flores from Colliers, a commercial real estate services company. When: Thursday January 14th at 6:30 Agenda: 6:30 - arrival and mingling 7:00 - an interactive live A Chief of Staff podcast recording with Cher Murphy, Cofounder of All Purpose and former Chief of Staff 7:30 - activity 8:00 - mingling RSVP: This event has limited capacity - so please RSVP as soon as you can. Excited to see you on Thursday January 14th, David Nebinski, Founder of A Chief of Staff"
+    },
     "gary_2027_01_16_shelf_life_the_cpg_hackathon": {
       "title": "Shelf Life - The CPG Hackathon",
       "type": "tech",
@@ -922,6 +956,23 @@
       "link": "https://www.garysguide.com/events/y7y0kq8/Startup-Pitch-Night-5K-Cash-Prize-By-1PB-org",
       "map": "https://maps.google.com/?q=The%20Grisly%20Pear%20-%20Midtown%2C%20243%20W%2054th%20St",
       "summary": "Gary's Guide: Founders take the stage for $5K Apply to pitch! Applications close Friday, Jan 15. Special surprise guest We're opening the night with a fireside chat with a founder special guest. Announcing very soon Then, founders pitch LIVE. 6-8 founders get 3 minutes on stage plus 2 minutes of Q&A. The crowd votes, & one founder walks out with $5,000 cash. We encourage real demos. How it works: Apply to pitch Fill out the form Registering on Luma doesn't enter you to pitch. Get selected Our selection committee picks the final lineup. Not every applicant gets a slot. Selected founders are notified by email. Pitch live 3 minutes on stage at The Grisly Pear Midtown, 243 W 54th St (NOT THE NYU ONE) Audience votes Real-time votes Winner walks out with $5,000 cash, same night You should pitch if you: Are building a startup, no matter how early Have something you've been waiting to show a room full of builders Want honest feedback from real founders, not yes-men Are ready to get on stage & make your case We especially want to hear from founders from underrepresented backgrounds. Who should attend: Founders & operators Side-hustlers shipping nights & weekends Developers & technical builders Anyone curious what's actually getting built in NYC right now Free admission 21+ venue, bring ID What to expect: 5:30 PM - Doors open, mingle with the crowd 6:00 PM - Fireside chat with our surprise guest 6:30 PM - Startup pitches 7:15 PM - Live voting + winner announced, $5K handed out 7:20 PM - Networking until 8:30 PM Funded by 1PB.org (One Percent Back) Helping entrepreneurs succeed through mentorship, investment, & support. You pay it forward by donating 1% of your equity to a 501(c)(3) nonprofit dedicated to helping more entrepreneurs. In partnership with Bond AI The largest in-person AI events community. By registering, you may receive event updates & other communications from Bond AI."
+    },
+    "gary_2027_01_20_a_chief_of_staff_workshop_on_ai_wed_jan_20": {
+      "title": "A Chief of Staff Workshop on AI (Wed Jan 20)",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2027-01-20",
+      "time": "6:30 PM",
+      "sort": 18.5,
+      "when": "Wed, 01/20 · 6:30pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/goe3hg5/A-Chief-of-Staff-Workshop-on-AI-Wed-Jan-20",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Hi, I am David Nebinski, the Founder of A Chief of Staff. Come join this A Chief of Staff Workshop on AI with Town, an AI assistant. \"Come alone and leave with a new AI workflow and a new friend\" When: Wednesday January 20th at 6:30 in Flatiron Agenda: 6:30 - arrival and mingling 7:00 - activity 7:30 - an AI build session. Bring your laptop! 8:00 - mingling RSVP: This event has limited capacity - so please RSVP as soon as you can. Excited to see you on Wednesday January 20th, David Nebinski, Founder of A Chief of Staff"
     },
     "gary_2027_01_21_box_content_ai_summit": {
       "title": "Box Content & AI Summit",
@@ -1161,57 +1212,6 @@
       "map": "https://maps.google.com/?q=Whiskey%20Cellar%2C%2077%20E%207th%20St",
       "summary": "Gary's Guide: With Startup Valley."
     },
-    "gary_2027_01_28_sosv_j_starx_industrial_bio_biomanufacturing_day": {
-      "title": "SOSV J-Starx Industrial Bio & Biomanufacturing Day",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2027-01-28",
-      "time": "2 PM",
-      "sort": 14,
-      "when": "Thu, 01/28 · 2:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/jb94r92/SOSV-J-Starx-Industrial-Bio-Biomanufacturing-Day",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Coppelia Marincovic (Syensqo Ventures) & Alex Hall-Daniels (SOSV NY) + demos by Atierra, BioPhenolics, bitBiome, Fermelanta, Miibio, Teraform."
-    },
-    "gary_2027_01_28_ny_data_engg_meetup": {
-      "title": "NY Data Engg Meetup",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2027-01-28",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Thu, 01/28 · 5:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, 233 Spring St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/vakajer/NY-Data-Engg-Meetup",
-      "map": "https://maps.google.com/?q=Venue%2C%20233%20Spring%20St",
-      "summary": "Gary's Guide: With Modal & ClickHouse."
-    },
-    "gary_2027_01_28_the_builder_series_founder_investor_operator_nights": {
-      "title": "The Builder Series - Founder, Investor & Operator Nights",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2027-01-28",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Thu, 01/28 · 6:00pm",
-      "price": "$25",
-      "free": false,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/e7e9yfq/The-Builder-Series-Founder-Investor-Operator-Nights",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: The easiest way into The Builder Series. One night with founders, investors & operators from a 60,000+ member community, any stage, any sector. You leave with 1-3 warm intros, new photos, & a few new people in your corner. Thursday, January 28, 2027 6:00 PM to 9:00 PM ET Midtown Manhattan (address shared after registration) No pitch pressure: grab a ticket, come say hi. Who's coming Our events average 119 RSVPs, & 1,198 people have been to two or more. That's the stat we're proudest of: people come back. Community snapshot: 7,200+ RSVPs 5,000+ unique people 119 avg RSVPs per event 1,198 people have been to two or more Who's in the room: Founders ~52% Operators, engineers, creatives & senior professionals ~29% Investors & advisors ~19% Founder stage: ~16% idea/pre-product ~17% MVP/early product ~36% pre-seed ~20% seed ~7% Series A ~4% Series B+ Industries: 27% AI/Deep Tech 26% SaaS/B2B 16% Consumer 14% Fintech 13% Health 8% Media Investor check sizes: ~8% Who this is for Everyone. Idea-stage founders, Series B founders, angels, VCs, operators, engineers, creatives & senior professionals. If you're building something or want to be around people who are, you're in the right place. What you'll miss: Register ahead. Each night we pick just 1-2 members for the Spotlight. What you get when you sign up Small bites served mid-way through event (pictured below) Concierge check-in: A member of our team greets you, fits your wristband, & walks you through the event 1-3 warm intros to people of value, through The Builder Series network & your own intro system Photographer: Headshots, group photos, candid moments & shots at our branded backdrop Videographer: Recap footage + our founder interview Founder Spotlight (Series): Share who you are & what you're building, for reuse across all our socials An NFC digital business card upon entry, thanks to SmartCard A chance to be a booked guest on The Builder Series podcast & talk about what you're building Access to The Builder Series network & support from our network & our connections Schedule 6:00 to 7:00 PM: Arrival + Concierge Check-In 7:00 PM: Food Served 7:15 to 7:30 PM: Group Photo + Announcements 7:30 to 8:30 PM: Founder Spotlights + Interviews 7:30 to 9:00 PM: Open Networking Want the mic? Each event, we select 1-2 members to step on stage & share what they're building & how the room can support them. Grab the Spotlight Pass for up to 2 minutes on stage, professional photos & video, an interview feature, & a shout-out in our IG & LinkedIn recap. Events Partner: SmartCard. A subscription-free digital business card made from aerospace-grade titanium that instantly shares your contact info & social media with just a tap while also capturing the contact details of the person you're speaking with. More Details Every attendee needs a ticket, +1s included. Sponsorship inquiries: see contact info below. The Builder Series: A 60,000+ member community redefining what networking looks like - curating founders, operators, investors & more into intentional rooms built for experiences people remember & relationships that last. It's a direct line to the most ambitious builders, with a community that actually shows up. We've hosted 140+ events, including: Rooftop mixer series: Our signature event, 20 editions Founder & investor-led panels, curated by sector Intimate lunch & dinner events for Seed-Series B founders & investors in our network Notable events: Cliqk Launch Party w/ Ilias Anwar & Rohan Gurram (2,000+ RSVPs) $1.5M Pitch Competition with FounderSquare Find us here: Instagram LinkedIn TikTok Facebook X Website WhatsApp Broadcast Channel (Not a GC) Join The Builder Series network: Apply here or by email dylan@thebuilderseries.co For more info please message me: dylan@thebuilderseries.co, partnerships@thebuilderseries.co 917-242-2821 / Business WhatsApp Connect with Me: Join 60,000+ people shaping the future Join the Newsletter Follow the Builder Series Find me here The Builder Series: Event Disclaimer, Media Consent & Code of Conduct: Click to view By registering or attending The Builder Series event, you acknowledge that you have read, understood, & agree to abide by all policies, rules, & community standards set by The Builder Series. PLEASE NOTE: Tickets are non-refundable unless the event is canceled & not rescheduled. Refund & Transfer Policy Transfers. If you can no longer attend, you may transfer your ticket to someone else by providing the new attendee's name to the organizers. No refunds. Tickets are non-refundable. No monetary exchanges will be issued by the organizers. Event credit. If you miss an event, you may receive credit toward a future event. Credit expires 30 days after the missed event's date. Weather cancellations. If an event has to be rescheduled due to weather, you will be re-registered for the new date. Spotlight tickets. Spotlight tickets are fully non-refundable. If you can't attend, you may speak at a future event instead. Out-of-state purchases. The only refundable tickets are those purchased from outside New York, for example from Toronto, California, or Austin."
-    },
     "luma_2026_12_27_informationbanker_fintech_ai_networking_walk": {
       "title": "Informationbanker Fintech & AI networking walk",
       "type": "tech",
@@ -1228,23 +1228,6 @@
       "link": "https://luma.com/attqk9dy",
       "map": "https://maps.google.com/?q=15%20Broad%20St%20NYC",
       "summary": "Luma NYC: Informationbanker FinTech & AI Networking Walks, Rutger van Faassen, Benji Schwartz"
-    },
-    "luma_2027_01_03_fintech_run_coffee_with_mpr_nyc": {
-      "title": "Fintech Run & Coffee With MPR NYC!",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Sun",
-      "date": "2027-01-03",
-      "time": "2 PM",
-      "sort": 14,
-      "when": "Sun, 01/03 · 2pm",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/peeryknt",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: MPR NYC, Itay Efrati, Brian Yurachek, Joseph Fleishman, Nico Lee, Lily Primamore"
     },
     "luma_2027_01_05_build_conversational_ai_agents_in_minutes_hands_on_w": {
       "title": "Build Conversational AI Agents In Minutes: Hands-On Workshop - NYC",
@@ -1279,23 +1262,6 @@
       "link": "https://luma.com/2ad2xzcw",
       "map": "https://maps.google.com/?q=Community%20Classrooms%20at%20Pier%2057%20NYC",
       "summary": "Luma NYC: AI Velocity Trading, AI Velocity Trading"
-    },
-    "luma_2027_01_11_brits_in_tech_startups_happy_hour": {
-      "title": "Brits in Tech & Startups - Happy Hour",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Mon",
-      "date": "2027-01-11",
-      "time": "11 PM",
-      "sort": 23,
-      "when": "Mon, 01/11 · 11pm",
-      "price": "Free",
-      "free": true,
-      "place": "New York, NY",
-      "source": "Luma NYC",
-      "link": "https://luma.com/74djfp8p",
-      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
-      "summary": "Luma NYC: Brits in Tech, Tori Hanson"
     },
     "nyu_tandon_2027_01_05_instructional_tech_consultation_appointments": {
       "title": "Instructional Tech Consultation Appointments",
@@ -1483,6 +1449,23 @@
       "link": "https://jerseycityculture.org/event/loews-theatre-opening-gala-2027-at-mjch/",
       "map": "https://maps.google.com/?q=Museum%20of%20Jersey%20City%20History%2C%20298%20Academy%20St.%2C%20Jersey%20City%2C%20NJ",
       "summary": "Official Jersey City Cultural Affairs listing. Categories: Apple Tree House Community History What's Coming Up?."
+    },
+    "jc_culture_45929_2027_01_26_egypt_flag_raising_ceremony_2027": {
+      "title": "Egypt Flag Raising Ceremony 2027",
+      "type": "art",
+      "label": "Art / Culture",
+      "day": "Tue",
+      "date": "2027-01-26",
+      "time": "3:30 PM",
+      "sort": 15.5,
+      "when": "Tue, 01/26 · 3:30pm",
+      "price": "Free / varies",
+      "free": true,
+      "place": "City Hall Council Chambers, 280 Grove Street, 2nd Floor, Jersey City, NJ",
+      "source": "Jersey City Cultural Affairs",
+      "link": "https://jerseycityculture.org/event/egypt-flag-raising-ceremony-2027/",
+      "map": "https://maps.google.com/?q=City%20Hall%20Council%20Chambers%2C%20280%20Grove%20Street%2C%202nd%20Floor%2C%20Jersey%20City%2C%20NJ",
+      "summary": "Official Jersey City Cultural Affairs listing. Categories: City Hall Events Community What's Coming Up?."
     }
   },
   "clusters": {
@@ -1494,6 +1477,10 @@
     "cluster_2026_06_11_12_pm": [
       "juggling",
       "ted_rosenthal"
+    ],
+    "cluster_2027_01_03_9_am": [
+      "gary_2027_01_03_fintech_run_coffee",
+      "gary_2027_01_03_fintech_run_coffee_with_mpr_nyc"
     ],
     "cluster_2027_01_07_6_pm": [
       "gary_2027_01_07_the_builder_series",
