@@ -1,6 +1,6 @@
 {
   "meta": {
-    "checked": "Dec 27, 2026, 12:12 PM EST",
+    "checked": "Dec 27, 2026, 6:09 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
@@ -248,13 +248,11 @@
       "2 PM",
       "2:30 PM",
       "3 PM",
-      "3:30 PM",
       "5 PM",
       "5:30 PM",
       "6 PM",
       "6:30 PM",
       "7 PM",
-      "8 PM",
       "10:30 PM"
     ]
   },
@@ -1194,23 +1192,6 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Coppelia Marincovic (Syensqo Ventures) & Alex Hall-Daniels (SOSV NY) + demos by Atierra, BioPhenolics, bitBiome, Fermelanta, Miibio, Teraform."
     },
-    "luma_2026_12_27_informationbanker_fintech_ai_networking_walk": {
-      "title": "Informationbanker Fintech & AI networking walk",
-      "type": "tech",
-      "label": "Tech / AI",
-      "day": "Sun",
-      "date": "2026-12-27",
-      "time": "8 PM",
-      "sort": 20,
-      "when": "Sun, 12/27 · 8pm",
-      "price": "Free",
-      "free": true,
-      "place": "15 Broad St",
-      "source": "Luma NYC",
-      "link": "https://luma.com/attqk9dy",
-      "map": "https://maps.google.com/?q=15%20Broad%20St%20NYC",
-      "summary": "Luma NYC: Informationbanker FinTech & AI Networking Walks, Rutger van Faassen, Benji Schwartz"
-    },
     "luma_2027_01_03_fintech_run_coffee_with_mpr_nyc": {
       "title": "Fintech Run & Coffee With MPR NYC!",
       "type": "startup",
@@ -1414,40 +1395,6 @@
       "link": "https://engineering.nyu.edu/events/2027/01/21/instructional-tech-consultation-appointments",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Workshop / Training"
-    },
-    "jc_culture_45927_2027_01_15_loew_s_theatre_opening_gala_2027_at_mjch": {
-      "title": "Loew’s Theatre Opening Gala 2027 at MJCH",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Fri",
-      "date": "2027-01-15",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Fri, 01/15 · 6pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "Museum of Jersey City History, 298 Academy St., Jersey City, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/loews-theatre-opening-gala-2027-at-mjch/",
-      "map": "https://maps.google.com/?q=Museum%20of%20Jersey%20City%20History%2C%20298%20Academy%20St.%2C%20Jersey%20City%2C%20NJ",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: Apple Tree House Community History What's Coming Up?."
-    },
-    "jc_culture_45929_2027_01_26_egypt_flag_raising_ceremony_2027": {
-      "title": "Egypt Flag Raising Ceremony 2027",
-      "type": "art",
-      "label": "Art / Culture",
-      "day": "Tue",
-      "date": "2027-01-26",
-      "time": "3:30 PM",
-      "sort": 15.5,
-      "when": "Tue, 01/26 · 3:30pm",
-      "price": "Free / varies",
-      "free": true,
-      "place": "City Hall Council Chambers, 280 Grove Street, 2nd Floor, Jersey City, NJ",
-      "source": "Jersey City Cultural Affairs",
-      "link": "https://jerseycityculture.org/event/egypt-flag-raising-ceremony-2027/",
-      "map": "https://maps.google.com/?q=City%20Hall%20Council%20Chambers%2C%20280%20Grove%20Street%2C%202nd%20Floor%2C%20Jersey%20City%2C%20NJ",
-      "summary": "Official Jersey City Cultural Affairs listing. Categories: City Hall Events Community What's Coming Up?."
     }
   },
   "clusters": {
