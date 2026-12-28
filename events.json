@@ -1,15 +1,9 @@
 {
   "meta": {
-    "checked": "Dec 27, 2026, 6:09 PM EST",
+    "checked": "Dec 28, 2026, 4:16 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
-      {
-        "iso": "2026-12-27",
-        "key": "Sun",
-        "label": "Sun",
-        "date": "Dec 27"
-      },
       {
         "iso": "2026-12-28",
         "key": "Mon",
@@ -45,15 +39,15 @@
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
+      },
+      {
+        "iso": "2027-01-03",
+        "key": "Sun",
+        "label": "Sun",
+        "date": "Jan 3"
       }
     ],
     "monthDays": [
-      {
-        "iso": "2026-12-27",
-        "key": "Sun",
-        "label": "Sun",
-        "date": "Dec 27"
-      },
       {
         "iso": "2026-12-28",
         "key": "Mon",
@@ -233,9 +227,15 @@
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 26"
+      },
+      {
+        "iso": "2027-01-27",
+        "key": "Wed",
+        "label": "Wed",
+        "date": "Jan 27"
       }
     ],
-    "todayKey": "Sun",
+    "todayKey": "Mon",
     "times": [
       "8:30 AM",
       "9 AM",
@@ -248,6 +248,7 @@
       "2 PM",
       "2:30 PM",
       "3 PM",
+      "3:30 PM",
       "5 PM",
       "5:30 PM",
       "6 PM",
@@ -474,9 +475,9 @@
       "free": true,
       "place": "Venue, To Be Announced",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/7kwh687/Fintech-Run-Coffee",
+      "link": "https://www.garysguide.com/events/5wpzge3/Fintech-Run-Coffee",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: WARM YOURSELVES UP THIS JANUARY This time, we're starting our new year by bringing NYC's business, tech, & creative communities together on a morning jog, with tea & coffee served on the spot. If you're not a runner, skip straight away to the refreshments at our host venue. Whether you're building, networking, or just fulfilling your new year's resolution, we'd love to see you there! About the Organizers: MPR NYC - MPR NYC was founded to get talented folks who'd normally never cross paths with each other into the same room. Through interactive events, our vision is to create spaces where unlikely acquaintances can lead to great new opportunities for all involved. Parallel Worlds - Parallel Worlds is a connected intelligence platform that links data, space, time, & decision-making, enabling individuals & organizations to operate across every layer of their world with greater clarity & context. Through multimodal data ingestion, geospatial intelligence, & natural-language interfaces, we unify live feeds, documents, databases, & connected devices into a single, coherent intelligence layer that transforms fragmented information into actionable understanding."
+      "summary": "Gary's Guide: With MPR NYC."
     },
     "gary_2027_01_06_co_working_for_social_entrepreneurs": {
       "title": "Co-Working For Social Entrepreneurs",
@@ -1192,6 +1193,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Coppelia Marincovic (Syensqo Ventures) & Alex Hall-Daniels (SOSV NY) + demos by Atierra, BioPhenolics, bitBiome, Fermelanta, Miibio, Teraform."
     },
+    "gary_2027_01_28_ny_data_engg_meetup": {
+      "title": "NY Data Engg Meetup",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2027-01-28",
+      "time": "5 PM",
+      "sort": 17,
+      "when": "Thu, 01/28 · 5:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, 233 Spring St",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/vakajer/NY-Data-Engg-Meetup",
+      "map": "https://maps.google.com/?q=Venue%2C%20233%20Spring%20St",
+      "summary": "Gary's Guide: With Modal & ClickHouse."
+    },
     "luma_2027_01_03_fintech_run_coffee_with_mpr_nyc": {
       "title": "Fintech Run & Coffee With MPR NYC!",
       "type": "startup",
@@ -1395,6 +1413,40 @@
       "link": "https://engineering.nyu.edu/events/2027/01/21/instructional-tech-consultation-appointments",
       "map": "https://maps.google.com/?q=NYU+Tandon+School+of+Engineering",
       "summary": "NYU Tandon: Workshop / Training"
+    },
+    "jc_culture_45927_2027_01_15_loew_s_theatre_opening_gala_2027_at_mjch": {
+      "title": "Loew’s Theatre Opening Gala 2027 at MJCH",
+      "type": "art",
+      "label": "Art / Culture",
+      "day": "Fri",
+      "date": "2027-01-15",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Fri, 01/15 · 6pm",
+      "price": "Free / varies",
+      "free": true,
+      "place": "Museum of Jersey City History, 298 Academy St., Jersey City, NJ",
+      "source": "Jersey City Cultural Affairs",
+      "link": "https://jerseycityculture.org/event/loews-theatre-opening-gala-2027-at-mjch/",
+      "map": "https://maps.google.com/?q=Museum%20of%20Jersey%20City%20History%2C%20298%20Academy%20St.%2C%20Jersey%20City%2C%20NJ",
+      "summary": "Official Jersey City Cultural Affairs listing. Categories: Apple Tree House Community History What's Coming Up?."
+    },
+    "jc_culture_45929_2027_01_26_egypt_flag_raising_ceremony_2027": {
+      "title": "Egypt Flag Raising Ceremony 2027",
+      "type": "art",
+      "label": "Art / Culture",
+      "day": "Tue",
+      "date": "2027-01-26",
+      "time": "3:30 PM",
+      "sort": 15.5,
+      "when": "Tue, 01/26 · 3:30pm",
+      "price": "Free / varies",
+      "free": true,
+      "place": "City Hall Council Chambers, 280 Grove Street, 2nd Floor, Jersey City, NJ",
+      "source": "Jersey City Cultural Affairs",
+      "link": "https://jerseycityculture.org/event/egypt-flag-raising-ceremony-2027/",
+      "map": "https://maps.google.com/?q=City%20Hall%20Council%20Chambers%2C%20280%20Grove%20Street%2C%202nd%20Floor%2C%20Jersey%20City%2C%20NJ",
+      "summary": "Official Jersey City Cultural Affairs listing. Categories: City Hall Events Community What's Coming Up?."
     }
   },
   "clusters": {
