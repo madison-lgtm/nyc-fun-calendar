@@ -1,241 +1,241 @@
 {
   "meta": {
-    "checked": "Dec 29, 2026, 7:56 PM EST",
+    "checked": "Dec 30, 2026, 6:04 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
         "iso": "2026-12-30",
-        "key": "Tue",
-        "label": "Tue",
-        "date": "Dec 29"
-      },
-      {
-        "iso": "2026-12-31",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2026-12-31",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
+      },
+      {
+        "iso": "2027-01-05",
+        "key": "Tue",
+        "label": "Tue",
+        "date": "Jan 5"
       }
     ],
     "monthDays": [
       {
         "iso": "2026-12-30",
-        "key": "Tue",
-        "label": "Tue",
-        "date": "Dec 29"
-      },
-      {
-        "iso": "2026-12-31",
         "key": "Wed",
         "label": "Wed",
         "date": "Dec 30"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2026-12-31",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-05",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-06",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-07",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-08",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-09",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-10",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-12",
+        "iso": "2027-01-11",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
       },
       {
-        "iso": "2027-01-13",
+        "iso": "2027-01-12",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 12"
       },
       {
-        "iso": "2027-01-14",
+        "iso": "2027-01-13",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 13"
       },
       {
-        "iso": "2027-01-15",
+        "iso": "2027-01-14",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 14"
       },
       {
-        "iso": "2027-01-16",
+        "iso": "2027-01-15",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 15"
       },
       {
-        "iso": "2027-01-17",
+        "iso": "2027-01-16",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 16"
       },
       {
-        "iso": "2027-01-18",
+        "iso": "2027-01-17",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 17"
       },
       {
-        "iso": "2027-01-19",
+        "iso": "2027-01-18",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 18"
       },
       {
-        "iso": "2027-01-20",
+        "iso": "2027-01-19",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 19"
       },
       {
-        "iso": "2027-01-21",
+        "iso": "2027-01-20",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 20"
       },
       {
-        "iso": "2027-01-22",
+        "iso": "2027-01-21",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 21"
       },
       {
-        "iso": "2027-01-23",
+        "iso": "2027-01-22",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 22"
       },
       {
-        "iso": "2027-01-24",
+        "iso": "2027-01-23",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 23"
       },
       {
-        "iso": "2027-01-25",
+        "iso": "2027-01-24",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 24"
       },
       {
-        "iso": "2027-01-26",
+        "iso": "2027-01-25",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 25"
       },
       {
-        "iso": "2027-01-27",
+        "iso": "2027-01-26",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 26"
       },
       {
-        "iso": "2027-01-28",
+        "iso": "2027-01-27",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 27"
       },
       {
-        "iso": "2027-01-29",
+        "iso": "2027-01-28",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 28"
+      },
+      {
+        "iso": "2027-01-29",
+        "key": "Fri",
+        "label": "Fri",
+        "date": "Jan 29"
       }
     ],
-    "todayKey": "Tue",
+    "todayKey": "Wed",
     "times": [
       "8:30 AM",
       "9 AM",
@@ -254,6 +254,7 @@
       "6 PM",
       "6:30 PM",
       "7 PM",
+      "9 PM",
       "10:30 PM"
     ]
   },
@@ -445,23 +446,6 @@
       "summary": "The Skint lists Bryant Park's Friday Picnic Performances program with WMI.",
       "date": "2026-06-12"
     },
-    "gary_2026_12_29_founder_funder_or_just_finder": {
-      "title": "Founder, Funder, Or Just Finder",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Tue",
-      "date": "2026-12-29",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Tue, 12/29 · 5:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Union Pool, 484 Union Ave",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/54rath4/Founder-Funder-Or-Just-Finder",
-      "map": "https://maps.google.com/?q=Union%20Pool%2C%20484%20Union%20Ave",
-      "summary": "Gary's Guide: One more room before 2027.Come with the one thing you want done in January: a hire, a raise, a first customer. Say it out loud to the people you meet. That's what this room is for.Founder, Funder, Or Just Finder is a casual mixer for NYC founders, investors & operators. This is the sixth room this year, & the last five drew 120 to 290 RSVPs each. No panels, no pitches, no lanyards.Tuesday, Dec 29, 5 to 8 PM at Union Pool in Williamsburg. Free, approval required."
-    },
     "gary_2027_01_03_fintech_run_coffee": {
       "title": "Fintech Run & Coffee",
       "type": "startup",
@@ -478,6 +462,23 @@
       "link": "https://www.garysguide.com/events/5wpzge3/Fintech-Run-Coffee",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With MPR NYC."
+    },
+    "gary_2027_01_05_stamford_ai_meetup_demo_night_8_w_the_ai_collective": {
+      "title": "Stamford AI Meetup - Demo Night 8 (w/ The AI Collective)",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2027-01-05",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Tue, 01/05 · 6:00pm",
+      "price": "$12",
+      "free": false,
+      "place": "Point Cafè, 2200 Atlantic St, CT",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/ahduppc/Stamford-AI-Meetup-Demo-Night-8-w-The-AI-Collective",
+      "map": "https://maps.google.com/?q=Point%20Caf%C3%A8%2C%202200%20Atlantic%20St%2C%20CT",
+      "summary": "Gary's Guide: Demos by Lusena, farm2.me and valuenest.ai."
     },
     "gary_2027_01_06_co_working_for_social_entrepreneurs": {
       "title": "Co-Working For Social Entrepreneurs",
@@ -836,6 +837,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20526%20Hudson%20St",
       "summary": "Gary's Guide: With Michele Kotler (Founder, CWP), Katie Manderfield (Founder, Anew)."
     },
+    "gary_2027_01_14_vibin_out_mornin_ai_collective_stamford_w_the_ai_col": {
+      "title": "Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collective",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Thu",
+      "date": "2027-01-14",
+      "time": "10 AM",
+      "sort": 10,
+      "when": "Thu, 01/14 · 10:00am",
+      "price": "Free",
+      "free": true,
+      "place": "Shippan Landing, 262 Harbor Dr, 1st Fl, Stamford",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/8edjbo6/Vibin-Out-Mornin-AI-Collective-Stamford-w-The-AI-Collective",
+      "map": "https://maps.google.com/?q=Shippan%20Landing%2C%20262%20Harbor%20Dr%2C%201st%20Fl%2C%20Stamford",
+      "summary": "Gary's Guide: This isn't a workshop. It's not a demo. Vibin' Out is a shared space for people who want to actually build with AI-vibe coding, code agents, or even OpenClaw running quietly in the background. Join us every 2nd Thursday of the month for coffee, community & vibe coding. Bring a project. Join someone else's. Or sit, code, & maybe let OpenClaw do whatever the heck it wants to do, all while you stay in flow. No structure, no slides-just builders vibing together in the real world. The AI Collective is a global non-profit building the human layer for the AI era. We unite 200,000+ leaders, builders, & stakeholders across 100+ forums worldwide to democratize the frontier, build trust, & coordinate how society navigates the rapid acceleration of technological progress. All attendees & organizers at events affiliated with The AI Collective agree to our privacy policy & are subject to our code of conduct."
+    },
     "gary_2027_01_14_ai_ml_lecture": {
       "title": "AI/ML Lecture",
       "type": "tech",
@@ -921,6 +939,23 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Every company runs on pipeline, & most of it is still built by hand: lead lists in spreadsheets, forty LinkedIn tabs, follow-ups that never get sent. This time, the agents do the selling. Cold Call is a one-day, in-person hackathon for founders, engineers & builders who want to build the future of how companies find & win customers. Show up Saturday morning & leave with a working product. Problem Statement Sales & marketing are being rebuilt around agents. AI can now find buyers, research accounts & write the first message, & every GTM team is racing to work this way. Build for the seller, the marketer, or the team that runs the pipeline. The Challenge Theme Find the buyer: agents that spot buying signals & build lead lists worth calling Know the account: research any prospect in minutes, not hours Start the conversation: personalized outreach across email, LinkedIn & voice Watch the market: track competitor pricing, launches & hiring as it happens Run the pipeline: CRM updates, follow-ups & forecasts that keep themselves current Schedule 9:00 AM: Check-in & breakfast 10:00 AM: Kickoff & partner demos 10:30 AM: Start building 1:00 PM: Lunch 4:00 PM: Teams demo to judges 5:00 PM: Top 5 teams pitch to the room 5:45 PM: Winners announced What to Expect Problem tracks sent out ahead of time, so you can show up with a plan Live product demos from our partners at kickoff Live pitch workshop by a top 50 NSDA speaker About six hours of focused building Teams of up to four, or build solo Team matching if you're coming alone Demos to judges, with the top 5 teams pitching to everyone Prizes Overall Winner: Cash Prizes Best Content: a cash prize for the best LinkedIn or X post about your build that tags our partners Judges TBD Who Should Attend Founders & aspiring founders Anyone who has worked in sales, marketing, growth or RevOps Engineers (full stack, backend, frontend, AI) Designers & product people Builders who like shipping fast You don't need a finished idea. Just show up ready to build. Sponsors TBD Hosts localhost:nyc: Make NYC the biggest startup ecosystem in the world. Micro: One API key that connects your agent to 120+ sales, marketing, data & scraping tools. Pay as you go."
     },
+    "gary_2027_01_19_junto_founder_dinner": {
+      "title": "Junto Founder Dinner",
+      "type": "startup",
+      "label": "Startup / Business",
+      "day": "Tue",
+      "date": "2027-01-19",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Tue, 01/19 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/b2crhlq/Junto-Founder-Dinner",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: With Andrew Yeung (Founder, Fibe)."
+    },
     "gary_2027_01_20_startup_pitch_night": {
       "title": "Startup Pitch Night",
       "type": "startup",
@@ -937,6 +972,23 @@
       "link": "https://www.garysguide.com/events/y7y0kq8/Startup-Pitch-Night",
       "map": "https://maps.google.com/?q=The%20Grisly%20Pear%2C%20243%20W%2054th%20St",
       "summary": "Gary's Guide: $5K cash prize by 1PB.org."
+    },
+    "gary_2027_01_20_creative_ai_january_forum": {
+      "title": "Creative AI January Forum",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Wed",
+      "date": "2027-01-20",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Wed, 01/20 · 6:00pm",
+      "price": "Free",
+      "free": true,
+      "place": "Venue, To Be Announced",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/8zc49ba/Creative-AI-January-Forum",
+      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
+      "summary": "Gary's Guide: Come meet the artists & engineers making films, music, & visual art with AI at our first NYC Creative AI forum of 2027. In short talks & live demos, speakers will show us a piece of work & walk through how they made it. Bring your questions & stick around afterward to meet other people working on similar projects. We'll announce the speakers & venue soon. Have a project you'd like to show? Apply to speak at an upcoming forum. Watch past talks on filmmaking, live visuals, music, & more. In partnership with Bond AI, the largest in-person AI events community. By registering, you may receive event updates & other communications from Bond AI."
     },
     "gary_2027_01_20_chief_of_staff_workshop_on_ai": {
       "title": "Chief Of Staff Workshop On AI",
@@ -1159,56 +1211,22 @@
       "map": "https://maps.google.com/?q=PubKey%20Bitcoin%20Bar%2C%2085%20Washington%20Pl",
       "summary": "Gary's Guide: With Anand Raj (NYC Memo), Arushi Sharma (Columbia SIPA)."
     },
-    "gary_2027_01_27_startup_pitch_mixer": {
-      "title": "Startup Pitch Mixer",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Wed",
-      "date": "2027-01-27",
-      "time": "6 PM",
-      "sort": 18,
-      "when": "Wed, 01/27 · 6:00pm",
-      "price": "$22",
-      "free": false,
-      "place": "Whiskey Cellar, 77 E 7th St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/nyodla2/Startup-Pitch-Mixer",
-      "map": "https://maps.google.com/?q=Whiskey%20Cellar%2C%2077%20E%207th%20St",
-      "summary": "Gary's Guide: With Startup Valley."
-    },
-    "gary_2027_01_28_sosv_j_starx_industrial_bio_biomanufacturing_day": {
-      "title": "SOSV J-Starx Industrial Bio & Biomanufacturing Day",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Thu",
-      "date": "2027-01-28",
-      "time": "2 PM",
-      "sort": 14,
-      "when": "Thu, 01/28 · 2:00pm",
-      "price": "Free",
-      "free": true,
-      "place": "Venue, To Be Announced",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/jb94r92/SOSV-J-Starx-Industrial-Bio-Biomanufacturing-Day",
-      "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Coppelia Marincovic (Syensqo Ventures) & Alex Hall-Daniels (SOSV NY) + demos by Atierra, BioPhenolics, bitBiome, Fermelanta, Miibio, Teraform."
-    },
-    "gary_2027_01_28_ny_data_engg_meetup": {
-      "title": "NY Data Engg Meetup",
+    "luma_2027_01_02_codex_community_meetup_new_york_city": {
+      "title": "Codex Community Meetup – New York City",
       "type": "tech",
       "label": "Tech / AI",
-      "day": "Thu",
-      "date": "2027-01-28",
-      "time": "5 PM",
-      "sort": 17,
-      "when": "Thu, 01/28 · 5:00pm",
+      "day": "Sat",
+      "date": "2027-01-02",
+      "time": "9 PM",
+      "sort": 21,
+      "when": "Sat, 01/02 · 9pm",
       "price": "Free",
       "free": true,
-      "place": "Venue, 233 Spring St",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/vakajer/NY-Data-Engg-Meetup",
-      "map": "https://maps.google.com/?q=Venue%2C%20233%20Spring%20St",
-      "summary": "Gary's Guide: With Modal & ClickHouse."
+      "place": "New York, NY",
+      "source": "Luma NYC",
+      "link": "https://luma.com/42dph9q2",
+      "map": "https://maps.google.com/?q=New%20York%2C%20NY%20NYC",
+      "summary": "Luma NYC: Codex Community Events, Iz Tecum"
     },
     "luma_2027_01_03_fintech_run_coffee_with_mpr_nyc": {
       "title": "Fintech Run & Coffee With MPR NYC!",
