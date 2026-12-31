@@ -1,241 +1,241 @@
 {
   "meta": {
-    "checked": "Dec 30, 2026, 7:35 PM EST",
+    "checked": "Dec 31, 2026, 1:19 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
         "iso": "2026-12-31",
-        "key": "Wed",
-        "label": "Wed",
-        "date": "Dec 30"
-      },
-      {
-        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-05",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
+      },
+      {
+        "iso": "2027-01-06",
+        "key": "Wed",
+        "label": "Wed",
+        "date": "Jan 6"
       }
     ],
     "monthDays": [
       {
         "iso": "2026-12-31",
-        "key": "Wed",
-        "label": "Wed",
-        "date": "Dec 30"
-      },
-      {
-        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-01",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-02",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-03",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-04",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-05",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-06",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-07",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-08",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-09",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-10",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-12",
+        "iso": "2027-01-11",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
       },
       {
-        "iso": "2027-01-13",
+        "iso": "2027-01-12",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 12"
       },
       {
-        "iso": "2027-01-14",
+        "iso": "2027-01-13",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 13"
       },
       {
-        "iso": "2027-01-15",
+        "iso": "2027-01-14",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 14"
       },
       {
-        "iso": "2027-01-16",
+        "iso": "2027-01-15",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 15"
       },
       {
-        "iso": "2027-01-17",
+        "iso": "2027-01-16",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 16"
       },
       {
-        "iso": "2027-01-18",
+        "iso": "2027-01-17",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 17"
       },
       {
-        "iso": "2027-01-19",
+        "iso": "2027-01-18",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 18"
       },
       {
-        "iso": "2027-01-20",
+        "iso": "2027-01-19",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 19"
       },
       {
-        "iso": "2027-01-21",
+        "iso": "2027-01-20",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 20"
       },
       {
-        "iso": "2027-01-22",
+        "iso": "2027-01-21",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 21"
       },
       {
-        "iso": "2027-01-23",
+        "iso": "2027-01-22",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 22"
       },
       {
-        "iso": "2027-01-24",
+        "iso": "2027-01-23",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 23"
       },
       {
-        "iso": "2027-01-25",
+        "iso": "2027-01-24",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 24"
       },
       {
-        "iso": "2027-01-26",
+        "iso": "2027-01-25",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 25"
       },
       {
-        "iso": "2027-01-27",
+        "iso": "2027-01-26",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 26"
       },
       {
-        "iso": "2027-01-28",
+        "iso": "2027-01-27",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 27"
       },
       {
-        "iso": "2027-01-29",
+        "iso": "2027-01-28",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 28"
       },
       {
-        "iso": "2027-01-30",
+        "iso": "2027-01-29",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 29"
+      },
+      {
+        "iso": "2027-01-30",
+        "key": "Sat",
+        "label": "Sat",
+        "date": "Jan 30"
       }
     ],
-    "todayKey": "Wed",
+    "todayKey": "Thu",
     "times": [
       "8:30 AM",
       "9 AM",
@@ -463,8 +463,8 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With MPR NYC."
     },
-    "gary_2027_01_05_stamford_ai_meetup_demo_night_8_w_the_ai_collective": {
-      "title": "Stamford AI Meetup - Demo Night 8 (w/ The AI Collective)",
+    "gary_2027_01_05_stamford_ai_meetup_demo_night": {
+      "title": "Stamford AI Meetup - Demo Night",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Tue",
@@ -472,13 +472,13 @@
       "time": "6 PM",
       "sort": 18,
       "when": "Tue, 01/05 · 6:00pm",
-      "price": "$12",
+      "price": "Varies",
       "free": false,
-      "place": "Point Cafè, 2200 Atlantic St, CT",
+      "place": "Point Cafe, 2200 Atlantic St, Stamford",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/ahduppc/Stamford-AI-Meetup-Demo-Night-8-w-The-AI-Collective",
-      "map": "https://maps.google.com/?q=Point%20Caf%C3%A8%2C%202200%20Atlantic%20St%2C%20CT",
-      "summary": "Gary's Guide: Demos by Lusena, farm2.me and valuenest.ai."
+      "link": "https://www.garysguide.com/events/ahduppc/Stamford-AI-Meetup-Demo-Night",
+      "map": "https://maps.google.com/?q=Point%20Cafe%2C%202200%20Atlantic%20St%2C%20Stamford",
+      "summary": "Gary's Guide: Demos by Lusena, Farm2, Value Nest AI."
     },
     "gary_2027_01_06_co_working_for_social_entrepreneurs": {
       "title": "Co-Working For Social Entrepreneurs",
@@ -717,6 +717,23 @@
       "link": "https://www.garysguide.com/events/qfyn12c/Building-100M-Company-Leveraging-Relationships-As-Growth-Capital",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With Akin Opaleye (Founder/CEO, SalesParrot), Dylan Oriundo (Founder, The Builder Series)."
+    },
+    "gary_2027_01_12_wommit_i_vibecoded_my_app_what_s_next": {
+      "title": "WOMMIT - I Vibecoded My App, What's Next?",
+      "type": "tech",
+      "label": "Tech / AI",
+      "day": "Tue",
+      "date": "2027-01-12",
+      "time": "6 PM",
+      "sort": 18,
+      "when": "Tue, 01/12 · 6:00pm",
+      "price": "Varies",
+      "free": false,
+      "place": "Fabrik, 16 Vestry St, 4th Fl",
+      "source": "Gary's Guide",
+      "link": "https://www.garysguide.com/events/br9s399/WOMMIT-I-Vibecoded-My-App-What-s-Next",
+      "map": "https://maps.google.com/?q=Fabrik%2C%2016%20Vestry%20St%2C%204th%20Fl",
+      "summary": "Gary's Guide: Your AI-built app works on your machine. Is it ready for real users? Join us in Tribeca for the first WOMMIT NYC (\"Works On My Machine(s), I Think!\"), an evening for founders, startup teams, & vibecoders whose app is already running. Jeff Kloythanomsup, founder of Net Ninjas Consulting, starts with a 20-minute talk on the five gaps he sees first when an AI-built app gets real users: security issues, backups, staging, rollback, & knowing it broke. Each one comes with the smallest fix he'd make. Then he reviews one or two volunteer apps live, with live secrets kept off the screen. The evening ends with your questions & a free 10-check safety net to take home. Want your app reviewed? Email hello@netninjas.us by Monday, January 4. Seated, 90 minutes, & it starts on time. No food or drinks. Suggested donation $20, free for Fabrik members."
     },
     "gary_2027_01_13_women_led_companies_founder_showcase": {
       "title": "Women-Led Companies - Founder Showcase",
@@ -1194,23 +1211,6 @@
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: With The AI Furnace."
     },
-    "gary_2027_01_26_trader_tuesday_builders_traders_founders": {
-      "title": "Trader Tuesday - Builders, Traders & Founders",
-      "type": "startup",
-      "label": "Startup / Business",
-      "day": "Tue",
-      "date": "2027-01-26",
-      "time": "6:30 PM",
-      "sort": 18.5,
-      "when": "Tue, 01/26 · 6:30pm",
-      "price": "Free",
-      "free": true,
-      "place": "PubKey Bitcoin Bar, 85 Washington Pl",
-      "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/48y6ig0/Trader-Tuesday-Builders-Traders-Founders",
-      "map": "https://maps.google.com/?q=PubKey%20Bitcoin%20Bar%2C%2085%20Washington%20Pl",
-      "summary": "Gary's Guide: With Anand Raj (NYC Memo), Arushi Sharma (Columbia SIPA)."
-    },
     "luma_2027_01_02_codex_community_meetup_new_york_city": {
       "title": "Codex Community Meetup – New York City",
       "type": "tech",
@@ -1467,7 +1467,8 @@
     ],
     "cluster_2027_01_12_6_pm": [
       "gary_2027_01_12_entrepreneurs_roundtable",
-      "gary_2027_01_12_building_100m_company_leveraging_relationships_as_gr"
+      "gary_2027_01_12_building_100m_company_leveraging_relationships_as_gr",
+      "gary_2027_01_12_wommit_i_vibecoded_my_app_what_s_next"
     ],
     "cluster_2027_01_13_5_30_pm": [
       "gary_2027_01_13_founders_investors_soiree",
