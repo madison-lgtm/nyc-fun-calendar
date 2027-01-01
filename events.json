@@ -1,47 +1,47 @@
 {
   "meta": {
-    "checked": "Dec 31, 2026, 1:19 PM EST",
+    "checked": "Dec 31, 2026, 7:52 PM EST",
     "coverage": "Curated Bryant Park listings, latest non-sponsored The Skint digest posts, Nonsense NYC when publicly reachable, official Jersey City Cultural Affairs events, Gary's Guide, Luma NYC, and selected NYU Tandon talks/panels",
     "refresh": "Checks for updated events.json every 30 minutes while open.",
     "weekDays": [
       {
-        "iso": "2026-12-31",
+        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2027-01-02",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-03",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-04",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-05",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-06",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-07",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
@@ -49,187 +49,187 @@
     ],
     "monthDays": [
       {
-        "iso": "2026-12-31",
+        "iso": "2027-01-01",
         "key": "Thu",
         "label": "Thu",
         "date": "Dec 31"
       },
       {
-        "iso": "2027-01-01",
+        "iso": "2027-01-02",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 1"
       },
       {
-        "iso": "2027-01-02",
+        "iso": "2027-01-03",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 2"
       },
       {
-        "iso": "2027-01-03",
+        "iso": "2027-01-04",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 3"
       },
       {
-        "iso": "2027-01-04",
+        "iso": "2027-01-05",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 4"
       },
       {
-        "iso": "2027-01-05",
+        "iso": "2027-01-06",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 5"
       },
       {
-        "iso": "2027-01-06",
+        "iso": "2027-01-07",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 6"
       },
       {
-        "iso": "2027-01-07",
+        "iso": "2027-01-08",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 7"
       },
       {
-        "iso": "2027-01-08",
+        "iso": "2027-01-09",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 8"
       },
       {
-        "iso": "2027-01-09",
+        "iso": "2027-01-10",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 9"
       },
       {
-        "iso": "2027-01-10",
+        "iso": "2027-01-11",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 10"
       },
       {
-        "iso": "2027-01-11",
+        "iso": "2027-01-12",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 11"
       },
       {
-        "iso": "2027-01-12",
+        "iso": "2027-01-13",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 12"
       },
       {
-        "iso": "2027-01-13",
+        "iso": "2027-01-14",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 13"
       },
       {
-        "iso": "2027-01-14",
+        "iso": "2027-01-15",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 14"
       },
       {
-        "iso": "2027-01-15",
+        "iso": "2027-01-16",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 15"
       },
       {
-        "iso": "2027-01-16",
+        "iso": "2027-01-17",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 16"
       },
       {
-        "iso": "2027-01-17",
+        "iso": "2027-01-18",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 17"
       },
       {
-        "iso": "2027-01-18",
+        "iso": "2027-01-19",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 18"
       },
       {
-        "iso": "2027-01-19",
+        "iso": "2027-01-20",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 19"
       },
       {
-        "iso": "2027-01-20",
+        "iso": "2027-01-21",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 20"
       },
       {
-        "iso": "2027-01-21",
+        "iso": "2027-01-22",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 21"
       },
       {
-        "iso": "2027-01-22",
+        "iso": "2027-01-23",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 22"
       },
       {
-        "iso": "2027-01-23",
+        "iso": "2027-01-24",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 23"
       },
       {
-        "iso": "2027-01-24",
+        "iso": "2027-01-25",
         "key": "Sun",
         "label": "Sun",
         "date": "Jan 24"
       },
       {
-        "iso": "2027-01-25",
+        "iso": "2027-01-26",
         "key": "Mon",
         "label": "Mon",
         "date": "Jan 25"
       },
       {
-        "iso": "2027-01-26",
+        "iso": "2027-01-27",
         "key": "Tue",
         "label": "Tue",
         "date": "Jan 26"
       },
       {
-        "iso": "2027-01-27",
+        "iso": "2027-01-28",
         "key": "Wed",
         "label": "Wed",
         "date": "Jan 27"
       },
       {
-        "iso": "2027-01-28",
+        "iso": "2027-01-29",
         "key": "Thu",
         "label": "Thu",
         "date": "Jan 28"
       },
       {
-        "iso": "2027-01-29",
+        "iso": "2027-01-30",
         "key": "Fri",
         "label": "Fri",
         "date": "Jan 29"
       },
       {
-        "iso": "2027-01-30",
+        "iso": "2027-01-31",
         "key": "Sat",
         "label": "Sat",
         "date": "Jan 30"
@@ -854,8 +854,8 @@
       "map": "https://maps.google.com/?q=Venue%2C%20526%20Hudson%20St",
       "summary": "Gary's Guide: With Michele Kotler (Founder, CWP), Katie Manderfield (Founder, Anew)."
     },
-    "gary_2027_01_14_vibin_out_mornin_ai_collective_stamford_w_the_ai_col": {
-      "title": "Vibin' Out Mornin' | AI Collective - Stamford | w/ The AI Collective",
+    "gary_2027_01_14_vibin_out_morning_w_the_ai_collective": {
+      "title": "Vibin' Out Morning w/ The AI Collective",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Thu",
@@ -865,10 +865,10 @@
       "when": "Thu, 01/14 · 10:00am",
       "price": "Free",
       "free": true,
-      "place": "Shippan Landing, 262 Harbor Dr, 1st Fl, Stamford",
+      "place": "Shippan Landing, 262 Harbor Dr, Stamford",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/8edjbo6/Vibin-Out-Mornin-AI-Collective-Stamford-w-The-AI-Collective",
-      "map": "https://maps.google.com/?q=Shippan%20Landing%2C%20262%20Harbor%20Dr%2C%201st%20Fl%2C%20Stamford",
+      "link": "https://www.garysguide.com/events/8edjbo6/Vibin-Out-Morning-w-The-AI-Collective",
+      "map": "https://maps.google.com/?q=Shippan%20Landing%2C%20262%20Harbor%20Dr%2C%20Stamford",
       "summary": "Gary's Guide: This isn't a workshop. It's not a demo. Vibin' Out is a shared space for people who want to actually build with AI-vibe coding, code agents, or even OpenClaw running quietly in the background. Join us every 2nd Thursday of the month for coffee, community & vibe coding. Bring a project. Join someone else's. Or sit, code, & maybe let OpenClaw do whatever the heck it wants to do, all while you stay in flow. No structure, no slides-just builders vibing together in the real world. The AI Collective is a global non-profit building the human layer for the AI era. We unite 200,000+ leaders, builders, & stakeholders across 100+ forums worldwide to democratize the frontier, build trust, & coordinate how society navigates the rapid acceleration of technological progress. All attendees & organizers at events affiliated with The AI Collective agree to our privacy policy & are subject to our code of conduct."
     },
     "gary_2027_01_14_ai_ml_lecture": {
@@ -971,7 +971,7 @@
       "source": "Gary's Guide",
       "link": "https://www.garysguide.com/events/b2crhlq/Junto-Founder-Dinner",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
-      "summary": "Gary's Guide: With Andrew Yeung (Founder, Fibe)."
+      "summary": "Gary's Guide: Hi, Andrew Yeung here. We started the Junto Founder Dinner series two years ago to bring together the top founders + builders. Each month, we invite 24 vetted early-stage founders & CEOs for a 3-hour, multiple-course dinner experience. What to expect: A 3-course meal, courtesy of our partners Conversations with fellow high-performing startup leaders A dinner experience designed to facilitate new connections & conversations, with rotating 6-person table formats Meaningful connections with ambitious peers solving similar problems If you're wondering how our dinners usually go... read this Our only intent is to bring good, smart humans together. Details: Date: Jan 19, 2026 Time: 6:00pm - 8:30pm Venue: Private Dinner Club in NYC Past attendees of my events include the founders/C-suite of Venmo, Duolingo, Foursquare, Lyft, Goldman Sachs, Compass, Superhuman, Yext, OpenDoor, Chief, LearnVest, DocSend, Vercel, Loom, Morning Brew, The Hustle, Gas, Teachable, Replit, Twitter, Slack, Pinterest, Yahoo, MongoDB, Business Insider, Wonder, Hinge. Apply to join by filling out the RSVP form. About our Hosts & Sponsors: Andrew Yeung is the founder of Fibe & The Shortlist NYC. He is also an angel investor & Partner at Next Wave NYC, a pre-seed venture fund. Andrew has hosted over 300 events for 50,000 founders, operators, investors, & tech professionals that were featured by Bloomberg, Business Insider, Fast Company, Fortune Magazine, Axios, Newsweek, & Forbes. Business Insider dubbed him the \"Gatsby of Silicon Alley.\" Rho is the all-in-one banking platform for startups. With banking set up in minutes, 2% cashback cards, & powerful tools for managing spend, paying bills, & closing the books, Rho helps high-growth startups move fast & stay focused-with support that goes to the ends of the earth to help you win. Get on the list for future events: Twitter Instagram Website"
     },
     "gary_2027_01_20_startup_pitch_night": {
       "title": "Startup Pitch Night",
@@ -990,8 +990,8 @@
       "map": "https://maps.google.com/?q=The%20Grisly%20Pear%2C%20243%20W%2054th%20St",
       "summary": "Gary's Guide: $5K cash prize by 1PB.org."
     },
-    "gary_2027_01_20_creative_ai_january_forum": {
-      "title": "Creative AI January Forum",
+    "gary_2027_01_20_creative_ai_forum": {
+      "title": "Creative AI Forum",
       "type": "tech",
       "label": "Tech / AI",
       "day": "Wed",
@@ -1003,7 +1003,7 @@
       "free": true,
       "place": "Venue, To Be Announced",
       "source": "Gary's Guide",
-      "link": "https://www.garysguide.com/events/8zc49ba/Creative-AI-January-Forum",
+      "link": "https://www.garysguide.com/events/8zc49ba/Creative-AI-Forum",
       "map": "https://maps.google.com/?q=Venue%2C%20To%20Be%20Announced",
       "summary": "Gary's Guide: Come meet the artists & engineers making films, music, & visual art with AI at our first NYC Creative AI forum of 2027. In short talks & live demos, speakers will show us a piece of work & walk through how they made it. Bring your questions & stick around afterward to meet other people working on similar projects. We'll announce the speakers & venue soon. Have a project you'd like to show? Apply to speak at an upcoming forum. Watch past talks on filmmaking, live visuals, music, & more. In partnership with Bond AI, the largest in-person AI events community. By registering, you may receive event updates & other communications from Bond AI."
     },
